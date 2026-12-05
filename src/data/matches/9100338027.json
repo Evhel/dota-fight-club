@@ -1,0 +1,717 @@
+{
+  "picks": [
+    {
+      "team": 2,
+      "hero": "Abaddon",
+      "tick": 6706
+    },
+    {
+      "team": 3,
+      "hero": "Ancient Apparition",
+      "tick": 7016
+    },
+    {
+      "team": 3,
+      "hero": "Pudge",
+      "tick": 11474
+    },
+    {
+      "team": 2,
+      "hero": "Undying",
+      "tick": 12372
+    },
+    {
+      "team": 2,
+      "hero": "Earthshaker",
+      "tick": 14698
+    },
+    {
+      "team": 3,
+      "hero": "Kez",
+      "tick": 15858
+    },
+    {
+      "team": 3,
+      "hero": "Grimstroke",
+      "tick": 18776
+    },
+    {
+      "team": 2,
+      "hero": "Clinkz",
+      "tick": 19616
+    },
+    {
+      "team": 2,
+      "hero": "Zeus",
+      "tick": 23756
+    },
+    {
+      "team": 3,
+      "hero": "Phantom Assassin",
+      "tick": 24202
+    }
+  ],
+  "bans": [
+    {
+      "team": 2,
+      "hero": "Techies",
+      "tick": 1234
+    },
+    {
+      "team": 3,
+      "hero": "Marci",
+      "tick": 1912
+    },
+    {
+      "team": 3,
+      "hero": "Timbersaw",
+      "tick": 1996
+    },
+    {
+      "team": 2,
+      "hero": "Spirit Breaker",
+      "tick": 3164
+    },
+    {
+      "team": 3,
+      "hero": "Lich",
+      "tick": 3796
+    },
+    {
+      "team": 3,
+      "hero": "Dazzle",
+      "tick": 4304
+    },
+    {
+      "team": 2,
+      "hero": "Chaos Knight",
+      "tick": 5734
+    },
+    {
+      "team": 2,
+      "hero": "Windranger",
+      "tick": 8632
+    },
+    {
+      "team": 3,
+      "hero": "Magnus",
+      "tick": 10576
+    },
+    {
+      "team": 3,
+      "hero": "Lifestealer",
+      "tick": 10920
+    },
+    {
+      "team": 3,
+      "hero": "Spectre",
+      "tick": 20460
+    },
+    {
+      "team": 2,
+      "hero": "Enigma",
+      "tick": 21296
+    },
+    {
+      "team": 3,
+      "hero": "Slark",
+      "tick": 22072
+    },
+    {
+      "team": 2,
+      "hero": "Doom",
+      "tick": 22880
+    }
+  ],
+  "draft_order": [
+    {
+      "team": 2,
+      "hero": "Techies",
+      "tick": 1234,
+      "order": 0,
+      "game_time_sec": 41.13333333333333
+    },
+    {
+      "team": 3,
+      "hero": "Marci",
+      "tick": 1912,
+      "order": 1,
+      "game_time_sec": 63.733333333333334
+    },
+    {
+      "team": 3,
+      "hero": "Timbersaw",
+      "tick": 1996,
+      "order": 2,
+      "game_time_sec": 66.53333333333333
+    },
+    {
+      "team": 2,
+      "hero": "Spirit Breaker",
+      "tick": 3164,
+      "order": 3,
+      "game_time_sec": 105.46666666666667
+    },
+    {
+      "team": 3,
+      "hero": "Lich",
+      "tick": 3796,
+      "order": 4,
+      "game_time_sec": 126.53333333333333
+    },
+    {
+      "team": 3,
+      "hero": "Dazzle",
+      "tick": 4304,
+      "order": 5,
+      "game_time_sec": 143.46666666666667
+    },
+    {
+      "team": 2,
+      "hero": "Chaos Knight",
+      "tick": 5734,
+      "order": 6,
+      "game_time_sec": 191.13333333333333
+    },
+    {
+      "team": 2,
+      "hero": "Abaddon",
+      "tick": 6706,
+      "order": 7,
+      "game_time_sec": 223.53333333333333
+    },
+    {
+      "team": 3,
+      "hero": "Ancient Apparition",
+      "tick": 7016,
+      "order": 8,
+      "game_time_sec": 233.86666666666667
+    },
+    {
+      "team": 2,
+      "hero": "Windranger",
+      "tick": 8632,
+      "order": 9,
+      "game_time_sec": 287.73333333333335
+    },
+    {
+      "team": 3,
+      "hero": "Magnus",
+      "tick": 10576,
+      "order": 10,
+      "game_time_sec": 352.53333333333336
+    },
+    {
+      "team": 3,
+      "hero": "Lifestealer",
+      "tick": 10920,
+      "order": 11,
+      "game_time_sec": 364.0
+    },
+    {
+      "team": 3,
+      "hero": "Pudge",
+      "tick": 11474,
+      "order": 12,
+      "game_time_sec": 382.46666666666664
+    },
+    {
+      "team": 2,
+      "hero": "Undying",
+      "tick": 12372,
+      "order": 13,
+      "game_time_sec": 412.4
+    },
+    {
+      "team": 2,
+      "hero": "Earthshaker",
+      "tick": 14698,
+      "order": 14,
+      "game_time_sec": 489.93333333333334
+    },
+    {
+      "team": 3,
+      "hero": "Kez",
+      "tick": 15858,
+      "order": 15,
+      "game_time_sec": 528.6
+    },
+    {
+      "team": 3,
+      "hero": "Grimstroke",
+      "tick": 18776,
+      "order": 16,
+      "game_time_sec": 625.8666666666667
+    },
+    {
+      "team": 2,
+      "hero": "Clinkz",
+      "tick": 19616,
+      "order": 17,
+      "game_time_sec": 653.8666666666667
+    },
+    {
+      "team": 3,
+      "hero": "Spectre",
+      "tick": 20460,
+      "order": 18,
+      "game_time_sec": 682.0
+    },
+    {
+      "team": 2,
+      "hero": "Enigma",
+      "tick": 21296,
+      "order": 19,
+      "game_time_sec": 709.8666666666667
+    },
+    {
+      "team": 3,
+      "hero": "Slark",
+      "tick": 22072,
+      "order": 20,
+      "game_time_sec": 735.7333333333333
+    },
+    {
+      "team": 2,
+      "hero": "Doom",
+      "tick": 22880,
+      "order": 21,
+      "game_time_sec": 762.6666666666666
+    },
+    {
+      "team": 2,
+      "hero": "Zeus",
+      "tick": 23756,
+      "order": 22,
+      "game_time_sec": 791.8666666666667
+    },
+    {
+      "team": 3,
+      "hero": "Phantom Assassin",
+      "tick": 24202,
+      "order": 23,
+      "game_time_sec": 806.7333333333333
+    }
+  ],
+  "has_draft": true,
+  "draft_duration_minutes": 12.76,
+  "wards_placed": {
+    "???&": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "Davros": {
+      "observer": 7,
+      "sentry": 10,
+      "total": 17
+    },
+    "Osaki": {
+      "observer": 5,
+      "sentry": 11,
+      "total": 16
+    },
+    "Donnie": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "L": {
+      "observer": 2,
+      "sentry": 0,
+      "total": 2
+    },
+    "jMogwai": {
+      "observer": 3,
+      "sentry": 0,
+      "total": 3
+    },
+    "Communication": {
+      "observer": 4,
+      "sentry": 12,
+      "total": 16
+    },
+    "Профессор вкусных каш": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "Облепиховая мышь": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "P0Druga": {
+      "observer": 3,
+      "sentry": 12,
+      "total": 15
+    }
+  },
+  "wards_destroyed": {
+    "???&": {
+      "observer": 0,
+      "sentry": 3,
+      "total": 3
+    },
+    "Davros": {
+      "observer": 0,
+      "sentry": 6,
+      "total": 6
+    },
+    "Osaki": {
+      "observer": 0,
+      "sentry": 3,
+      "total": 3
+    },
+    "Donnie": {
+      "observer": 1,
+      "sentry": 2,
+      "total": 3
+    },
+    "L": {
+      "observer": 4,
+      "sentry": 1,
+      "total": 5
+    },
+    "jMogwai": {
+      "observer": 0,
+      "sentry": 1,
+      "total": 1
+    },
+    "Communication": {
+      "observer": 4,
+      "sentry": 4,
+      "total": 8
+    },
+    "Профессор вкусных каш": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "Облепиховая мышь": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "P0Druga": {
+      "observer": 1,
+      "sentry": 3,
+      "total": 4
+    }
+  },
+  "high_fives": {
+    "???&": 0,
+    "Davros": 1,
+    "Osaki": 0,
+    "Donnie": 3,
+    "L": 0,
+    "jMogwai": 0,
+    "Communication": 0,
+    "Профессор вкусных каш": 0,
+    "Облепиховая мышь": 0,
+    "P0Druga": 1
+  },
+  "stuns_dealt": {
+    "???&": 0.0,
+    "Davros": 0.0,
+    "Osaki": 0.0,
+    "Donnie": 184.97,
+    "L": 26.9,
+    "jMogwai": 15.17,
+    "Communication": 48.27,
+    "Профессор вкусных каш": 0.0,
+    "Облепиховая мышь": 86.37,
+    "P0Druga": 0.0
+  },
+  "damage_taken": {
+    "???&": 8653,
+    "Davros": 8460,
+    "Osaki": 6203,
+    "Donnie": 12798,
+    "L": 9069,
+    "jMogwai": 18691,
+    "Communication": 10887,
+    "Профессор вкусных каш": 13311,
+    "Облепиховая мышь": 24151,
+    "P0Druga": 8143
+  },
+  "chat_after_draft": [
+    {
+      "tick": 28698,
+      "channel": "all",
+      "player_slot": 1,
+      "text": "паузу надо?"
+    },
+    {
+      "tick": 29930,
+      "channel": "all",
+      "player_slot": 7,
+      "text": "ГАХ"
+    },
+    {
+      "tick": 29980,
+      "channel": "all",
+      "player_slot": 7,
+      "text": "ГАЗ"
+    },
+    {
+      "tick": 30012,
+      "channel": "all",
+      "player_slot": 7,
+      "text": "ЧЕДУ"
+    },
+    {
+      "tick": 44174,
+      "channel": "all",
+      "player_slot": 3,
+      "text": "даню тоже позовите а то тяжело наверно"
+    },
+    {
+      "tick": 52838,
+      "channel": "all",
+      "player_slot": 1,
+      "text": "с пирогом хорош.."
+    }
+  ],
+  "chat_message_count": 6,
+  "wards_events_count": 69,
+  "radiant_team_info": {
+    "team_name": "dlya trenirovok",
+    "team_tag": "DLT",
+    "team_id": 1387268
+  },
+  "dire_team_info": {
+    "team_name": "123",
+    "team_tag": "",
+    "team_id": 10182410
+  },
+  "data_quality": {
+    "parse_error": null,
+    "events_source": "gem-0.14.0",
+    "terminal_stats_source": "replay_match_details",
+    "parser_version": "1.1.1"
+  },
+  "match_id": 9100338027,
+  "game_mode_id": 2,
+  "game_mode": "Captain's Mode",
+  "league_id": 0,
+  "winner": "radiant",
+  "start_timestamp": 1795303056,
+  "start_time": "2026-11-21T23:17:36Z",
+  "start_time_source": "replay_match_details",
+  "duration_seconds": 1701,
+  "duration_minutes": 28.35,
+  "radiant_team": [
+    {
+      "nickname": "???&",
+      "steam_id": "76561198024572250",
+      "hero": "Clinkz"
+    },
+    {
+      "nickname": "Davros",
+      "steam_id": "76561198262536558",
+      "hero": "Abaddon"
+    },
+    {
+      "nickname": "Osaki",
+      "steam_id": "76561198306408521",
+      "hero": "Undying"
+    },
+    {
+      "nickname": "Donnie",
+      "steam_id": "76561198108151943",
+      "hero": "Earthshaker"
+    },
+    {
+      "nickname": "L",
+      "steam_id": "76561198049592046",
+      "hero": "Zeus"
+    }
+  ],
+  "dire_team": [
+    {
+      "nickname": "jMogwai",
+      "steam_id": "76561198025641132",
+      "hero": "Kez"
+    },
+    {
+      "nickname": "Communication",
+      "steam_id": "76561199222816532",
+      "hero": "Grimstroke"
+    },
+    {
+      "nickname": "Профессор вкусных каш",
+      "steam_id": "76561198069163159",
+      "hero": "Phantom Assassin"
+    },
+    {
+      "nickname": "Облепиховая мышь",
+      "steam_id": "76561198870458846",
+      "hero": "Pudge"
+    },
+    {
+      "nickname": "P0Druga",
+      "steam_id": "76561199783912739",
+      "hero": "Ancient Apparition"
+    }
+  ],
+  "kda": {
+    "???&": {
+      "kills": 16,
+      "deaths": 0,
+      "assists": 13,
+      "kda_ratio": 29.0
+    },
+    "Davros": {
+      "kills": 4,
+      "deaths": 6,
+      "assists": 16,
+      "kda_ratio": 3.33
+    },
+    "Osaki": {
+      "kills": 1,
+      "deaths": 3,
+      "assists": 10,
+      "kda_ratio": 3.67
+    },
+    "Donnie": {
+      "kills": 7,
+      "deaths": 5,
+      "assists": 17,
+      "kda_ratio": 4.8
+    },
+    "L": {
+      "kills": 10,
+      "deaths": 4,
+      "assists": 19,
+      "kda_ratio": 7.25
+    },
+    "jMogwai": {
+      "kills": 5,
+      "deaths": 5,
+      "assists": 5,
+      "kda_ratio": 2.0
+    },
+    "Communication": {
+      "kills": 5,
+      "deaths": 6,
+      "assists": 8,
+      "kda_ratio": 2.17
+    },
+    "Профессор вкусных каш": {
+      "kills": 5,
+      "deaths": 6,
+      "assists": 5,
+      "kda_ratio": 1.67
+    },
+    "Облепиховая мышь": {
+      "kills": 3,
+      "deaths": 13,
+      "assists": 9,
+      "kda_ratio": 0.92
+    },
+    "P0Druga": {
+      "kills": 0,
+      "deaths": 8,
+      "assists": 7,
+      "kda_ratio": 0.88
+    }
+  },
+  "net_worth": {
+    "???&": 20703,
+    "Davros": 7456,
+    "Osaki": 6979,
+    "Donnie": 13296,
+    "L": 14673,
+    "jMogwai": 11536,
+    "Communication": 5378,
+    "Профессор вкусных каш": 11692,
+    "Облепиховая мышь": 6941,
+    "P0Druga": 4003
+  },
+  "last_hits": {
+    "???&": 231,
+    "Davros": 20,
+    "Osaki": 24,
+    "Donnie": 125,
+    "L": 137,
+    "jMogwai": 167,
+    "Communication": 27,
+    "Профессор вкусных каш": 190,
+    "Облепиховая мышь": 104,
+    "P0Druga": 24
+  },
+  "denies": {
+    "???&": 12,
+    "Davros": 4,
+    "Osaki": 1,
+    "Donnie": 14,
+    "L": 11,
+    "jMogwai": 12,
+    "Communication": 1,
+    "Профессор вкусных каш": 11,
+    "Облепиховая мышь": 4,
+    "P0Druga": 0
+  },
+  "gold_per_minute": {
+    "???&": 730,
+    "Davros": 287,
+    "Osaki": 273,
+    "Donnie": 475,
+    "L": 517,
+    "jMogwai": 420,
+    "Communication": 249,
+    "Профессор вкусных каш": 417,
+    "Облепиховая мышь": 315,
+    "P0Druga": 163
+  },
+  "xp_per_minute": {
+    "???&": 721,
+    "Davros": 398,
+    "Osaki": 428,
+    "Donnie": 583,
+    "L": 660,
+    "jMogwai": 586,
+    "Communication": 393,
+    "Профессор вкусных каш": 557,
+    "Облепиховая мышь": 352,
+    "P0Druga": 280
+  },
+  "hero_damage": {
+    "???&": 23794,
+    "Davros": 6323,
+    "Osaki": 5122,
+    "Donnie": 15194,
+    "L": 24750,
+    "jMogwai": 11092,
+    "Communication": 8616,
+    "Профессор вкусных каш": 11803,
+    "Облепиховая мышь": 7589,
+    "P0Druga": 6394
+  },
+  "hero_healing": {
+    "???&": 0,
+    "Davros": 4399,
+    "Osaki": 4188,
+    "Donnie": 0,
+    "L": 0,
+    "jMogwai": 0,
+    "Communication": 0,
+    "Профессор вкусных каш": 0,
+    "Облепиховая мышь": 0,
+    "P0Druga": 0
+  },
+  "tower_damage": {
+    "???&": 24211,
+    "Davros": 352,
+    "Osaki": 27,
+    "Donnie": 874,
+    "L": 759,
+    "jMogwai": 0,
+    "Communication": 0,
+    "Профессор вкусных каш": 0,
+    "Облепиховая мышь": 0,
+    "P0Druga": 0
+  },
+  "total_deaths": 56
+}

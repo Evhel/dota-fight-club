@@ -3,6 +3,8 @@ import { useMatches } from "@/lib/matches";
 import { buildIdentities, matchDeaths } from "@/lib/stats";
 import { heroImg, heroIcon, heroShortName } from "@/lib/heroes";
 import { useMemo } from "react";
+import { STATIC_MATCHES } from "@/lib/static-data";
+import { matchSeason } from "@/lib/seasons";
 
 export const Route = createFileRoute("/match/$id")({
   component: MatchPage,
@@ -15,9 +17,17 @@ function MatchPage() {
   const identities = useMemo(() => buildIdentities(matches), [matches]);
 
   if (!match) {
+    const otherMatch = STATIC_MATCHES.find((row) => row.match_id === Number(id));
     return (
-      <div className="panel p-8 text-center text-muted-foreground">
-        Матч #{id} не найден.
+      <div className="panel p-8 text-center text-muted-foreground space-y-3">
+        <p>
+          {otherMatch ? `Матч #${id} относится к ${matchSeason(otherMatch)} сезону.` : `Матч #${id} не найден.`}
+        </p>
+        {otherMatch && (
+          <Link to="/match/$id" params={{ id }} search={{ season: matchSeason(otherMatch) }} className="inline-block text-primary underline">
+            Открыть {matchSeason(otherMatch)} сезон
+          </Link>
+        )}
       </div>
     );
   }

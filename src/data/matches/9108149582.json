@@ -1,0 +1,621 @@
+{
+  "picks": [
+    {
+      "team": 3,
+      "hero": "Warlock",
+      "tick": 5486
+    },
+    {
+      "team": 2,
+      "hero": "Winter Wyvern",
+      "tick": 6378
+    },
+    {
+      "team": 2,
+      "hero": "Dragon Knight",
+      "tick": 7202
+    },
+    {
+      "team": 3,
+      "hero": "Grimstroke",
+      "tick": 7268
+    },
+    {
+      "team": 3,
+      "hero": "Brewmaster",
+      "tick": 9522
+    },
+    {
+      "team": 2,
+      "hero": "Juggernaut",
+      "tick": 11466
+    },
+    {
+      "team": 2,
+      "hero": "Venomancer",
+      "tick": 13222
+    },
+    {
+      "team": 3,
+      "hero": "Ember Spirit",
+      "tick": 13406
+    },
+    {
+      "team": 3,
+      "hero": "Luna",
+      "tick": 13448
+    },
+    {
+      "team": 2,
+      "hero": "Batrider",
+      "tick": 15894
+    }
+  ],
+  "bans": [
+    {
+      "team": 2,
+      "hero": "Legion Commander",
+      "tick": 1692
+    },
+    {
+      "team": 3,
+      "hero": "Pudge",
+      "tick": 2572
+    },
+    {
+      "team": 2,
+      "hero": "Kunkka",
+      "tick": 3406
+    },
+    {
+      "team": 3,
+      "hero": "Windranger",
+      "tick": 3486
+    },
+    {
+      "team": 2,
+      "hero": "Underlord",
+      "tick": 4118
+    },
+    {
+      "team": 3,
+      "hero": "Chaos Knight",
+      "tick": 4980
+    }
+  ],
+  "draft_order": [
+    {
+      "team": 2,
+      "hero": "Legion Commander",
+      "tick": 1692,
+      "order": 0,
+      "game_time_sec": 56.4
+    },
+    {
+      "team": 3,
+      "hero": "Pudge",
+      "tick": 2572,
+      "order": 1,
+      "game_time_sec": 85.73333333333333
+    },
+    {
+      "team": 2,
+      "hero": "Kunkka",
+      "tick": 3406,
+      "order": 2,
+      "game_time_sec": 113.53333333333333
+    },
+    {
+      "team": 3,
+      "hero": "Windranger",
+      "tick": 3486,
+      "order": 3,
+      "game_time_sec": 116.2
+    },
+    {
+      "team": 2,
+      "hero": "Underlord",
+      "tick": 4118,
+      "order": 4,
+      "game_time_sec": 137.26666666666668
+    },
+    {
+      "team": 3,
+      "hero": "Chaos Knight",
+      "tick": 4980,
+      "order": 5,
+      "game_time_sec": 166.0
+    },
+    {
+      "team": 3,
+      "hero": "Warlock",
+      "tick": 5486,
+      "order": 6,
+      "game_time_sec": 182.86666666666667
+    },
+    {
+      "team": 2,
+      "hero": "Winter Wyvern",
+      "tick": 6378,
+      "order": 7,
+      "game_time_sec": 212.6
+    },
+    {
+      "team": 2,
+      "hero": "Dragon Knight",
+      "tick": 7202,
+      "order": 8,
+      "game_time_sec": 240.06666666666666
+    },
+    {
+      "team": 3,
+      "hero": "Grimstroke",
+      "tick": 7268,
+      "order": 9,
+      "game_time_sec": 242.26666666666668
+    },
+    {
+      "team": 3,
+      "hero": "Brewmaster",
+      "tick": 9522,
+      "order": 10,
+      "game_time_sec": 317.4
+    },
+    {
+      "team": 2,
+      "hero": "Juggernaut",
+      "tick": 11466,
+      "order": 11,
+      "game_time_sec": 382.2
+    },
+    {
+      "team": 2,
+      "hero": "Venomancer",
+      "tick": 13222,
+      "order": 12,
+      "game_time_sec": 440.73333333333335
+    },
+    {
+      "team": 3,
+      "hero": "Ember Spirit",
+      "tick": 13406,
+      "order": 13,
+      "game_time_sec": 446.8666666666667
+    },
+    {
+      "team": 3,
+      "hero": "Luna",
+      "tick": 13448,
+      "order": 14,
+      "game_time_sec": 448.26666666666665
+    },
+    {
+      "team": 2,
+      "hero": "Batrider",
+      "tick": 15894,
+      "order": 15,
+      "game_time_sec": 529.8
+    }
+  ],
+  "has_draft": true,
+  "draft_duration_minutes": 7.89,
+  "wards_placed": {
+    "DeR meis+eR": {
+      "observer": 0,
+      "sentry": 1,
+      "total": 1
+    },
+    "Donnie": {
+      "observer": 2,
+      "sentry": 0,
+      "total": 2
+    },
+    "Davros": {
+      "observer": 4,
+      "sentry": 11,
+      "total": 15
+    },
+    "???&": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "Osaki": {
+      "observer": 13,
+      "sentry": 23,
+      "total": 36
+    },
+    "nerd": {
+      "observer": 4,
+      "sentry": 0,
+      "total": 4
+    },
+    "Palich": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "13": {
+      "observer": 2,
+      "sentry": 4,
+      "total": 6
+    },
+    "jMogwai": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "P0Druga": {
+      "observer": 12,
+      "sentry": 37,
+      "total": 49
+    }
+  },
+  "wards_destroyed": {
+    "DeR meis+eR": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "Donnie": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "Davros": {
+      "observer": 0,
+      "sentry": 4,
+      "total": 4
+    },
+    "???&": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "Osaki": {
+      "observer": 1,
+      "sentry": 5,
+      "total": 6
+    },
+    "nerd": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "Palich": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "13": {
+      "observer": 1,
+      "sentry": 2,
+      "total": 3
+    },
+    "jMogwai": {
+      "observer": 1,
+      "sentry": 2,
+      "total": 3
+    },
+    "P0Druga": {
+      "observer": 3,
+      "sentry": 8,
+      "total": 11
+    }
+  },
+  "high_fives": {
+    "DeR meis+eR": 0,
+    "Donnie": 1,
+    "Davros": 0,
+    "???&": 0,
+    "Osaki": 0,
+    "nerd": 2,
+    "Palich": 0,
+    "13": 0,
+    "jMogwai": 0,
+    "P0Druga": 0
+  },
+  "stuns_dealt": {
+    "DeR meis+eR": 154.43,
+    "Donnie": 201.8,
+    "Davros": 0.0,
+    "???&": 0.0,
+    "Osaki": 116.55,
+    "nerd": 270.76,
+    "Palich": 4.8,
+    "13": 34.64,
+    "jMogwai": 59.16,
+    "P0Druga": 25.1
+  },
+  "damage_taken": {
+    "DeR meis+eR": 39316,
+    "Donnie": 49374,
+    "Davros": 28965,
+    "???&": 35435,
+    "Osaki": 20639,
+    "nerd": 38703,
+    "Palich": 26006,
+    "13": 22732,
+    "jMogwai": 32831,
+    "P0Druga": 16718
+  },
+  "chat_after_draft": [
+    {
+      "tick": 18810,
+      "channel": "all",
+      "player_slot": 1,
+      "text": "гера брат мой"
+    },
+    {
+      "tick": 18984,
+      "channel": "all",
+      "player_slot": 1,
+      "text": "сильно не еби только"
+    },
+    {
+      "tick": 19294,
+      "channel": "all",
+      "player_slot": 5,
+      "text": "принял братан"
+    },
+    {
+      "tick": 19480,
+      "channel": "all",
+      "player_slot": 5,
+      "text": "старашки включу"
+    },
+    {
+      "tick": 23982,
+      "channel": "all",
+      "player_slot": 1,
+      "text": "пхахха"
+    },
+    {
+      "tick": 54930,
+      "channel": "all",
+      "player_slot": 2,
+      "text": "загул"
+    }
+  ],
+  "chat_message_count": 6,
+  "wards_events_count": 113,
+  "radiant_team_info": {
+    "team_name": "UNION ESPORTS",
+    "team_tag": "[U]",
+    "team_id": 735133
+  },
+  "dire_team_info": {
+    "team_name": "123",
+    "team_tag": "",
+    "team_id": 10182410
+  },
+  "data_quality": {
+    "parse_error": null,
+    "events_source": "gem-0.14.0",
+    "terminal_stats_source": "replay_match_details",
+    "parser_version": "1.1.1"
+  },
+  "match_id": 9108149582,
+  "game_mode_id": 16,
+  "game_mode": "Captain's Draft",
+  "league_id": 0,
+  "winner": "dire",
+  "start_timestamp": 1795812607,
+  "start_time": "2026-11-27T20:50:07Z",
+  "start_time_source": "replay_match_details",
+  "duration_seconds": 2798,
+  "duration_minutes": 46.63,
+  "radiant_team": [
+    {
+      "nickname": "DeR meis+eR",
+      "steam_id": "76561198078638066",
+      "hero": "Batrider"
+    },
+    {
+      "nickname": "Donnie",
+      "steam_id": "76561198108151943",
+      "hero": "Dragon Knight"
+    },
+    {
+      "nickname": "Davros",
+      "steam_id": "76561198262536558",
+      "hero": "Venomancer"
+    },
+    {
+      "nickname": "???&",
+      "steam_id": "76561198024572250",
+      "hero": "Juggernaut"
+    },
+    {
+      "nickname": "Osaki",
+      "steam_id": "76561198306408521",
+      "hero": "Winter Wyvern"
+    }
+  ],
+  "dire_team": [
+    {
+      "nickname": "nerd",
+      "steam_id": "76561198074554802",
+      "hero": "Ember Spirit"
+    },
+    {
+      "nickname": "Palich",
+      "steam_id": "76561198107147646",
+      "hero": "Brewmaster"
+    },
+    {
+      "nickname": "13",
+      "steam_id": "76561198315265037",
+      "hero": "Grimstroke"
+    },
+    {
+      "nickname": "jMogwai",
+      "steam_id": "76561198025641132",
+      "hero": "Luna"
+    },
+    {
+      "nickname": "P0Druga",
+      "steam_id": "76561199783912739",
+      "hero": "Warlock"
+    }
+  ],
+  "kda": {
+    "DeR meis+eR": {
+      "kills": 7,
+      "deaths": 8,
+      "assists": 18,
+      "kda_ratio": 3.12
+    },
+    "Donnie": {
+      "kills": 9,
+      "deaths": 9,
+      "assists": 14,
+      "kda_ratio": 2.56
+    },
+    "Davros": {
+      "kills": 5,
+      "deaths": 16,
+      "assists": 22,
+      "kda_ratio": 1.69
+    },
+    "???&": {
+      "kills": 13,
+      "deaths": 7,
+      "assists": 13,
+      "kda_ratio": 3.71
+    },
+    "Osaki": {
+      "kills": 5,
+      "deaths": 8,
+      "assists": 17,
+      "kda_ratio": 2.75
+    },
+    "nerd": {
+      "kills": 17,
+      "deaths": 8,
+      "assists": 26,
+      "kda_ratio": 5.38
+    },
+    "Palich": {
+      "kills": 6,
+      "deaths": 7,
+      "assists": 28,
+      "kda_ratio": 4.86
+    },
+    "13": {
+      "kills": 4,
+      "deaths": 13,
+      "assists": 27,
+      "kda_ratio": 2.38
+    },
+    "jMogwai": {
+      "kills": 20,
+      "deaths": 3,
+      "assists": 10,
+      "kda_ratio": 10.0
+    },
+    "P0Druga": {
+      "kills": 1,
+      "deaths": 9,
+      "assists": 27,
+      "kda_ratio": 3.11
+    }
+  },
+  "net_worth": {
+    "DeR meis+eR": 19632,
+    "Donnie": 17328,
+    "Davros": 11563,
+    "???&": 27512,
+    "Osaki": 9402,
+    "nerd": 23029,
+    "Palich": 22326,
+    "13": 14174,
+    "jMogwai": 35406,
+    "P0Druga": 12751
+  },
+  "last_hits": {
+    "DeR meis+eR": 295,
+    "Donnie": 235,
+    "Davros": 103,
+    "???&": 488,
+    "Osaki": 59,
+    "nerd": 251,
+    "Palich": 295,
+    "13": 73,
+    "jMogwai": 627,
+    "P0Druga": 91
+  },
+  "denies": {
+    "DeR meis+eR": 6,
+    "Donnie": 9,
+    "Davros": 4,
+    "???&": 8,
+    "Osaki": 0,
+    "nerd": 2,
+    "Palich": 10,
+    "13": 0,
+    "jMogwai": 16,
+    "P0Druga": 0
+  },
+  "gold_per_minute": {
+    "DeR meis+eR": 499,
+    "Donnie": 477,
+    "Davros": 325,
+    "???&": 694,
+    "Osaki": 283,
+    "nerd": 582,
+    "Palich": 539,
+    "13": 322,
+    "jMogwai": 860,
+    "P0Druga": 333
+  },
+  "xp_per_minute": {
+    "DeR meis+eR": 713,
+    "Donnie": 767,
+    "Davros": 527,
+    "???&": 922,
+    "Osaki": 582,
+    "nerd": 1084,
+    "Palich": 1008,
+    "13": 729,
+    "jMogwai": 1200,
+    "P0Druga": 518
+  },
+  "hero_damage": {
+    "DeR meis+eR": 21257,
+    "Donnie": 32059,
+    "Davros": 29686,
+    "???&": 41940,
+    "Osaki": 12333,
+    "nerd": 58331,
+    "Palich": 17233,
+    "13": 12760,
+    "jMogwai": 62333,
+    "P0Druga": 23072
+  },
+  "hero_healing": {
+    "DeR meis+eR": 0,
+    "Donnie": 0,
+    "Davros": 826,
+    "???&": 8266,
+    "Osaki": 3972,
+    "nerd": 2733,
+    "Palich": 6061,
+    "13": 1220,
+    "jMogwai": 0,
+    "P0Druga": 13022
+  },
+  "tower_damage": {
+    "DeR meis+eR": 34,
+    "Donnie": 5390,
+    "Davros": 930,
+    "???&": 10576,
+    "Osaki": 0,
+    "nerd": 1592,
+    "Palich": 2359,
+    "13": 514,
+    "jMogwai": 23188,
+    "P0Druga": 290
+  },
+  "total_deaths": 88
+}

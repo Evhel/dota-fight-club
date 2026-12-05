@@ -3,6 +3,7 @@
 import type { DotaMatch, MatchRow } from "./types";
 import avatarsRaw from "../../public/avatars/avatars.txt?raw";
 import awardsRaw from "../../public/awards/awards.txt?raw";
+import type { SeasonId } from "./seasons";
 
 const BASE = import.meta.env.BASE_URL || "/";
 
@@ -64,6 +65,7 @@ export const STATIC_AVATARS = new Map<string, string>(
 );
 
 export interface StaticAward {
+  season: SeasonId;
   id: string;
   name: string;
   image_url: string;
@@ -74,11 +76,12 @@ export interface StaticAward {
 
 export const STATIC_AWARDS: StaticAward[] = lines(awardsRaw).flatMap((l, idx) => {
   const parts = l.split("|").map((p) => p.trim());
-  const [steamId, file, name] = parts;
+  const [steamId, file, name, season] = parts;
   if (!steamId || !file) return [];
   return [
     {
       id: `${steamId}-${idx}`,
+      season: season === "3" ? 3 : 2,
       name: name || file,
       image_url: publicUrl("awards", file),
       steam_id: steamId,

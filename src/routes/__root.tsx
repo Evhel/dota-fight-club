@@ -4,9 +4,12 @@ import {
   createRootRouteWithContext,
   HeadContent,
   Scripts,
+  retainSearchParams,
+  type SearchSchemaInput,
 } from "@tanstack/react-router";
 import { Toaster } from "@/components/ui/sonner";
 import { Header } from "@/components/Header";
+import { validateSeasonSearch } from "@/lib/seasons";
 
 import appCss from "../styles.css?url";
 
@@ -33,6 +36,8 @@ function ErrorComponent({ error }: { error: Error; reset: () => void }) {
 }
 
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
+  validateSearch: (search: SearchSchemaInput & { season?: unknown }) => validateSeasonSearch(search),
+  search: { middlewares: [retainSearchParams(["season"])] },
   head: () => ({
     meta: [
       { charSet: "utf-8" },

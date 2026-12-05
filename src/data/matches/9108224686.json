@@ -1,0 +1,939 @@
+{
+  "picks": [
+    {
+      "team": 2,
+      "hero": "Witch Doctor",
+      "tick": 8712
+    },
+    {
+      "team": 3,
+      "hero": "Undying",
+      "tick": 9190
+    },
+    {
+      "team": 3,
+      "hero": "Hoodwink",
+      "tick": 12586
+    },
+    {
+      "team": 2,
+      "hero": "Ancient Apparition",
+      "tick": 13564
+    },
+    {
+      "team": 2,
+      "hero": "Clinkz",
+      "tick": 14882
+    },
+    {
+      "team": 3,
+      "hero": "Wraith King",
+      "tick": 17356
+    },
+    {
+      "team": 3,
+      "hero": "Mirana",
+      "tick": 18432
+    },
+    {
+      "team": 2,
+      "hero": "Dark Seer",
+      "tick": 19766
+    },
+    {
+      "team": 2,
+      "hero": "Earthshaker",
+      "tick": 24500
+    },
+    {
+      "team": 3,
+      "hero": "Timbersaw",
+      "tick": 25906
+    }
+  ],
+  "bans": [
+    {
+      "team": 2,
+      "hero": "Dazzle",
+      "tick": 866
+    },
+    {
+      "team": 3,
+      "hero": "Abaddon",
+      "tick": 1458
+    },
+    {
+      "team": 3,
+      "hero": "Lich",
+      "tick": 2068
+    },
+    {
+      "team": 2,
+      "hero": "Marci",
+      "tick": 3002
+    },
+    {
+      "team": 3,
+      "hero": "Doom",
+      "tick": 4982
+    },
+    {
+      "team": 3,
+      "hero": "Spirit Breaker",
+      "tick": 5624
+    },
+    {
+      "team": 2,
+      "hero": "Kez",
+      "tick": 7414
+    },
+    {
+      "team": 2,
+      "hero": "Ember Spirit",
+      "tick": 10108
+    },
+    {
+      "team": 3,
+      "hero": "Spectre",
+      "tick": 10964
+    },
+    {
+      "team": 3,
+      "hero": "Arc Warden",
+      "tick": 11776
+    },
+    {
+      "team": 3,
+      "hero": "Slardar",
+      "tick": 20886
+    },
+    {
+      "team": 2,
+      "hero": "Invoker",
+      "tick": 21766
+    },
+    {
+      "team": 3,
+      "hero": "Zeus",
+      "tick": 23460
+    },
+    {
+      "team": 2,
+      "hero": "Storm Spirit",
+      "tick": 23534
+    }
+  ],
+  "draft_order": [
+    {
+      "team": 2,
+      "hero": "Dazzle",
+      "tick": 866,
+      "order": 0,
+      "game_time_sec": 28.866666666666667
+    },
+    {
+      "team": 3,
+      "hero": "Abaddon",
+      "tick": 1458,
+      "order": 1,
+      "game_time_sec": 48.6
+    },
+    {
+      "team": 3,
+      "hero": "Lich",
+      "tick": 2068,
+      "order": 2,
+      "game_time_sec": 68.93333333333334
+    },
+    {
+      "team": 2,
+      "hero": "Marci",
+      "tick": 3002,
+      "order": 3,
+      "game_time_sec": 100.06666666666666
+    },
+    {
+      "team": 3,
+      "hero": "Doom",
+      "tick": 4982,
+      "order": 4,
+      "game_time_sec": 166.06666666666666
+    },
+    {
+      "team": 3,
+      "hero": "Spirit Breaker",
+      "tick": 5624,
+      "order": 5,
+      "game_time_sec": 187.46666666666667
+    },
+    {
+      "team": 2,
+      "hero": "Kez",
+      "tick": 7414,
+      "order": 6,
+      "game_time_sec": 247.13333333333333
+    },
+    {
+      "team": 2,
+      "hero": "Witch Doctor",
+      "tick": 8712,
+      "order": 7,
+      "game_time_sec": 290.4
+    },
+    {
+      "team": 3,
+      "hero": "Undying",
+      "tick": 9190,
+      "order": 8,
+      "game_time_sec": 306.3333333333333
+    },
+    {
+      "team": 2,
+      "hero": "Ember Spirit",
+      "tick": 10108,
+      "order": 9,
+      "game_time_sec": 336.93333333333334
+    },
+    {
+      "team": 3,
+      "hero": "Spectre",
+      "tick": 10964,
+      "order": 10,
+      "game_time_sec": 365.46666666666664
+    },
+    {
+      "team": 3,
+      "hero": "Arc Warden",
+      "tick": 11776,
+      "order": 11,
+      "game_time_sec": 392.53333333333336
+    },
+    {
+      "team": 3,
+      "hero": "Hoodwink",
+      "tick": 12586,
+      "order": 12,
+      "game_time_sec": 419.53333333333336
+    },
+    {
+      "team": 2,
+      "hero": "Ancient Apparition",
+      "tick": 13564,
+      "order": 13,
+      "game_time_sec": 452.1333333333333
+    },
+    {
+      "team": 2,
+      "hero": "Clinkz",
+      "tick": 14882,
+      "order": 14,
+      "game_time_sec": 496.06666666666666
+    },
+    {
+      "team": 3,
+      "hero": "Wraith King",
+      "tick": 17356,
+      "order": 15,
+      "game_time_sec": 578.5333333333333
+    },
+    {
+      "team": 3,
+      "hero": "Mirana",
+      "tick": 18432,
+      "order": 16,
+      "game_time_sec": 614.4
+    },
+    {
+      "team": 2,
+      "hero": "Dark Seer",
+      "tick": 19766,
+      "order": 17,
+      "game_time_sec": 658.8666666666667
+    },
+    {
+      "team": 3,
+      "hero": "Slardar",
+      "tick": 20886,
+      "order": 18,
+      "game_time_sec": 696.2
+    },
+    {
+      "team": 2,
+      "hero": "Invoker",
+      "tick": 21766,
+      "order": 19,
+      "game_time_sec": 725.5333333333333
+    },
+    {
+      "team": 3,
+      "hero": "Zeus",
+      "tick": 23460,
+      "order": 20,
+      "game_time_sec": 782.0
+    },
+    {
+      "team": 2,
+      "hero": "Storm Spirit",
+      "tick": 23534,
+      "order": 21,
+      "game_time_sec": 784.4666666666667
+    },
+    {
+      "team": 2,
+      "hero": "Earthshaker",
+      "tick": 24500,
+      "order": 22,
+      "game_time_sec": 816.6666666666666
+    },
+    {
+      "team": 3,
+      "hero": "Timbersaw",
+      "tick": 25906,
+      "order": 23,
+      "game_time_sec": 863.5333333333333
+    }
+  ],
+  "has_draft": true,
+  "draft_duration_minutes": 13.91,
+  "wards_placed": {
+    "???&": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "P0Druga": {
+      "observer": 9,
+      "sentry": 32,
+      "total": 41
+    },
+    "13": {
+      "observer": 6,
+      "sentry": 7,
+      "total": 13
+    },
+    "Palich": {
+      "observer": 1,
+      "sentry": 0,
+      "total": 1
+    },
+    "jMogwai": {
+      "observer": 3,
+      "sentry": 0,
+      "total": 3
+    },
+    "Donnie": {
+      "observer": 2,
+      "sentry": 0,
+      "total": 2
+    },
+    "nerd": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "DeR meis+eR": {
+      "observer": 9,
+      "sentry": 19,
+      "total": 28
+    },
+    "Davros": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "Osaki": {
+      "observer": 8,
+      "sentry": 19,
+      "total": 27
+    }
+  },
+  "wards_destroyed": {
+    "???&": {
+      "observer": 0,
+      "sentry": 2,
+      "total": 2
+    },
+    "P0Druga": {
+      "observer": 4,
+      "sentry": 11,
+      "total": 15
+    },
+    "13": {
+      "observer": 1,
+      "sentry": 1,
+      "total": 2
+    },
+    "Palich": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "jMogwai": {
+      "observer": 1,
+      "sentry": 1,
+      "total": 2
+    },
+    "Donnie": {
+      "observer": 1,
+      "sentry": 0,
+      "total": 1
+    },
+    "nerd": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "DeR meis+eR": {
+      "observer": 4,
+      "sentry": 11,
+      "total": 15
+    },
+    "Davros": {
+      "observer": 0,
+      "sentry": 1,
+      "total": 1
+    },
+    "Osaki": {
+      "observer": 2,
+      "sentry": 3,
+      "total": 5
+    }
+  },
+  "high_fives": {
+    "???&": 0,
+    "P0Druga": 0,
+    "13": 0,
+    "Palich": 0,
+    "jMogwai": 1,
+    "Donnie": 2,
+    "nerd": 0,
+    "DeR meis+eR": 0,
+    "Davros": 0,
+    "Osaki": 0
+  },
+  "stuns_dealt": {
+    "???&": 0.0,
+    "P0Druga": 11.5,
+    "13": 80.73,
+    "Palich": 42.54,
+    "jMogwai": 397.92,
+    "Donnie": 0.0,
+    "nerd": 58.33,
+    "DeR meis+eR": 108.2,
+    "Davros": 94.37,
+    "Osaki": 0.0
+  },
+  "damage_taken": {
+    "???&": 23165,
+    "P0Druga": 12552,
+    "13": 28807,
+    "Palich": 15850,
+    "jMogwai": 29718,
+    "Donnie": 43239,
+    "nerd": 24119,
+    "DeR meis+eR": 22559,
+    "Davros": 42371,
+    "Osaki": 25598
+  },
+  "chat_after_draft": [
+    {
+      "tick": 51898,
+      "channel": "all",
+      "player_slot": 8,
+      "text": ")"
+    },
+    {
+      "tick": 57554,
+      "channel": "all",
+      "player_slot": 5,
+      "text": "че там"
+    },
+    {
+      "tick": 57888,
+      "channel": "all",
+      "player_slot": 0,
+      "text": "перезагружает комп"
+    },
+    {
+      "tick": 64086,
+      "channel": "all",
+      "player_slot": 5,
+      "text": "гуля убегай"
+    },
+    {
+      "tick": 64286,
+      "channel": "all",
+      "player_slot": 5,
+      "text": "оставь белку"
+    },
+    {
+      "tick": 64562,
+      "channel": "all",
+      "player_slot": 5,
+      "text": "все равно не убиешь"
+    },
+    {
+      "tick": 65770,
+      "channel": "all",
+      "player_slot": 6,
+      "text": "ну как? есть прогресс?)"
+    },
+    {
+      "tick": 66050,
+      "channel": "all",
+      "player_slot": 0,
+      "text": "потихоньку"
+    },
+    {
+      "tick": 66410,
+      "channel": "all",
+      "player_slot": 5,
+      "text": "сам как вообще"
+    },
+    {
+      "tick": 66496,
+      "channel": "all",
+      "player_slot": 6,
+      "text": "прогноз положительный?"
+    },
+    {
+      "tick": 66638,
+      "channel": "all",
+      "player_slot": 4,
+      "text": "да хз"
+    },
+    {
+      "tick": 66922,
+      "channel": "all",
+      "player_slot": 4,
+      "text": "говорит у нее лагает все"
+    },
+    {
+      "tick": 67000,
+      "channel": "all",
+      "player_slot": 4,
+      "text": "просто вылетело"
+    },
+    {
+      "tick": 68404,
+      "channel": "all",
+      "player_slot": 4,
+      "text": "ника есть шанс что у нее ревит открыт"
+    },
+    {
+      "tick": 68486,
+      "channel": "all",
+      "player_slot": 4,
+      "text": "с 5 проектами"
+    },
+    {
+      "tick": 68558,
+      "channel": "all",
+      "player_slot": 4,
+      "text": "вместе с дотой"
+    },
+    {
+      "tick": 68608,
+      "channel": "all",
+      "player_slot": 4,
+      "text": "?"
+    },
+    {
+      "tick": 68692,
+      "channel": "all",
+      "player_slot": 4,
+      "text": "и по этому лаги"
+    },
+    {
+      "tick": 68760,
+      "channel": "all",
+      "player_slot": 8,
+      "text": "есть но она комп перезагрузила"
+    },
+    {
+      "tick": 68964,
+      "channel": "all",
+      "player_slot": 8,
+      "text": "она мне в начале игры без контекста написала"
+    },
+    {
+      "tick": 68974,
+      "channel": "all",
+      "player_slot": 4,
+      "text": "пон"
+    },
+    {
+      "tick": 69040,
+      "channel": "all",
+      "player_slot": 8,
+      "text": "\"тронула инет\""
+    },
+    {
+      "tick": 69136,
+      "channel": "all",
+      "player_slot": 4,
+      "text": ")))"
+    },
+    {
+      "tick": 69204,
+      "channel": "all",
+      "player_slot": 8,
+      "text": "и все"
+    },
+    {
+      "tick": 74714,
+      "channel": "all",
+      "player_slot": 8,
+      "text": "какие скилы у даши в кд"
+    },
+    {
+      "tick": 74782,
+      "channel": "all",
+      "player_slot": 8,
+      "text": "мы забыли"
+    },
+    {
+      "tick": 74956,
+      "channel": "all",
+      "player_slot": 8,
+      "text": "у гули"
+    },
+    {
+      "tick": 75136,
+      "channel": "all",
+      "player_slot": 8,
+      "text": "я забыла кто играет на ком"
+    },
+    {
+      "tick": 75298,
+      "channel": "all",
+      "player_slot": 4,
+      "text": "кто я"
+    },
+    {
+      "tick": 75440,
+      "channel": "all",
+      "player_slot": 2,
+      "text": "где я"
+    },
+    {
+      "tick": 75634,
+      "channel": "all",
+      "player_slot": 8,
+      "text": "аянами рей"
+    },
+    {
+      "tick": 75940,
+      "channel": "all",
+      "player_slot": 2,
+      "text": "нужен лук"
+    },
+    {
+      "tick": 76100,
+      "channel": "all",
+      "player_slot": 5,
+      "text": "ну че погнали нахуй"
+    },
+    {
+      "tick": 76228,
+      "channel": "all",
+      "player_slot": 5,
+      "text": "ебааааанныыы в рот"
+    },
+    {
+      "tick": 80908,
+      "channel": "all",
+      "player_slot": 4,
+      "text": "я скоро 56 добью"
+    },
+    {
+      "tick": 81080,
+      "channel": "all",
+      "player_slot": 4,
+      "text": "такими темпами"
+    },
+    {
+      "tick": 81294,
+      "channel": "all",
+      "player_slot": 5,
+      "text": "а я 36"
+    },
+    {
+      "tick": 81648,
+      "channel": "all",
+      "player_slot": 6,
+      "text": "собираем рейд на даню"
+    },
+    {
+      "tick": 85292,
+      "channel": "all",
+      "player_slot": 6,
+      "text": "мы реди"
+    },
+    {
+      "tick": 86004,
+      "channel": "all",
+      "player_slot": 4,
+      "text": "Г?"
+    },
+    {
+      "tick": 115848,
+      "channel": "all",
+      "player_slot": 4,
+      "text": "даша украла фпс у ильи"
+    },
+    {
+      "tick": 118570,
+      "channel": "all",
+      "player_slot": 4,
+      "text": "г"
+    },
+    {
+      "tick": 130616,
+      "channel": "all",
+      "player_slot": 5,
+      "text": "даню зеркалю"
+    }
+  ],
+  "chat_message_count": 43,
+  "wards_events_count": 115,
+  "radiant_team_info": {
+    "team_name": "UNION ESPORTS",
+    "team_tag": "[U]",
+    "team_id": 735133
+  },
+  "dire_team_info": {
+    "team_name": "maxPLUS4",
+    "team_tag": "MXPL",
+    "team_id": 7118167
+  },
+  "data_quality": {
+    "parse_error": null,
+    "events_source": "gem-0.14.0",
+    "terminal_stats_source": "replay_match_details",
+    "parser_version": "1.1.1"
+  },
+  "match_id": 9108224686,
+  "game_mode_id": 2,
+  "game_mode": "Captain's Mode",
+  "league_id": 0,
+  "winner": "radiant",
+  "start_timestamp": 1795817067,
+  "start_time": "2026-11-27T22:04:27Z",
+  "start_time_source": "replay_match_details",
+  "duration_seconds": 2747,
+  "duration_minutes": 45.78,
+  "radiant_team": [
+    {
+      "nickname": "???&",
+      "steam_id": "76561198024572250",
+      "hero": "Clinkz"
+    },
+    {
+      "nickname": "P0Druga",
+      "steam_id": "76561199783912739",
+      "hero": "Ancient Apparition"
+    },
+    {
+      "nickname": "13",
+      "steam_id": "76561198315265037",
+      "hero": "Witch Doctor"
+    },
+    {
+      "nickname": "Palich",
+      "steam_id": "76561198107147646",
+      "hero": "Dark Seer"
+    },
+    {
+      "nickname": "jMogwai",
+      "steam_id": "76561198025641132",
+      "hero": "Earthshaker"
+    }
+  ],
+  "dire_team": [
+    {
+      "nickname": "Donnie",
+      "steam_id": "76561198108151943",
+      "hero": "Timbersaw"
+    },
+    {
+      "nickname": "nerd",
+      "steam_id": "76561198074554802",
+      "hero": "Mirana"
+    },
+    {
+      "nickname": "DeR meis+eR",
+      "steam_id": "76561198078638066",
+      "hero": "Hoodwink"
+    },
+    {
+      "nickname": "Davros",
+      "steam_id": "76561198262536558",
+      "hero": "Wraith King"
+    },
+    {
+      "nickname": "Osaki",
+      "steam_id": "76561198306408521",
+      "hero": "Undying"
+    }
+  ],
+  "kda": {
+    "???&": {
+      "kills": 19,
+      "deaths": 6,
+      "assists": 12,
+      "kda_ratio": 5.17
+    },
+    "P0Druga": {
+      "kills": 5,
+      "deaths": 8,
+      "assists": 25,
+      "kda_ratio": 3.75
+    },
+    "13": {
+      "kills": 10,
+      "deaths": 14,
+      "assists": 22,
+      "kda_ratio": 2.29
+    },
+    "Palich": {
+      "kills": 4,
+      "deaths": 5,
+      "assists": 23,
+      "kda_ratio": 5.4
+    },
+    "jMogwai": {
+      "kills": 9,
+      "deaths": 6,
+      "assists": 23,
+      "kda_ratio": 5.33
+    },
+    "Donnie": {
+      "kills": 10,
+      "deaths": 13,
+      "assists": 11,
+      "kda_ratio": 1.62
+    },
+    "nerd": {
+      "kills": 15,
+      "deaths": 8,
+      "assists": 8,
+      "kda_ratio": 2.88
+    },
+    "DeR meis+eR": {
+      "kills": 3,
+      "deaths": 10,
+      "assists": 17,
+      "kda_ratio": 2.0
+    },
+    "Davros": {
+      "kills": 6,
+      "deaths": 7,
+      "assists": 11,
+      "kda_ratio": 2.43
+    },
+    "Osaki": {
+      "kills": 3,
+      "deaths": 9,
+      "assists": 16,
+      "kda_ratio": 2.11
+    }
+  },
+  "net_worth": {
+    "???&": 31888,
+    "P0Druga": 11478,
+    "13": 13691,
+    "Palich": 26663,
+    "jMogwai": 23284,
+    "Donnie": 20896,
+    "nerd": 22783,
+    "DeR meis+eR": 7905,
+    "Davros": 20437,
+    "Osaki": 10265
+  },
+  "last_hits": {
+    "???&": 444,
+    "P0Druga": 51,
+    "13": 39,
+    "Palich": 405,
+    "jMogwai": 362,
+    "Donnie": 331,
+    "nerd": 349,
+    "DeR meis+eR": 90,
+    "Davros": 391,
+    "Osaki": 61
+  },
+  "denies": {
+    "???&": 5,
+    "P0Druga": 0,
+    "13": 0,
+    "Palich": 1,
+    "jMogwai": 12,
+    "Donnie": 10,
+    "nerd": 39,
+    "DeR meis+eR": 3,
+    "Davros": 11,
+    "Osaki": 0
+  },
+  "gold_per_minute": {
+    "???&": 734,
+    "P0Druga": 303,
+    "13": 334,
+    "Palich": 591,
+    "jMogwai": 584,
+    "Donnie": 526,
+    "nerd": 573,
+    "DeR meis+eR": 267,
+    "Davros": 543,
+    "Osaki": 278
+  },
+  "xp_per_minute": {
+    "???&": 1039,
+    "P0Druga": 626,
+    "13": 559,
+    "Palich": 961,
+    "jMogwai": 1019,
+    "Donnie": 731,
+    "nerd": 806,
+    "DeR meis+eR": 603,
+    "Davros": 848,
+    "Osaki": 535
+  },
+  "hero_damage": {
+    "???&": 50602,
+    "P0Druga": 12941,
+    "13": 24276,
+    "Palich": 26186,
+    "jMogwai": 45664,
+    "Donnie": 32256,
+    "nerd": 28007,
+    "DeR meis+eR": 13516,
+    "Davros": 29190,
+    "Osaki": 7123
+  },
+  "hero_healing": {
+    "???&": 0,
+    "P0Druga": 560,
+    "13": 8175,
+    "Palich": 4667,
+    "jMogwai": 330,
+    "Donnie": 0,
+    "nerd": 0,
+    "DeR meis+eR": 1431,
+    "Davros": 0,
+    "Osaki": 1286
+  },
+  "tower_damage": {
+    "???&": 18936,
+    "P0Druga": 0,
+    "13": 41,
+    "Palich": 1106,
+    "jMogwai": 3507,
+    "Donnie": 4,
+    "nerd": 1264,
+    "DeR meis+eR": 79,
+    "Davros": 2873,
+    "Osaki": 78
+  },
+  "total_deaths": 86
+}

@@ -9,12 +9,15 @@ import {
 import { useMemo } from "react";
 import { WARD_OBSERVER_ICON, WARD_SENTRY_ICON } from "@/lib/heroes";
 import forest from "@/assets/forest-sword.jpg";
+import { SeasonSwitch } from "@/components/SeasonSwitch";
+import { useSeason } from "@/lib/use-season";
 
 export const Route = createFileRoute("/")({
   component: Index,
 });
 
 function Index() {
+  const { season } = useSeason();
   const { data: matches = [], isLoading } = useMatches();
   const { players, global } = useMemo(() => {
     const identities = buildIdentities(matches);
@@ -36,15 +39,14 @@ function Index() {
         <h1 className="text-3xl md:text-4xl font-display text-glow">
           Бойцовский Клуб Dota 2
         </h1>
-        <div className="text-xl md:text-2xl font-display mt-1">🌟 2 Сезон 🌟</div>
-        <a
-          href="https://docs.google.com/spreadsheets/d/1eWdSEiJrhVUUe84iyFrD9SlGWktPkVfD7UXd-gaUZug/edit?gid=0#gid=0"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="text-sm md:text-base text-muted-foreground hover:text-primary hover:underline mt-1 inline-block"
-        >
-          1 Сезон
-        </a>
+        <div className="text-xl md:text-2xl font-display mt-1">🌟 {season} Сезон 🌟</div>
+        <div className="mt-3">
+          <SeasonSwitch archive />
+        </div>
+        <p className="mt-3 text-xs text-muted-foreground">
+          {season === 3 ? "Матчи с 6 ноября 2026 · МСК" : "Матчи по 5 ноября 2026 включительно · МСК"}
+          {" · Все разделы показывают выбранный сезон"}
+        </p>
         <div className="mt-4 flex flex-wrap gap-10 justify-center text-base">
           <Stat label="Игр" value={global.total_games} />
           <Stat label="Бойцов" value={global.total_players} />
@@ -127,28 +129,32 @@ function Index() {
               <RecLink
                 label="Больше всего игр"
                 value={`${global.records.most_games_player.name} — ${global.records.most_games_player.games}`}
-                to={`/player?nick=${encodeURIComponent(global.records.most_games_player.name)}`}
+                to="/player"
+                nick={global.records.most_games_player.name}
               />
             )}
             {global.records.best_winrate_player && (
               <RecLink
                 label="Лучший винрейт (от 10 игр)"
                 value={`${global.records.best_winrate_player.name} — ${global.records.best_winrate_player.winrate}%`}
-                to={`/player?nick=${encodeURIComponent(global.records.best_winrate_player.name)}`}
+                to="/player"
+                nick={global.records.best_winrate_player.name}
               />
             )}
             {global.records.most_chat_player && (
               <RecLink
                 label="Наспамил фраз"
                 value={`${global.records.most_chat_player.name} — ${global.records.most_chat_player.messages}`}
-                to={`/player?nick=${encodeURIComponent(global.records.most_chat_player.name)}`}
+                to="/player"
+                nick={global.records.most_chat_player.name}
               />
             )}
             {global.records.most_high_fives_player && (
               <RecLink
                 label="Больше всех пятюнь"
                 value={`${global.records.most_high_fives_player.name} — ${global.records.most_high_fives_player.high_fives}`}
-                to={`/player?nick=${encodeURIComponent(global.records.most_high_fives_player.name)}`}
+                to="/player"
+                nick={global.records.most_high_fives_player.name}
               />
             )}
           </ul>
@@ -191,14 +197,14 @@ function Row({ k, v }: { k: string; v: number | string }) {
   );
 }
 
-function RecLink({ label, value, to, icon, iconStyle }: { label: string; value: string; to: string; icon?: string; iconStyle?: React.CSSProperties }) {
+function RecLink({ label, value, to, nick, icon, iconStyle }: { label: string; value: string; to: string; nick?: string; icon?: string; iconStyle?: React.CSSProperties }) {
   return (
     <li className="flex justify-between gap-3 border-b border-border/40 pb-1">
       <span className="text-muted-foreground flex items-center gap-1.5">
         {icon && <img src={icon} alt="" className="w-4 h-4 inline-block" style={iconStyle} />}
         {label}
       </span>
-      <Link to={to} className="font-medium text-primary hover:underline text-right">
+      <Link to={to} search={nick ? { nick } : undefined} className="font-medium text-primary hover:underline text-right">
         {value}
       </Link>
     </li>

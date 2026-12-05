@@ -3,6 +3,7 @@ import { useState } from "react";
 import { useAdmin, logoutAdmin } from "@/lib/admin";
 import { Button } from "@/components/ui/button";
 import { Shield, LogOut, Swords, Menu, X } from "lucide-react";
+import { SeasonSwitch } from "./SeasonSwitch";
 
 const NAV = [
   { to: "/", label: "Главная" },
@@ -91,6 +92,9 @@ export function Header() {
             </Link>
           )}
         </div>
+      </div>
+      <div className="border-t border-border/40 px-4 py-2">
+        <SeasonSwitch />
       </div>
     </header>
   );

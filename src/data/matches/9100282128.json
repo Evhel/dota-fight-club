@@ -1,0 +1,609 @@
+{
+  "picks": [
+    {
+      "team": 3,
+      "hero": "Skywrath Mage",
+      "tick": 7172
+    },
+    {
+      "team": 2,
+      "hero": "Lina",
+      "tick": 8032
+    },
+    {
+      "team": 2,
+      "hero": "Dark Willow",
+      "tick": 8110
+    },
+    {
+      "team": 3,
+      "hero": "Axe",
+      "tick": 9348
+    },
+    {
+      "team": 3,
+      "hero": "Tidehunter",
+      "tick": 10202
+    },
+    {
+      "team": 2,
+      "hero": "Rubick",
+      "tick": 11098
+    },
+    {
+      "team": 2,
+      "hero": "Viper",
+      "tick": 12490
+    },
+    {
+      "team": 3,
+      "hero": "Anti-Mage",
+      "tick": 15282
+    },
+    {
+      "team": 3,
+      "hero": "Wraith King",
+      "tick": 16198
+    },
+    {
+      "team": 2,
+      "hero": "Sven",
+      "tick": 19714
+    }
+  ],
+  "bans": [
+    {
+      "team": 2,
+      "hero": "Abaddon",
+      "tick": 1818
+    },
+    {
+      "team": 3,
+      "hero": "Void Spirit",
+      "tick": 3252
+    },
+    {
+      "team": 2,
+      "hero": "Outworld Devourer",
+      "tick": 4448
+    },
+    {
+      "team": 3,
+      "hero": "Huskar",
+      "tick": 4508
+    },
+    {
+      "team": 2,
+      "hero": "Nyx Assassin",
+      "tick": 6008
+    },
+    {
+      "team": 3,
+      "hero": "Death Prophet",
+      "tick": 6656
+    }
+  ],
+  "draft_order": [
+    {
+      "team": 2,
+      "hero": "Abaddon",
+      "tick": 1818,
+      "order": 0,
+      "game_time_sec": 60.6
+    },
+    {
+      "team": 3,
+      "hero": "Void Spirit",
+      "tick": 3252,
+      "order": 1,
+      "game_time_sec": 108.4
+    },
+    {
+      "team": 2,
+      "hero": "Outworld Devourer",
+      "tick": 4448,
+      "order": 2,
+      "game_time_sec": 148.26666666666668
+    },
+    {
+      "team": 3,
+      "hero": "Huskar",
+      "tick": 4508,
+      "order": 3,
+      "game_time_sec": 150.26666666666668
+    },
+    {
+      "team": 2,
+      "hero": "Nyx Assassin",
+      "tick": 6008,
+      "order": 4,
+      "game_time_sec": 200.26666666666668
+    },
+    {
+      "team": 3,
+      "hero": "Death Prophet",
+      "tick": 6656,
+      "order": 5,
+      "game_time_sec": 221.86666666666667
+    },
+    {
+      "team": 3,
+      "hero": "Skywrath Mage",
+      "tick": 7172,
+      "order": 6,
+      "game_time_sec": 239.06666666666666
+    },
+    {
+      "team": 2,
+      "hero": "Lina",
+      "tick": 8032,
+      "order": 7,
+      "game_time_sec": 267.73333333333335
+    },
+    {
+      "team": 2,
+      "hero": "Dark Willow",
+      "tick": 8110,
+      "order": 8,
+      "game_time_sec": 270.3333333333333
+    },
+    {
+      "team": 3,
+      "hero": "Axe",
+      "tick": 9348,
+      "order": 9,
+      "game_time_sec": 311.6
+    },
+    {
+      "team": 3,
+      "hero": "Tidehunter",
+      "tick": 10202,
+      "order": 10,
+      "game_time_sec": 340.06666666666666
+    },
+    {
+      "team": 2,
+      "hero": "Rubick",
+      "tick": 11098,
+      "order": 11,
+      "game_time_sec": 369.93333333333334
+    },
+    {
+      "team": 2,
+      "hero": "Viper",
+      "tick": 12490,
+      "order": 12,
+      "game_time_sec": 416.3333333333333
+    },
+    {
+      "team": 3,
+      "hero": "Anti-Mage",
+      "tick": 15282,
+      "order": 13,
+      "game_time_sec": 509.4
+    },
+    {
+      "team": 3,
+      "hero": "Wraith King",
+      "tick": 16198,
+      "order": 14,
+      "game_time_sec": 539.9333333333333
+    },
+    {
+      "team": 2,
+      "hero": "Sven",
+      "tick": 19714,
+      "order": 15,
+      "game_time_sec": 657.1333333333333
+    }
+  ],
+  "has_draft": true,
+  "draft_duration_minutes": 9.94,
+  "wards_placed": {
+    "Профессор вкусных каш": {
+      "observer": 3,
+      "sentry": 7,
+      "total": 10
+    },
+    "Osaki": {
+      "observer": 11,
+      "sentry": 21,
+      "total": 32
+    },
+    "Donnie": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "Davros": {
+      "observer": 1,
+      "sentry": 1,
+      "total": 2
+    },
+    "L": {
+      "observer": 1,
+      "sentry": 0,
+      "total": 1
+    },
+    "???&": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "P0Druga": {
+      "observer": 10,
+      "sentry": 29,
+      "total": 39
+    },
+    "Облепиховая мышь": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "jMogwai": {
+      "observer": 3,
+      "sentry": 0,
+      "total": 3
+    },
+    "Communication": {
+      "observer": 7,
+      "sentry": 9,
+      "total": 16
+    }
+  },
+  "wards_destroyed": {
+    "Профессор вкусных каш": {
+      "observer": 0,
+      "sentry": 1,
+      "total": 1
+    },
+    "Osaki": {
+      "observer": 1,
+      "sentry": 5,
+      "total": 6
+    },
+    "Donnie": {
+      "observer": 0,
+      "sentry": 1,
+      "total": 1
+    },
+    "Davros": {
+      "observer": 0,
+      "sentry": 1,
+      "total": 1
+    },
+    "L": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "???&": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "P0Druga": {
+      "observer": 2,
+      "sentry": 7,
+      "total": 9
+    },
+    "Облепиховая мышь": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "jMogwai": {
+      "observer": 1,
+      "sentry": 0,
+      "total": 1
+    },
+    "Communication": {
+      "observer": 0,
+      "sentry": 1,
+      "total": 1
+    }
+  },
+  "high_fives": {
+    "Профессор вкусных каш": 0,
+    "Osaki": 0,
+    "Donnie": 4,
+    "Davros": 0,
+    "L": 0,
+    "???&": 0,
+    "P0Druga": 0,
+    "Облепиховая мышь": 0,
+    "jMogwai": 1,
+    "Communication": 0
+  },
+  "stuns_dealt": {
+    "Профессор вкусных каш": 99.84,
+    "Osaki": 279.96,
+    "Donnie": 77.85,
+    "Davros": 0.0,
+    "L": 89.43,
+    "???&": 79.06,
+    "P0Druga": 0.0,
+    "Облепиховая мышь": 88.33,
+    "jMogwai": 27.5,
+    "Communication": 132.1
+  },
+  "damage_taken": {
+    "Профессор вкусных каш": 15831,
+    "Osaki": 17841,
+    "Donnie": 36572,
+    "Davros": 26798,
+    "L": 20823,
+    "???&": 26118,
+    "P0Druga": 9539,
+    "Облепиховая мышь": 28721,
+    "jMogwai": 35471,
+    "Communication": 21063
+  },
+  "chat_after_draft": [
+    {
+      "tick": 22788,
+      "channel": "all",
+      "player_slot": 2,
+      "text": "всех приветствую всем саламалейкум"
+    },
+    {
+      "tick": 55676,
+      "channel": "all",
+      "player_slot": 8,
+      "text": "г"
+    },
+    {
+      "tick": 100080,
+      "channel": "all",
+      "player_slot": 2,
+      "text": "я тебя потряс?"
+    },
+    {
+      "tick": 104688,
+      "channel": "all",
+      "player_slot": 0,
+      "text": "fffffff"
+    }
+  ],
+  "chat_message_count": 4,
+  "wards_events_count": 103,
+  "radiant_team_info": {
+    "team_name": "CuKATOP",
+    "team_tag": "CKTP",
+    "team_id": 1302077
+  },
+  "dire_team_info": {
+    "team_name": "dlya trenirovok",
+    "team_tag": "DLT",
+    "team_id": 1387268
+  },
+  "data_quality": {
+    "parse_error": null,
+    "events_source": "gem-0.14.0",
+    "terminal_stats_source": "replay_match_details",
+    "parser_version": "1.1.1"
+  },
+  "match_id": 9100282128,
+  "game_mode_id": 16,
+  "game_mode": "Captain's Draft",
+  "league_id": 0,
+  "winner": "dire",
+  "start_timestamp": 1795299052,
+  "start_time": "2026-11-21T22:10:52Z",
+  "start_time_source": "replay_match_details",
+  "duration_seconds": 2622,
+  "duration_minutes": 43.7,
+  "radiant_team": [
+    {
+      "nickname": "Профессор вкусных каш",
+      "steam_id": "76561198069163159",
+      "hero": "Rubick"
+    },
+    {
+      "nickname": "Osaki",
+      "steam_id": "76561198306408521",
+      "hero": "Dark Willow"
+    },
+    {
+      "nickname": "Donnie",
+      "steam_id": "76561198108151943",
+      "hero": "Sven"
+    },
+    {
+      "nickname": "Davros",
+      "steam_id": "76561198262536558",
+      "hero": "Viper"
+    },
+    {
+      "nickname": "L",
+      "steam_id": "76561198049592046",
+      "hero": "Lina"
+    }
+  ],
+  "dire_team": [
+    {
+      "nickname": "???&",
+      "steam_id": "76561198024572250",
+      "hero": "Wraith King"
+    },
+    {
+      "nickname": "P0Druga",
+      "steam_id": "76561199783912739",
+      "hero": "Skywrath Mage"
+    },
+    {
+      "nickname": "Облепиховая мышь",
+      "steam_id": "76561198870458846",
+      "hero": "Tidehunter"
+    },
+    {
+      "nickname": "jMogwai",
+      "steam_id": "76561198025641132",
+      "hero": "Anti-Mage"
+    },
+    {
+      "nickname": "Communication",
+      "steam_id": "76561199222816532",
+      "hero": "Axe"
+    }
+  ],
+  "kda": {
+    "Профессор вкусных каш": {
+      "kills": 9,
+      "deaths": 6,
+      "assists": 8,
+      "kda_ratio": 2.83
+    },
+    "Osaki": {
+      "kills": 3,
+      "deaths": 11,
+      "assists": 10,
+      "kda_ratio": 1.18
+    },
+    "Donnie": {
+      "kills": 4,
+      "deaths": 10,
+      "assists": 13,
+      "kda_ratio": 1.7
+    },
+    "Davros": {
+      "kills": 3,
+      "deaths": 9,
+      "assists": 11,
+      "kda_ratio": 1.56
+    },
+    "L": {
+      "kills": 7,
+      "deaths": 10,
+      "assists": 5,
+      "kda_ratio": 1.2
+    },
+    "???&": {
+      "kills": 12,
+      "deaths": 4,
+      "assists": 10,
+      "kda_ratio": 5.5
+    },
+    "P0Druga": {
+      "kills": 1,
+      "deaths": 6,
+      "assists": 26,
+      "kda_ratio": 4.5
+    },
+    "Облепиховая мышь": {
+      "kills": 10,
+      "deaths": 6,
+      "assists": 22,
+      "kda_ratio": 5.33
+    },
+    "jMogwai": {
+      "kills": 7,
+      "deaths": 5,
+      "assists": 9,
+      "kda_ratio": 3.2
+    },
+    "Communication": {
+      "kills": 16,
+      "deaths": 6,
+      "assists": 19,
+      "kda_ratio": 5.83
+    }
+  },
+  "net_worth": {
+    "Профессор вкусных каш": 11634,
+    "Osaki": 6307,
+    "Donnie": 18218,
+    "Davros": 14714,
+    "L": 18402,
+    "???&": 28699,
+    "P0Druga": 10332,
+    "Облепиховая мышь": 23010,
+    "jMogwai": 23115,
+    "Communication": 19019
+  },
+  "last_hits": {
+    "Профессор вкусных каш": 101,
+    "Osaki": 63,
+    "Donnie": 402,
+    "Davros": 291,
+    "L": 353,
+    "???&": 450,
+    "P0Druga": 20,
+    "Облепиховая мышь": 246,
+    "jMogwai": 339,
+    "Communication": 174
+  },
+  "denies": {
+    "Профессор вкусных каш": 6,
+    "Osaki": 0,
+    "Donnie": 15,
+    "Davros": 17,
+    "L": 6,
+    "???&": 1,
+    "P0Druga": 0,
+    "Облепиховая мышь": 11,
+    "jMogwai": 20,
+    "Communication": 2
+  },
+  "gold_per_minute": {
+    "Профессор вкусных каш": 336,
+    "Osaki": 219,
+    "Donnie": 534,
+    "Davros": 412,
+    "L": 467,
+    "???&": 674,
+    "P0Druga": 284,
+    "Облепиховая мышь": 561,
+    "jMogwai": 577,
+    "Communication": 508
+  },
+  "xp_per_minute": {
+    "Профессор вкусных каш": 595,
+    "Osaki": 430,
+    "Donnie": 748,
+    "Davros": 643,
+    "L": 813,
+    "???&": 976,
+    "P0Druga": 597,
+    "Облепиховая мышь": 979,
+    "jMogwai": 968,
+    "Communication": 919
+  },
+  "hero_damage": {
+    "Профессор вкусных каш": 18438,
+    "Osaki": 9969,
+    "Donnie": 26829,
+    "Davros": 28554,
+    "L": 37812,
+    "???&": 26306,
+    "P0Druga": 15503,
+    "Облепиховая мышь": 26631,
+    "jMogwai": 22371,
+    "Communication": 30265
+  },
+  "hero_healing": {
+    "Профессор вкусных каш": 0,
+    "Osaki": 0,
+    "Donnie": 0,
+    "Davros": 0,
+    "L": 0,
+    "???&": 0,
+    "P0Druga": 0,
+    "Облепиховая мышь": 5654,
+    "jMogwai": 0,
+    "Communication": 0
+  },
+  "tower_damage": {
+    "Профессор вкусных каш": 47,
+    "Osaki": 0,
+    "Donnie": 900,
+    "Davros": 470,
+    "L": 1155,
+    "???&": 17937,
+    "P0Druga": 176,
+    "Облепиховая мышь": 3697,
+    "jMogwai": 5550,
+    "Communication": 498
+  },
+  "total_deaths": 73
+}
