@@ -1,0 +1,651 @@
+{
+  "picks": [
+    {
+      "team": 3,
+      "hero": "Abaddon",
+      "tick": 9966
+    },
+    {
+      "team": 2,
+      "hero": "Lich",
+      "tick": 10838
+    },
+    {
+      "team": 2,
+      "hero": "Tidehunter",
+      "tick": 11584
+    },
+    {
+      "team": 3,
+      "hero": "Vengeful Spirit",
+      "tick": 12456
+    },
+    {
+      "team": 3,
+      "hero": "Tiny",
+      "tick": 13486
+    },
+    {
+      "team": 2,
+      "hero": "Ring Master",
+      "tick": 14804
+    },
+    {
+      "team": 2,
+      "hero": "Invoker",
+      "tick": 15704
+    },
+    {
+      "team": 3,
+      "hero": "Venomancer",
+      "tick": 17282
+    },
+    {
+      "team": 3,
+      "hero": "Monkey King",
+      "tick": 18438
+    },
+    {
+      "team": 2,
+      "hero": "Terrorblade",
+      "tick": 18916
+    }
+  ],
+  "bans": [
+    {
+      "team": 2,
+      "hero": "Timbersaw",
+      "tick": 2164
+    },
+    {
+      "team": 3,
+      "hero": "Ember Spirit",
+      "tick": 2254
+    },
+    {
+      "team": 2,
+      "hero": "Winter Wyvern",
+      "tick": 4272
+    },
+    {
+      "team": 3,
+      "hero": "Pangolier",
+      "tick": 5140
+    },
+    {
+      "team": 2,
+      "hero": "Witch Doctor",
+      "tick": 6562
+    },
+    {
+      "team": 3,
+      "hero": "Puck",
+      "tick": 8992
+    }
+  ],
+  "draft_order": [
+    {
+      "team": 2,
+      "hero": "Timbersaw",
+      "tick": 2164,
+      "order": 0,
+      "game_time_sec": 72.13333333333334
+    },
+    {
+      "team": 3,
+      "hero": "Ember Spirit",
+      "tick": 2254,
+      "order": 1,
+      "game_time_sec": 75.13333333333334
+    },
+    {
+      "team": 2,
+      "hero": "Winter Wyvern",
+      "tick": 4272,
+      "order": 2,
+      "game_time_sec": 142.4
+    },
+    {
+      "team": 3,
+      "hero": "Pangolier",
+      "tick": 5140,
+      "order": 3,
+      "game_time_sec": 171.33333333333334
+    },
+    {
+      "team": 2,
+      "hero": "Witch Doctor",
+      "tick": 6562,
+      "order": 4,
+      "game_time_sec": 218.73333333333332
+    },
+    {
+      "team": 3,
+      "hero": "Puck",
+      "tick": 8992,
+      "order": 5,
+      "game_time_sec": 299.73333333333335
+    },
+    {
+      "team": 3,
+      "hero": "Abaddon",
+      "tick": 9966,
+      "order": 6,
+      "game_time_sec": 332.2
+    },
+    {
+      "team": 2,
+      "hero": "Lich",
+      "tick": 10838,
+      "order": 7,
+      "game_time_sec": 361.26666666666665
+    },
+    {
+      "team": 2,
+      "hero": "Tidehunter",
+      "tick": 11584,
+      "order": 8,
+      "game_time_sec": 386.1333333333333
+    },
+    {
+      "team": 3,
+      "hero": "Vengeful Spirit",
+      "tick": 12456,
+      "order": 9,
+      "game_time_sec": 415.2
+    },
+    {
+      "team": 3,
+      "hero": "Tiny",
+      "tick": 13486,
+      "order": 10,
+      "game_time_sec": 449.53333333333336
+    },
+    {
+      "team": 2,
+      "hero": "Ring Master",
+      "tick": 14804,
+      "order": 11,
+      "game_time_sec": 493.46666666666664
+    },
+    {
+      "team": 2,
+      "hero": "Invoker",
+      "tick": 15704,
+      "order": 12,
+      "game_time_sec": 523.4666666666667
+    },
+    {
+      "team": 3,
+      "hero": "Venomancer",
+      "tick": 17282,
+      "order": 13,
+      "game_time_sec": 576.0666666666667
+    },
+    {
+      "team": 3,
+      "hero": "Monkey King",
+      "tick": 18438,
+      "order": 14,
+      "game_time_sec": 614.6
+    },
+    {
+      "team": 2,
+      "hero": "Terrorblade",
+      "tick": 18916,
+      "order": 15,
+      "game_time_sec": 630.5333333333333
+    }
+  ],
+  "has_draft": true,
+  "draft_duration_minutes": 9.31,
+  "wards_placed": {
+    "Donnie": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "Noxxion": {
+      "observer": 5,
+      "sentry": 7,
+      "total": 12
+    },
+    "Communication": {
+      "observer": 7,
+      "sentry": 20,
+      "total": 27
+    },
+    "Davros": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "Palich": {
+      "observer": 0,
+      "sentry": 1,
+      "total": 1
+    },
+    "???&": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "nerd": {
+      "observer": 1,
+      "sentry": 0,
+      "total": 1
+    },
+    "Skeletroniks": {
+      "observer": 3,
+      "sentry": 11,
+      "total": 14
+    },
+    "Rodger": {
+      "observer": 4,
+      "sentry": 0,
+      "total": 4
+    },
+    "Gaydolf Niggler": {
+      "observer": 5,
+      "sentry": 15,
+      "total": 20
+    }
+  },
+  "wards_destroyed": {
+    "Donnie": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "Noxxion": {
+      "observer": 1,
+      "sentry": 4,
+      "total": 5
+    },
+    "Communication": {
+      "observer": 2,
+      "sentry": 7,
+      "total": 9
+    },
+    "Davros": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "Palich": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "???&": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "nerd": {
+      "observer": 0,
+      "sentry": 2,
+      "total": 2
+    },
+    "Skeletroniks": {
+      "observer": 2,
+      "sentry": 3,
+      "total": 5
+    },
+    "Rodger": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "Gaydolf Niggler": {
+      "observer": 1,
+      "sentry": 11,
+      "total": 12
+    }
+  },
+  "high_fives": {
+    "Donnie": 0,
+    "Noxxion": 0,
+    "Communication": 0,
+    "Davros": 0,
+    "Palich": 0,
+    "???&": 0,
+    "nerd": 0,
+    "Skeletroniks": 0,
+    "Rodger": 0,
+    "Gaydolf Niggler": 0
+  },
+  "stuns_dealt": {
+    "Donnie": 0.0,
+    "Noxxion": 55.56,
+    "Communication": 78.96,
+    "Davros": 49.88,
+    "Palich": 85.17,
+    "???&": 100.0,
+    "nerd": 0.0,
+    "Skeletroniks": 73.67,
+    "Rodger": 17.4,
+    "Gaydolf Niggler": 0.0
+  },
+  "damage_taken": {
+    "Donnie": 19292,
+    "Noxxion": 14899,
+    "Communication": 15993,
+    "Davros": 25336,
+    "Palich": 17189,
+    "???&": 18165,
+    "nerd": 14203,
+    "Skeletroniks": 11682,
+    "Rodger": 17876,
+    "Gaydolf Niggler": 9898
+  },
+  "chat_after_draft": [
+    {
+      "tick": 22524,
+      "channel": "all",
+      "player_slot": 4,
+      "text": "Рофл макакич "
+    },
+    {
+      "tick": 23326,
+      "channel": "all",
+      "player_slot": 0,
+      "text": "ГЕРА"
+    },
+    {
+      "tick": 23450,
+      "channel": "all",
+      "player_slot": 0,
+      "text": "КАК ТЫ БРАТ МОЙ"
+    },
+    {
+      "tick": 23642,
+      "channel": "all",
+      "player_slot": 6,
+      "text": "^_^"
+    },
+    {
+      "tick": 23662,
+      "channel": "all",
+      "player_slot": 3,
+      "text": "вылетел"
+    },
+    {
+      "tick": 23866,
+      "channel": "all",
+      "player_slot": 0,
+      "text": "СХЛЕСТНЕМСЯ КАК МУЖИКИ"
+    },
+    {
+      "tick": 24246,
+      "channel": "all",
+      "player_slot": 3,
+      "text": "^____________^"
+    },
+    {
+      "tick": 24794,
+      "channel": "all",
+      "player_slot": 0,
+      "text": "Э"
+    },
+    {
+      "tick": 24908,
+      "channel": "all",
+      "player_slot": 0,
+      "text": "Я ЖЕ СКАЗАЛ 1Х1"
+    },
+    {
+      "tick": 75040,
+      "channel": "all",
+      "player_slot": 1,
+      "text": "не сносите"
+    },
+    {
+      "tick": 84332,
+      "channel": "all",
+      "player_slot": 8,
+      "text": "gg"
+    }
+  ],
+  "chat_message_count": 11,
+  "wards_events_count": 79,
+  "radiant_team_info": {
+    "team_name": "Veronika SuperStar",
+    "team_tag": "VeronikaSS",
+    "team_id": 4213499
+  },
+  "dire_team_info": {
+    "team_name": "dlya trenirovok",
+    "team_tag": "DLT",
+    "team_id": 1387268
+  },
+  "data_quality": {
+    "parse_error": null,
+    "events_source": "gem-0.14.0",
+    "terminal_stats_source": "replay_match_details",
+    "parser_version": "1.1.1"
+  },
+  "match_id": 9122175596,
+  "game_mode_id": 16,
+  "game_mode": "Captain's Draft",
+  "league_id": 0,
+  "winner": "dire",
+  "start_timestamp": 1796500414,
+  "start_time": "2026-12-05T19:53:34Z",
+  "start_time_source": "replay_match_details",
+  "duration_seconds": 1969,
+  "duration_minutes": 32.82,
+  "radiant_team": [
+    {
+      "nickname": "Donnie",
+      "steam_id": "76561198108151943",
+      "hero": "Terrorblade"
+    },
+    {
+      "nickname": "Noxxion",
+      "steam_id": "76561198072867743",
+      "hero": "Ring Master"
+    },
+    {
+      "nickname": "Communication",
+      "steam_id": "76561199222816532",
+      "hero": "Lich"
+    },
+    {
+      "nickname": "Davros",
+      "steam_id": "76561198262536558",
+      "hero": "Tidehunter"
+    },
+    {
+      "nickname": "Palich",
+      "steam_id": "76561198107147646",
+      "hero": "Invoker"
+    }
+  ],
+  "dire_team": [
+    {
+      "nickname": "???&",
+      "steam_id": "76561198024572250",
+      "hero": "Monkey King"
+    },
+    {
+      "nickname": "nerd",
+      "steam_id": "76561198074554802",
+      "hero": "Abaddon"
+    },
+    {
+      "nickname": "Skeletroniks",
+      "steam_id": "76561198126256414",
+      "hero": "Vengeful Spirit"
+    },
+    {
+      "nickname": "Rodger",
+      "steam_id": "76561198119508100",
+      "hero": "Tiny"
+    },
+    {
+      "nickname": "Gaydolf Niggler",
+      "steam_id": "76561198307787926",
+      "hero": "Venomancer"
+    }
+  ],
+  "kda": {
+    "Donnie": {
+      "kills": 6,
+      "deaths": 6,
+      "assists": 6,
+      "kda_ratio": 2.0
+    },
+    "Noxxion": {
+      "kills": 2,
+      "deaths": 11,
+      "assists": 4,
+      "kda_ratio": 0.55
+    },
+    "Communication": {
+      "kills": 4,
+      "deaths": 8,
+      "assists": 9,
+      "kda_ratio": 1.62
+    },
+    "Davros": {
+      "kills": 3,
+      "deaths": 9,
+      "assists": 5,
+      "kda_ratio": 0.89
+    },
+    "Palich": {
+      "kills": 1,
+      "deaths": 9,
+      "assists": 7,
+      "kda_ratio": 0.89
+    },
+    "???&": {
+      "kills": 25,
+      "deaths": 1,
+      "assists": 12,
+      "kda_ratio": 37.0
+    },
+    "nerd": {
+      "kills": 1,
+      "deaths": 5,
+      "assists": 24,
+      "kda_ratio": 5.0
+    },
+    "Skeletroniks": {
+      "kills": 4,
+      "deaths": 5,
+      "assists": 22,
+      "kda_ratio": 5.2
+    },
+    "Rodger": {
+      "kills": 9,
+      "deaths": 3,
+      "assists": 15,
+      "kda_ratio": 8.0
+    },
+    "Gaydolf Niggler": {
+      "kills": 4,
+      "deaths": 3,
+      "assists": 27,
+      "kda_ratio": 10.33
+    }
+  },
+  "net_worth": {
+    "Donnie": 14566,
+    "Noxxion": 5046,
+    "Communication": 4650,
+    "Davros": 8395,
+    "Palich": 5943,
+    "???&": 27565,
+    "nerd": 14838,
+    "Skeletroniks": 9527,
+    "Rodger": 15122,
+    "Gaydolf Niggler": 9159
+  },
+  "last_hits": {
+    "Donnie": 229,
+    "Noxxion": 17,
+    "Communication": 33,
+    "Davros": 132,
+    "Palich": 84,
+    "???&": 311,
+    "nerd": 182,
+    "Skeletroniks": 22,
+    "Rodger": 140,
+    "Gaydolf Niggler": 49
+  },
+  "denies": {
+    "Donnie": 15,
+    "Noxxion": 2,
+    "Communication": 7,
+    "Davros": 2,
+    "Palich": 5,
+    "???&": 9,
+    "nerd": 8,
+    "Skeletroniks": 4,
+    "Rodger": 14,
+    "Gaydolf Niggler": 7
+  },
+  "gold_per_minute": {
+    "Donnie": 453,
+    "Noxxion": 172,
+    "Communication": 223,
+    "Davros": 303,
+    "Palich": 256,
+    "???&": 831,
+    "nerd": 483,
+    "Skeletroniks": 309,
+    "Rodger": 477,
+    "Gaydolf Niggler": 327
+  },
+  "xp_per_minute": {
+    "Donnie": 498,
+    "Noxxion": 377,
+    "Communication": 350,
+    "Davros": 414,
+    "Palich": 374,
+    "???&": 934,
+    "nerd": 727,
+    "Skeletroniks": 540,
+    "Rodger": 772,
+    "Gaydolf Niggler": 511
+  },
+  "hero_damage": {
+    "Donnie": 19857,
+    "Noxxion": 12624,
+    "Communication": 15327,
+    "Davros": 10690,
+    "Palich": 13326,
+    "???&": 33843,
+    "nerd": 13323,
+    "Skeletroniks": 10953,
+    "Rodger": 20112,
+    "Gaydolf Niggler": 14478
+  },
+  "hero_healing": {
+    "Donnie": 0,
+    "Noxxion": 0,
+    "Communication": 319,
+    "Davros": 1199,
+    "Palich": 0,
+    "???&": 0,
+    "nerd": 10228,
+    "Skeletroniks": 0,
+    "Rodger": 0,
+    "Gaydolf Niggler": 85
+  },
+  "tower_damage": {
+    "Donnie": 62,
+    "Noxxion": 0,
+    "Communication": 0,
+    "Davros": 0,
+    "Palich": 377,
+    "???&": 23766,
+    "nerd": 1686,
+    "Skeletroniks": 830,
+    "Rodger": 1213,
+    "Gaydolf Niggler": 2166
+  },
+  "total_deaths": 60
+}
