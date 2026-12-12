@@ -1,0 +1,873 @@
+{
+  "picks": [
+    {
+      "team": 2,
+      "hero": "Witch Doctor",
+      "tick": 7142
+    },
+    {
+      "team": 3,
+      "hero": "Spirit Breaker",
+      "tick": 8050
+    },
+    {
+      "team": 3,
+      "hero": "Warlock",
+      "tick": 14022
+    },
+    {
+      "team": 2,
+      "hero": "Primal Beast",
+      "tick": 14848
+    },
+    {
+      "team": 2,
+      "hero": "Shadow Shaman",
+      "tick": 16190
+    },
+    {
+      "team": 3,
+      "hero": "Dark Seer",
+      "tick": 16988
+    },
+    {
+      "team": 3,
+      "hero": "Abaddon",
+      "tick": 17804
+    },
+    {
+      "team": 2,
+      "hero": "Mars",
+      "tick": 19800
+    },
+    {
+      "team": 2,
+      "hero": "Phantom Assassin",
+      "tick": 22762
+    },
+    {
+      "team": 3,
+      "hero": "Earthshaker",
+      "tick": 23550
+    }
+  ],
+  "bans": [
+    {
+      "team": 2,
+      "hero": "Riki",
+      "tick": 998
+    },
+    {
+      "team": 3,
+      "hero": "Clinkz",
+      "tick": 1258
+    },
+    {
+      "team": 3,
+      "hero": "Lich",
+      "tick": 1316
+    },
+    {
+      "team": 2,
+      "hero": "Techies",
+      "tick": 1358
+    },
+    {
+      "team": 3,
+      "hero": "Dazzle",
+      "tick": 2960
+    },
+    {
+      "team": 3,
+      "hero": "Ancient Apparition",
+      "tick": 5592
+    },
+    {
+      "team": 2,
+      "hero": "Ember Spirit",
+      "tick": 6738
+    },
+    {
+      "team": 2,
+      "hero": "Brewmaster",
+      "tick": 8926
+    },
+    {
+      "team": 3,
+      "hero": "Monkey King",
+      "tick": 10952
+    },
+    {
+      "team": 3,
+      "hero": "Void Spirit",
+      "tick": 12590
+    },
+    {
+      "team": 3,
+      "hero": "Lifestealer",
+      "tick": 20118
+    },
+    {
+      "team": 2,
+      "hero": "Slark",
+      "tick": 20894
+    },
+    {
+      "team": 3,
+      "hero": "Queen of Pain",
+      "tick": 21820
+    },
+    {
+      "team": 2,
+      "hero": "Bloodseeker",
+      "tick": 21932
+    }
+  ],
+  "draft_order": [
+    {
+      "team": 2,
+      "hero": "Riki",
+      "tick": 998,
+      "order": 0,
+      "game_time_sec": 33.266666666666666
+    },
+    {
+      "team": 3,
+      "hero": "Clinkz",
+      "tick": 1258,
+      "order": 1,
+      "game_time_sec": 41.93333333333333
+    },
+    {
+      "team": 3,
+      "hero": "Lich",
+      "tick": 1316,
+      "order": 2,
+      "game_time_sec": 43.86666666666667
+    },
+    {
+      "team": 2,
+      "hero": "Techies",
+      "tick": 1358,
+      "order": 3,
+      "game_time_sec": 45.266666666666666
+    },
+    {
+      "team": 3,
+      "hero": "Dazzle",
+      "tick": 2960,
+      "order": 4,
+      "game_time_sec": 98.66666666666667
+    },
+    {
+      "team": 3,
+      "hero": "Ancient Apparition",
+      "tick": 5592,
+      "order": 5,
+      "game_time_sec": 186.4
+    },
+    {
+      "team": 2,
+      "hero": "Ember Spirit",
+      "tick": 6738,
+      "order": 6,
+      "game_time_sec": 224.6
+    },
+    {
+      "team": 2,
+      "hero": "Witch Doctor",
+      "tick": 7142,
+      "order": 7,
+      "game_time_sec": 238.06666666666666
+    },
+    {
+      "team": 3,
+      "hero": "Spirit Breaker",
+      "tick": 8050,
+      "order": 8,
+      "game_time_sec": 268.3333333333333
+    },
+    {
+      "team": 2,
+      "hero": "Brewmaster",
+      "tick": 8926,
+      "order": 9,
+      "game_time_sec": 297.53333333333336
+    },
+    {
+      "team": 3,
+      "hero": "Monkey King",
+      "tick": 10952,
+      "order": 10,
+      "game_time_sec": 365.06666666666666
+    },
+    {
+      "team": 3,
+      "hero": "Void Spirit",
+      "tick": 12590,
+      "order": 11,
+      "game_time_sec": 419.6666666666667
+    },
+    {
+      "team": 3,
+      "hero": "Warlock",
+      "tick": 14022,
+      "order": 12,
+      "game_time_sec": 467.4
+    },
+    {
+      "team": 2,
+      "hero": "Primal Beast",
+      "tick": 14848,
+      "order": 13,
+      "game_time_sec": 494.93333333333334
+    },
+    {
+      "team": 2,
+      "hero": "Shadow Shaman",
+      "tick": 16190,
+      "order": 14,
+      "game_time_sec": 539.6666666666666
+    },
+    {
+      "team": 3,
+      "hero": "Dark Seer",
+      "tick": 16988,
+      "order": 15,
+      "game_time_sec": 566.2666666666667
+    },
+    {
+      "team": 3,
+      "hero": "Abaddon",
+      "tick": 17804,
+      "order": 16,
+      "game_time_sec": 593.4666666666667
+    },
+    {
+      "team": 2,
+      "hero": "Mars",
+      "tick": 19800,
+      "order": 17,
+      "game_time_sec": 660.0
+    },
+    {
+      "team": 3,
+      "hero": "Lifestealer",
+      "tick": 20118,
+      "order": 18,
+      "game_time_sec": 670.6
+    },
+    {
+      "team": 2,
+      "hero": "Slark",
+      "tick": 20894,
+      "order": 19,
+      "game_time_sec": 696.4666666666667
+    },
+    {
+      "team": 3,
+      "hero": "Queen of Pain",
+      "tick": 21820,
+      "order": 20,
+      "game_time_sec": 727.3333333333334
+    },
+    {
+      "team": 2,
+      "hero": "Bloodseeker",
+      "tick": 21932,
+      "order": 21,
+      "game_time_sec": 731.0666666666667
+    },
+    {
+      "team": 2,
+      "hero": "Phantom Assassin",
+      "tick": 22762,
+      "order": 22,
+      "game_time_sec": 758.7333333333333
+    },
+    {
+      "team": 3,
+      "hero": "Earthshaker",
+      "tick": 23550,
+      "order": 23,
+      "game_time_sec": 785.0
+    }
+  ],
+  "has_draft": true,
+  "draft_duration_minutes": 12.53,
+  "wards_placed": {
+    "nerd": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "Communication": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "Skeletroniks": {
+      "observer": 5,
+      "sentry": 9,
+      "total": 14
+    },
+    "Rodger": {
+      "observer": 3,
+      "sentry": 0,
+      "total": 3
+    },
+    "P0Druga": {
+      "observer": 6,
+      "sentry": 23,
+      "total": 29
+    },
+    "???&": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "Donnie": {
+      "observer": 1,
+      "sentry": 0,
+      "total": 1
+    },
+    "Noxxion": {
+      "observer": 6,
+      "sentry": 11,
+      "total": 17
+    },
+    "Davros": {
+      "observer": 8,
+      "sentry": 13,
+      "total": 21
+    },
+    "Palich": {
+      "observer": 1,
+      "sentry": 1,
+      "total": 2
+    }
+  },
+  "wards_destroyed": {
+    "nerd": {
+      "observer": 1,
+      "sentry": 0,
+      "total": 1
+    },
+    "Communication": {
+      "observer": 1,
+      "sentry": 0,
+      "total": 1
+    },
+    "Skeletroniks": {
+      "observer": 2,
+      "sentry": 1,
+      "total": 3
+    },
+    "Rodger": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "P0Druga": {
+      "observer": 4,
+      "sentry": 8,
+      "total": 12
+    },
+    "???&": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "Donnie": {
+      "observer": 1,
+      "sentry": 0,
+      "total": 1
+    },
+    "Noxxion": {
+      "observer": 0,
+      "sentry": 10,
+      "total": 10
+    },
+    "Davros": {
+      "observer": 2,
+      "sentry": 6,
+      "total": 8
+    },
+    "Palich": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    }
+  },
+  "high_fives": {
+    "nerd": 0,
+    "Communication": 0,
+    "Skeletroniks": 0,
+    "Rodger": 1,
+    "P0Druga": 0,
+    "???&": 0,
+    "Donnie": 2,
+    "Noxxion": 0,
+    "Davros": 0,
+    "Palich": 0
+  },
+  "stuns_dealt": {
+    "nerd": 0.0,
+    "Communication": 107.65,
+    "Skeletroniks": 88.12,
+    "Rodger": 148.33,
+    "P0Druga": 143.98,
+    "???&": 0.0,
+    "Donnie": 266.74,
+    "Noxxion": 20.8,
+    "Davros": 150.15,
+    "Palich": 16.62
+  },
+  "damage_taken": {
+    "nerd": 27198,
+    "Communication": 24212,
+    "Skeletroniks": 13707,
+    "Rodger": 33444,
+    "P0Druga": 13730,
+    "???&": 16420,
+    "Donnie": 12660,
+    "Noxxion": 10191,
+    "Davros": 18683,
+    "Palich": 14593
+  },
+  "chat_after_draft": [
+    {
+      "tick": 27124,
+      "channel": "all",
+      "player_slot": 0,
+      "text": "ждем дашу"
+    },
+    {
+      "tick": 28232,
+      "channel": "all",
+      "player_slot": 8,
+      "text": "Все арахнофобы на самом деле латентные пауки."
+    },
+    {
+      "tick": 28526,
+      "channel": "all",
+      "player_slot": 6,
+      "text": "))"
+    },
+    {
+      "tick": 28716,
+      "channel": "all",
+      "player_slot": 8,
+      "text": "-Как называется этот коктейль?"
+    },
+    {
+      "tick": 28830,
+      "channel": "all",
+      "player_slot": 8,
+      "text": "-\"Кокосовый хуй\""
+    },
+    {
+      "tick": 28922,
+      "channel": "all",
+      "player_slot": 1,
+      "text": "водка"
+    },
+    {
+      "tick": 28940,
+      "channel": "all",
+      "player_slot": 8,
+      "text": "-Ммм, точно, немного чувствуется кокос."
+    },
+    {
+      "tick": 29766,
+      "channel": "all",
+      "player_slot": 0,
+      "text": "го"
+    },
+    {
+      "tick": 29828,
+      "channel": "all",
+      "player_slot": 3,
+      "text": "г?"
+    },
+    {
+      "tick": 60026,
+      "channel": "all",
+      "player_slot": 1,
+      "text": "зачем ты спаммишь сидишь опять"
+    },
+    {
+      "tick": 62150,
+      "channel": "all",
+      "player_slot": 1,
+      "text": "ещё пару фраз и я ливну"
+    },
+    {
+      "tick": 65808,
+      "channel": "all",
+      "player_slot": 3,
+      "text": "мда..."
+    },
+    {
+      "tick": 66104,
+      "channel": "all",
+      "player_slot": 9,
+      "text": "Что такое?"
+    },
+    {
+      "tick": 66106,
+      "channel": "all",
+      "player_slot": 8,
+      "text": "вылетел или не"
+    },
+    {
+      "tick": 66158,
+      "channel": "all",
+      "player_slot": 3,
+      "text": "просили не спамить"
+    },
+    {
+      "tick": 66254,
+      "channel": "all",
+      "player_slot": 3,
+      "text": "он ливнул"
+    },
+    {
+      "tick": 66574,
+      "channel": "all",
+      "player_slot": 9,
+      "text": "Пу пу пууу"
+    },
+    {
+      "tick": 66588,
+      "channel": "all",
+      "player_slot": 3,
+      "text": "крайне не красиво с твоей стороны"
+    },
+    {
+      "tick": 66640,
+      "channel": "all",
+      "player_slot": 8,
+      "text": "че дел"
+    },
+    {
+      "tick": 67418,
+      "channel": "all",
+      "player_slot": 5,
+      "text": "точно?"
+    },
+    {
+      "tick": 67688,
+      "channel": "all",
+      "player_slot": 6,
+      "text": "Ебать всю жизнь спамил а сейчас он расстроился"
+    },
+    {
+      "tick": 67778,
+      "channel": "all",
+      "player_slot": 9,
+      "text": "Он навсегда?"
+    },
+    {
+      "tick": 67786,
+      "channel": "all",
+      "player_slot": 6,
+      "text": "пусть замутит"
+    },
+    {
+      "tick": 67894,
+      "channel": "all",
+      "player_slot": 6,
+      "text": "в чем проблема"
+    },
+    {
+      "tick": 68016,
+      "channel": "all",
+      "player_slot": 3,
+      "text": "чел пофиг, он просил ты сыгнорил"
+    },
+    {
+      "tick": 68086,
+      "channel": "all",
+      "player_slot": 8,
+      "text": "ооо"
+    },
+    {
+      "tick": 68230,
+      "channel": "all",
+      "player_slot": 6,
+      "text": "я не смотрю в чат"
+    },
+    {
+      "tick": 68240,
+      "channel": "all",
+      "player_slot": 3,
+      "text": "это и есть социальный интелект"
+    },
+    {
+      "tick": 68256,
+      "channel": "all",
+      "player_slot": 8,
+      "text": "коничива"
+    },
+    {
+      "tick": 68280,
+      "channel": "all",
+      "player_slot": 0,
+      "text": "г"
+    },
+    {
+      "tick": 68374,
+      "channel": "all",
+      "player_slot": 6,
+      "text": "я смотрю на игру"
+    },
+    {
+      "tick": 105438,
+      "channel": "all",
+      "player_slot": 3,
+      "text": "gg "
+    }
+  ],
+  "chat_message_count": 32,
+  "wards_events_count": 87,
+  "radiant_team_info": {
+    "team_name": "Pekingese",
+    "team_tag": "Peking",
+    "team_id": 2370932
+  },
+  "dire_team_info": {
+    "team_name": "dlya trenirovok",
+    "team_tag": "DLT",
+    "team_id": 1387268
+  },
+  "data_quality": {
+    "parse_error": null,
+    "events_source": "gem-0.14.0",
+    "terminal_stats_source": "replay_match_details",
+    "parser_version": "1.1.1"
+  },
+  "match_id": 9122305069,
+  "game_mode_id": 2,
+  "game_mode": "Captain's Mode",
+  "league_id": 0,
+  "winner": "dire",
+  "start_timestamp": 1796503881,
+  "start_time": "2026-12-05T20:51:21Z",
+  "start_time_source": "replay_match_details",
+  "duration_seconds": 2385,
+  "duration_minutes": 39.75,
+  "radiant_team": [
+    {
+      "nickname": "nerd",
+      "steam_id": "76561198074554802",
+      "hero": "Phantom Assassin"
+    },
+    {
+      "nickname": "Communication",
+      "steam_id": "76561199222816532",
+      "hero": "Mars"
+    },
+    {
+      "nickname": "Skeletroniks",
+      "steam_id": "76561198126256414",
+      "hero": "Witch Doctor"
+    },
+    {
+      "nickname": "Rodger",
+      "steam_id": "76561198119508100",
+      "hero": "Primal Beast"
+    },
+    {
+      "nickname": "P0Druga",
+      "steam_id": "76561199783912739",
+      "hero": "Shadow Shaman"
+    }
+  ],
+  "dire_team": [
+    {
+      "nickname": "???&",
+      "steam_id": "76561198024572250",
+      "hero": "Abaddon"
+    },
+    {
+      "nickname": "Donnie",
+      "steam_id": "76561198108151943",
+      "hero": "Earthshaker"
+    },
+    {
+      "nickname": "Noxxion",
+      "steam_id": "76561198072867743",
+      "hero": "Warlock"
+    },
+    {
+      "nickname": "Davros",
+      "steam_id": "76561198262536558",
+      "hero": "Spirit Breaker"
+    },
+    {
+      "nickname": "Palich",
+      "steam_id": "76561198107147646",
+      "hero": "Dark Seer"
+    }
+  ],
+  "kda": {
+    "nerd": {
+      "kills": 8,
+      "deaths": 5,
+      "assists": 6,
+      "kda_ratio": 2.8
+    },
+    "Communication": {
+      "kills": 0,
+      "deaths": 8,
+      "assists": 14,
+      "kda_ratio": 1.75
+    },
+    "Skeletroniks": {
+      "kills": 8,
+      "deaths": 8,
+      "assists": 5,
+      "kda_ratio": 1.62
+    },
+    "Rodger": {
+      "kills": 0,
+      "deaths": 9,
+      "assists": 14,
+      "kda_ratio": 1.56
+    },
+    "P0Druga": {
+      "kills": 3,
+      "deaths": 7,
+      "assists": 8,
+      "kda_ratio": 1.57
+    },
+    "???&": {
+      "kills": 8,
+      "deaths": 2,
+      "assists": 18,
+      "kda_ratio": 13.0
+    },
+    "Donnie": {
+      "kills": 8,
+      "deaths": 2,
+      "assists": 22,
+      "kda_ratio": 15.0
+    },
+    "Noxxion": {
+      "kills": 5,
+      "deaths": 4,
+      "assists": 21,
+      "kda_ratio": 6.5
+    },
+    "Davros": {
+      "kills": 8,
+      "deaths": 8,
+      "assists": 25,
+      "kda_ratio": 4.12
+    },
+    "Palich": {
+      "kills": 8,
+      "deaths": 5,
+      "assists": 18,
+      "kda_ratio": 5.2
+    }
+  },
+  "net_worth": {
+    "nerd": 22591,
+    "Communication": 10783,
+    "Skeletroniks": 9948,
+    "Rodger": 11289,
+    "P0Druga": 6211,
+    "???&": 26077,
+    "Donnie": 18540,
+    "Noxxion": 13086,
+    "Davros": 11598,
+    "Palich": 20697
+  },
+  "last_hits": {
+    "nerd": 462,
+    "Communication": 139,
+    "Skeletroniks": 23,
+    "Rodger": 182,
+    "P0Druga": 38,
+    "???&": 374,
+    "Donnie": 201,
+    "Noxxion": 63,
+    "Davros": 72,
+    "Palich": 245
+  },
+  "denies": {
+    "nerd": 8,
+    "Communication": 4,
+    "Skeletroniks": 0,
+    "Rodger": 0,
+    "P0Druga": 0,
+    "???&": 12,
+    "Donnie": 21,
+    "Noxxion": 2,
+    "Davros": 2,
+    "Palich": 1
+  },
+  "gold_per_minute": {
+    "nerd": 671,
+    "Communication": 301,
+    "Skeletroniks": 277,
+    "Rodger": 346,
+    "P0Druga": 221,
+    "???&": 665,
+    "Donnie": 484,
+    "Noxxion": 339,
+    "Davros": 328,
+    "Palich": 541
+  },
+  "xp_per_minute": {
+    "nerd": 921,
+    "Communication": 386,
+    "Skeletroniks": 351,
+    "Rodger": 625,
+    "P0Druga": 404,
+    "???&": 874,
+    "Donnie": 747,
+    "Noxxion": 512,
+    "Davros": 568,
+    "Palich": 735
+  },
+  "hero_damage": {
+    "nerd": 21894,
+    "Communication": 17071,
+    "Skeletroniks": 15789,
+    "Rodger": 12306,
+    "P0Druga": 5487,
+    "???&": 24511,
+    "Donnie": 28264,
+    "Noxxion": 18121,
+    "Davros": 12941,
+    "Palich": 28454
+  },
+  "hero_healing": {
+    "nerd": 0,
+    "Communication": 0,
+    "Skeletroniks": 1719,
+    "Rodger": 0,
+    "P0Druga": 0,
+    "???&": 8126,
+    "Donnie": 216,
+    "Noxxion": 12490,
+    "Davros": 0,
+    "Palich": 650
+  },
+  "tower_damage": {
+    "nerd": 1050,
+    "Communication": 0,
+    "Skeletroniks": 0,
+    "Rodger": 0,
+    "P0Druga": 0,
+    "???&": 16161,
+    "Donnie": 1223,
+    "Noxxion": 4315,
+    "Davros": 321,
+    "Palich": 2535
+  },
+  "total_deaths": 58
+}

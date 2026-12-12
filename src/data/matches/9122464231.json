@@ -1,0 +1,669 @@
+{
+  "picks": [
+    {
+      "team": 3,
+      "hero": "Leshrac",
+      "tick": 8650
+    },
+    {
+      "team": 2,
+      "hero": "Ring Master",
+      "tick": 10174
+    },
+    {
+      "team": 2,
+      "hero": "Bane",
+      "tick": 11300
+    },
+    {
+      "team": 3,
+      "hero": "Grimstroke",
+      "tick": 12602
+    },
+    {
+      "team": 3,
+      "hero": "Hoodwink",
+      "tick": 15434
+    },
+    {
+      "team": 2,
+      "hero": "Mars",
+      "tick": 16888
+    },
+    {
+      "team": 2,
+      "hero": "Mirana",
+      "tick": 18022
+    },
+    {
+      "team": 3,
+      "hero": "Viper",
+      "tick": 19434
+    },
+    {
+      "team": 3,
+      "hero": "Monkey King",
+      "tick": 20190
+    },
+    {
+      "team": 2,
+      "hero": "Kunkka",
+      "tick": 21336
+    }
+  ],
+  "bans": [
+    {
+      "team": 2,
+      "hero": "Wraith King",
+      "tick": 1112
+    },
+    {
+      "team": 3,
+      "hero": "Void Spirit",
+      "tick": 3102
+    },
+    {
+      "team": 2,
+      "hero": "Outworld Devourer",
+      "tick": 3244
+    },
+    {
+      "team": 3,
+      "hero": "Windranger",
+      "tick": 4962
+    },
+    {
+      "team": 2,
+      "hero": "Queen of Pain",
+      "tick": 6612
+    },
+    {
+      "team": 3,
+      "hero": "Pangolier",
+      "tick": 7554
+    }
+  ],
+  "draft_order": [
+    {
+      "team": 2,
+      "hero": "Wraith King",
+      "tick": 1112,
+      "order": 0,
+      "game_time_sec": 37.06666666666667
+    },
+    {
+      "team": 3,
+      "hero": "Void Spirit",
+      "tick": 3102,
+      "order": 1,
+      "game_time_sec": 103.4
+    },
+    {
+      "team": 2,
+      "hero": "Outworld Devourer",
+      "tick": 3244,
+      "order": 2,
+      "game_time_sec": 108.13333333333334
+    },
+    {
+      "team": 3,
+      "hero": "Windranger",
+      "tick": 4962,
+      "order": 3,
+      "game_time_sec": 165.4
+    },
+    {
+      "team": 2,
+      "hero": "Queen of Pain",
+      "tick": 6612,
+      "order": 4,
+      "game_time_sec": 220.4
+    },
+    {
+      "team": 3,
+      "hero": "Pangolier",
+      "tick": 7554,
+      "order": 5,
+      "game_time_sec": 251.8
+    },
+    {
+      "team": 3,
+      "hero": "Leshrac",
+      "tick": 8650,
+      "order": 6,
+      "game_time_sec": 288.3333333333333
+    },
+    {
+      "team": 2,
+      "hero": "Ring Master",
+      "tick": 10174,
+      "order": 7,
+      "game_time_sec": 339.1333333333333
+    },
+    {
+      "team": 2,
+      "hero": "Bane",
+      "tick": 11300,
+      "order": 8,
+      "game_time_sec": 376.6666666666667
+    },
+    {
+      "team": 3,
+      "hero": "Grimstroke",
+      "tick": 12602,
+      "order": 9,
+      "game_time_sec": 420.06666666666666
+    },
+    {
+      "team": 3,
+      "hero": "Hoodwink",
+      "tick": 15434,
+      "order": 10,
+      "game_time_sec": 514.4666666666667
+    },
+    {
+      "team": 2,
+      "hero": "Mars",
+      "tick": 16888,
+      "order": 11,
+      "game_time_sec": 562.9333333333333
+    },
+    {
+      "team": 2,
+      "hero": "Mirana",
+      "tick": 18022,
+      "order": 12,
+      "game_time_sec": 600.7333333333333
+    },
+    {
+      "team": 3,
+      "hero": "Viper",
+      "tick": 19434,
+      "order": 13,
+      "game_time_sec": 647.8
+    },
+    {
+      "team": 3,
+      "hero": "Monkey King",
+      "tick": 20190,
+      "order": 14,
+      "game_time_sec": 673.0
+    },
+    {
+      "team": 2,
+      "hero": "Kunkka",
+      "tick": 21336,
+      "order": 15,
+      "game_time_sec": 711.2
+    }
+  ],
+  "has_draft": true,
+  "draft_duration_minutes": 11.24,
+  "wards_placed": {
+    "nerd": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "Donnie": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "Palich": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "Light_CKA": {
+      "observer": 5,
+      "sentry": 20,
+      "total": 25
+    },
+    "MANEKA": {
+      "observer": 16,
+      "sentry": 14,
+      "total": 30
+    },
+    "???&": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "Davros": {
+      "observer": 0,
+      "sentry": 2,
+      "total": 2
+    },
+    "Rodger": {
+      "observer": 4,
+      "sentry": 0,
+      "total": 4
+    },
+    "P0Druga": {
+      "observer": 7,
+      "sentry": 18,
+      "total": 25
+    },
+    "Communication": {
+      "observer": 10,
+      "sentry": 22,
+      "total": 32
+    }
+  },
+  "wards_destroyed": {
+    "nerd": {
+      "observer": 0,
+      "sentry": 2,
+      "total": 2
+    },
+    "Donnie": {
+      "observer": 0,
+      "sentry": 1,
+      "total": 1
+    },
+    "Palich": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "Light_CKA": {
+      "observer": 1,
+      "sentry": 6,
+      "total": 7
+    },
+    "MANEKA": {
+      "observer": 0,
+      "sentry": 6,
+      "total": 6
+    },
+    "???&": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "Davros": {
+      "observer": 1,
+      "sentry": 1,
+      "total": 2
+    },
+    "Rodger": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "P0Druga": {
+      "observer": 5,
+      "sentry": 3,
+      "total": 8
+    },
+    "Communication": {
+      "observer": 3,
+      "sentry": 11,
+      "total": 14
+    }
+  },
+  "high_fives": {
+    "nerd": 0,
+    "Donnie": 0,
+    "Palich": 0,
+    "Light_CKA": 0,
+    "MANEKA": 0,
+    "???&": 0,
+    "Davros": 0,
+    "Rodger": 0,
+    "P0Druga": 2,
+    "Communication": 1
+  },
+  "stuns_dealt": {
+    "nerd": 73.24,
+    "Donnie": 83.86,
+    "Palich": 147.35,
+    "Light_CKA": 191.05,
+    "MANEKA": 50.09,
+    "???&": 65.8,
+    "Davros": 0.0,
+    "Rodger": 15.5,
+    "P0Druga": 10.71,
+    "Communication": 92.73
+  },
+  "damage_taken": {
+    "nerd": 20970,
+    "Donnie": 19678,
+    "Palich": 12309,
+    "Light_CKA": 14417,
+    "MANEKA": 8995,
+    "???&": 21926,
+    "Davros": 19524,
+    "Rodger": 28734,
+    "P0Druga": 13260,
+    "Communication": 17574
+  },
+  "chat_after_draft": [
+    {
+      "tick": 24666,
+      "channel": "all",
+      "player_slot": 1,
+      "text": "чел не может в дс зайти"
+    },
+    {
+      "tick": 24792,
+      "channel": "all",
+      "player_slot": 1,
+      "text": "щас пробует"
+    },
+    {
+      "tick": 25064,
+      "channel": "all",
+      "player_slot": 9,
+      "text": "это ты не можешь"
+    },
+    {
+      "tick": 25604,
+      "channel": "all",
+      "player_slot": 6,
+      "text": "мы играем 5х5 чтобы научить больше людей в россии пользоваться дискордом"
+    },
+    {
+      "tick": 25674,
+      "channel": "all",
+      "player_slot": 6,
+      "text": "в 2к26"
+    },
+    {
+      "tick": 25806,
+      "channel": "all",
+      "player_slot": 1,
+      "text": "))"
+    },
+    {
+      "tick": 26322,
+      "channel": "all",
+      "player_slot": 6,
+      "text": "?"
+    },
+    {
+      "tick": 26454,
+      "channel": "all",
+      "player_slot": 6,
+      "text": "а спросить"
+    },
+    {
+      "tick": 29936,
+      "channel": "all",
+      "player_slot": 0,
+      "text": "g"
+    },
+    {
+      "tick": 30024,
+      "channel": "all",
+      "player_slot": 1,
+      "text": "го?"
+    },
+    {
+      "tick": 33788,
+      "channel": "all",
+      "player_slot": 9,
+      "text": "видел да"
+    },
+    {
+      "tick": 33892,
+      "channel": "all",
+      "player_slot": 1,
+      "text": "ахъахха"
+    },
+    {
+      "tick": 34050,
+      "channel": "all",
+      "player_slot": 1,
+      "text": "легенда"
+    },
+    {
+      "tick": 118550,
+      "channel": "all",
+      "player_slot": 7,
+      "text": "gg"
+    }
+  ],
+  "chat_message_count": 14,
+  "wards_events_count": 118,
+  "radiant_team_info": {
+    "team_name": "maxPLUS4",
+    "team_tag": "MXPL",
+    "team_id": 7118167
+  },
+  "dire_team_info": {
+    "team_name": "Reptil(0)ed",
+    "team_tag": "RTD",
+    "team_id": 998016
+  },
+  "data_quality": {
+    "parse_error": null,
+    "events_source": "gem-0.14.0",
+    "terminal_stats_source": "replay_match_details",
+    "parser_version": "1.1.1"
+  },
+  "match_id": 9122464231,
+  "game_mode_id": 16,
+  "game_mode": "Captain's Draft",
+  "league_id": 0,
+  "winner": "radiant",
+  "start_timestamp": 1796508894,
+  "start_time": "2026-12-05T22:14:54Z",
+  "start_time_source": "replay_match_details",
+  "duration_seconds": 2843,
+  "duration_minutes": 47.38,
+  "radiant_team": [
+    {
+      "nickname": "nerd",
+      "steam_id": "76561198074554802",
+      "hero": "Mirana"
+    },
+    {
+      "nickname": "Donnie",
+      "steam_id": "76561198108151943",
+      "hero": "Mars"
+    },
+    {
+      "nickname": "Palich",
+      "steam_id": "76561198107147646",
+      "hero": "Kunkka"
+    },
+    {
+      "nickname": "Light_CKA",
+      "steam_id": "76561198083486034",
+      "hero": "Bane"
+    },
+    {
+      "nickname": "MANEKA",
+      "steam_id": "76561198872694033",
+      "hero": "Ring Master"
+    }
+  ],
+  "dire_team": [
+    {
+      "nickname": "???&",
+      "steam_id": "76561198024572250",
+      "hero": "Monkey King"
+    },
+    {
+      "nickname": "Davros",
+      "steam_id": "76561198262536558",
+      "hero": "Viper"
+    },
+    {
+      "nickname": "Rodger",
+      "steam_id": "76561198119508100",
+      "hero": "Leshrac"
+    },
+    {
+      "nickname": "P0Druga",
+      "steam_id": "76561199783912739",
+      "hero": "Grimstroke"
+    },
+    {
+      "nickname": "Communication",
+      "steam_id": "76561199222816532",
+      "hero": "Hoodwink"
+    }
+  ],
+  "kda": {
+    "nerd": {
+      "kills": 20,
+      "deaths": 4,
+      "assists": 19,
+      "kda_ratio": 9.75
+    },
+    "Donnie": {
+      "kills": 5,
+      "deaths": 5,
+      "assists": 31,
+      "kda_ratio": 7.2
+    },
+    "Palich": {
+      "kills": 13,
+      "deaths": 2,
+      "assists": 20,
+      "kda_ratio": 16.5
+    },
+    "Light_CKA": {
+      "kills": 4,
+      "deaths": 5,
+      "assists": 25,
+      "kda_ratio": 5.8
+    },
+    "MANEKA": {
+      "kills": 6,
+      "deaths": 4,
+      "assists": 22,
+      "kda_ratio": 7.0
+    },
+    "???&": {
+      "kills": 5,
+      "deaths": 11,
+      "assists": 8,
+      "kda_ratio": 1.18
+    },
+    "Davros": {
+      "kills": 6,
+      "deaths": 7,
+      "assists": 6,
+      "kda_ratio": 1.71
+    },
+    "Rodger": {
+      "kills": 3,
+      "deaths": 10,
+      "assists": 6,
+      "kda_ratio": 0.9
+    },
+    "P0Druga": {
+      "kills": 1,
+      "deaths": 11,
+      "assists": 7,
+      "kda_ratio": 0.73
+    },
+    "Communication": {
+      "kills": 2,
+      "deaths": 11,
+      "assists": 15,
+      "kda_ratio": 1.55
+    }
+  },
+  "net_worth": {
+    "nerd": 28925,
+    "Donnie": 18917,
+    "Palich": 29762,
+    "Light_CKA": 13054,
+    "MANEKA": 11685,
+    "???&": 17944,
+    "Davros": 17872,
+    "Rodger": 17053,
+    "P0Druga": 7918,
+    "Communication": 7578
+  },
+  "last_hits": {
+    "nerd": 360,
+    "Donnie": 190,
+    "Palich": 385,
+    "Light_CKA": 68,
+    "MANEKA": 26,
+    "???&": 354,
+    "Davros": 296,
+    "Rodger": 361,
+    "P0Druga": 39,
+    "Communication": 61
+  },
+  "denies": {
+    "nerd": 16,
+    "Donnie": 27,
+    "Palich": 7,
+    "Light_CKA": 3,
+    "MANEKA": 1,
+    "???&": 3,
+    "Davros": 10,
+    "Rodger": 7,
+    "P0Druga": 2,
+    "Communication": 3
+  },
+  "gold_per_minute": {
+    "nerd": 661,
+    "Donnie": 436,
+    "Palich": 662,
+    "Light_CKA": 310,
+    "MANEKA": 267,
+    "???&": 415,
+    "Davros": 442,
+    "Rodger": 453,
+    "P0Druga": 202,
+    "Communication": 234
+  },
+  "xp_per_minute": {
+    "nerd": 932,
+    "Donnie": 723,
+    "Palich": 1002,
+    "Light_CKA": 617,
+    "MANEKA": 600,
+    "???&": 619,
+    "Davros": 667,
+    "Rodger": 761,
+    "P0Druga": 373,
+    "Communication": 433
+  },
+  "hero_damage": {
+    "nerd": 41159,
+    "Donnie": 17634,
+    "Palich": 22759,
+    "Light_CKA": 10062,
+    "MANEKA": 9404,
+    "???&": 18659,
+    "Davros": 17650,
+    "Rodger": 24932,
+    "P0Druga": 3679,
+    "Communication": 11449
+  },
+  "hero_healing": {
+    "nerd": 0,
+    "Donnie": 2222,
+    "Palich": 571,
+    "Light_CKA": 0,
+    "MANEKA": 0,
+    "???&": 0,
+    "Davros": 0,
+    "Rodger": 0,
+    "P0Druga": 0,
+    "Communication": 0
+  },
+  "tower_damage": {
+    "nerd": 10849,
+    "Donnie": 3375,
+    "Palich": 3120,
+    "Light_CKA": 1777,
+    "MANEKA": 855,
+    "???&": 0,
+    "Davros": 658,
+    "Rodger": 0,
+    "P0Druga": 0,
+    "Communication": 0
+  },
+  "total_deaths": 70
+}
