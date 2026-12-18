@@ -1,0 +1,633 @@
+{
+  "picks": [
+    {
+      "team": 3,
+      "hero": "Sven",
+      "tick": 9474
+    },
+    {
+      "team": 2,
+      "hero": "Dark Willow",
+      "tick": 10346
+    },
+    {
+      "team": 2,
+      "hero": "Disruptor",
+      "tick": 11594
+    },
+    {
+      "team": 3,
+      "hero": "Vengeful Spirit",
+      "tick": 12572
+    },
+    {
+      "team": 3,
+      "hero": "Pudge",
+      "tick": 13426
+    },
+    {
+      "team": 2,
+      "hero": "Sand King",
+      "tick": 14324
+    },
+    {
+      "team": 2,
+      "hero": "Templar Assassin",
+      "tick": 17046
+    },
+    {
+      "team": 3,
+      "hero": "Enigma",
+      "tick": 18056
+    },
+    {
+      "team": 3,
+      "hero": "Tusk",
+      "tick": 19804
+    },
+    {
+      "team": 2,
+      "hero": "Beastmaster",
+      "tick": 21916
+    }
+  ],
+  "bans": [
+    {
+      "team": 2,
+      "hero": "Marci",
+      "tick": 1016
+    },
+    {
+      "team": 3,
+      "hero": "Invoker",
+      "tick": 1918
+    },
+    {
+      "team": 2,
+      "hero": "Storm Spirit",
+      "tick": 3284
+    },
+    {
+      "team": 3,
+      "hero": "Ring Master",
+      "tick": 4664
+    },
+    {
+      "team": 2,
+      "hero": "Silencer",
+      "tick": 7932
+    },
+    {
+      "team": 3,
+      "hero": "Razor",
+      "tick": 8830
+    }
+  ],
+  "draft_order": [
+    {
+      "team": 2,
+      "hero": "Marci",
+      "tick": 1016,
+      "order": 0,
+      "game_time_sec": 33.86666666666667
+    },
+    {
+      "team": 3,
+      "hero": "Invoker",
+      "tick": 1918,
+      "order": 1,
+      "game_time_sec": 63.93333333333333
+    },
+    {
+      "team": 2,
+      "hero": "Storm Spirit",
+      "tick": 3284,
+      "order": 2,
+      "game_time_sec": 109.46666666666667
+    },
+    {
+      "team": 3,
+      "hero": "Ring Master",
+      "tick": 4664,
+      "order": 3,
+      "game_time_sec": 155.46666666666667
+    },
+    {
+      "team": 2,
+      "hero": "Silencer",
+      "tick": 7932,
+      "order": 4,
+      "game_time_sec": 264.4
+    },
+    {
+      "team": 3,
+      "hero": "Razor",
+      "tick": 8830,
+      "order": 5,
+      "game_time_sec": 294.3333333333333
+    },
+    {
+      "team": 3,
+      "hero": "Sven",
+      "tick": 9474,
+      "order": 6,
+      "game_time_sec": 315.8
+    },
+    {
+      "team": 2,
+      "hero": "Dark Willow",
+      "tick": 10346,
+      "order": 7,
+      "game_time_sec": 344.8666666666667
+    },
+    {
+      "team": 2,
+      "hero": "Disruptor",
+      "tick": 11594,
+      "order": 8,
+      "game_time_sec": 386.46666666666664
+    },
+    {
+      "team": 3,
+      "hero": "Vengeful Spirit",
+      "tick": 12572,
+      "order": 9,
+      "game_time_sec": 419.06666666666666
+    },
+    {
+      "team": 3,
+      "hero": "Pudge",
+      "tick": 13426,
+      "order": 10,
+      "game_time_sec": 447.53333333333336
+    },
+    {
+      "team": 2,
+      "hero": "Sand King",
+      "tick": 14324,
+      "order": 11,
+      "game_time_sec": 477.46666666666664
+    },
+    {
+      "team": 2,
+      "hero": "Templar Assassin",
+      "tick": 17046,
+      "order": 12,
+      "game_time_sec": 568.2
+    },
+    {
+      "team": 3,
+      "hero": "Enigma",
+      "tick": 18056,
+      "order": 13,
+      "game_time_sec": 601.8666666666667
+    },
+    {
+      "team": 3,
+      "hero": "Tusk",
+      "tick": 19804,
+      "order": 14,
+      "game_time_sec": 660.1333333333333
+    },
+    {
+      "team": 2,
+      "hero": "Beastmaster",
+      "tick": 21916,
+      "order": 15,
+      "game_time_sec": 730.5333333333333
+    }
+  ],
+  "has_draft": true,
+  "draft_duration_minutes": 11.61,
+  "wards_placed": {
+    "Davros": {
+      "observer": 9,
+      "sentry": 17,
+      "total": 26
+    },
+    "Donnie": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "What, is he a genius?": {
+      "observer": 2,
+      "sentry": 4,
+      "total": 6
+    },
+    "13": {
+      "observer": 6,
+      "sentry": 15,
+      "total": 21
+    },
+    "jMogwai": {
+      "observer": 3,
+      "sentry": 0,
+      "total": 3
+    },
+    "???&": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "Osaki": {
+      "observer": 11,
+      "sentry": 18,
+      "total": 29
+    },
+    "Communication": {
+      "observer": 6,
+      "sentry": 21,
+      "total": 27
+    },
+    "ренальда": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "nerd": {
+      "observer": 3,
+      "sentry": 0,
+      "total": 3
+    }
+  },
+  "wards_destroyed": {
+    "Davros": {
+      "observer": 0,
+      "sentry": 7,
+      "total": 7
+    },
+    "Donnie": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "What, is he a genius?": {
+      "observer": 1,
+      "sentry": 1,
+      "total": 2
+    },
+    "13": {
+      "observer": 1,
+      "sentry": 5,
+      "total": 6
+    },
+    "jMogwai": {
+      "observer": 0,
+      "sentry": 1,
+      "total": 1
+    },
+    "???&": {
+      "observer": 0,
+      "sentry": 1,
+      "total": 1
+    },
+    "Osaki": {
+      "observer": 5,
+      "sentry": 4,
+      "total": 9
+    },
+    "Communication": {
+      "observer": 3,
+      "sentry": 3,
+      "total": 6
+    },
+    "ренальда": {
+      "observer": 0,
+      "sentry": 1,
+      "total": 1
+    },
+    "nerd": {
+      "observer": 0,
+      "sentry": 2,
+      "total": 2
+    }
+  },
+  "high_fives": {
+    "Davros": 0,
+    "Donnie": 0,
+    "What, is he a genius?": 0,
+    "13": 0,
+    "jMogwai": 0,
+    "???&": 0,
+    "Osaki": 0,
+    "Communication": 1,
+    "ренальда": 0,
+    "nerd": 0
+  },
+  "stuns_dealt": {
+    "Davros": 0.0,
+    "Donnie": 113.93,
+    "What, is he a genius?": 20.93,
+    "13": 281.23,
+    "jMogwai": 104.33,
+    "???&": 99.4,
+    "Osaki": 113.73,
+    "Communication": 183.93,
+    "ренальда": 54.73,
+    "nerd": 109.62
+  },
+  "damage_taken": {
+    "Davros": 19367,
+    "Donnie": 26707,
+    "What, is he a genius?": 19964,
+    "13": 19573,
+    "jMogwai": 32827,
+    "???&": 22502,
+    "Osaki": 16221,
+    "Communication": 29319,
+    "ренальда": 31045,
+    "nerd": 41087
+  },
+  "chat_after_draft": [
+    {
+      "tick": 27514,
+      "channel": "all",
+      "player_slot": 1,
+      "text": "г"
+    },
+    {
+      "tick": 28966,
+      "channel": "all",
+      "player_slot": 9,
+      "text": "следующего"
+    },
+    {
+      "tick": 29098,
+      "channel": "all",
+      "player_slot": 1,
+      "text": "легенда"
+    },
+    {
+      "tick": 29186,
+      "channel": "all",
+      "player_slot": 8,
+      "text": "изи опыт"
+    },
+    {
+      "tick": 65986,
+      "channel": "all",
+      "player_slot": 9,
+      "text": "cnjq"
+    },
+    {
+      "tick": 66022,
+      "channel": "all",
+      "player_slot": 9,
+      "text": "stoi"
+    },
+    {
+      "tick": 68500,
+      "channel": "all",
+      "player_slot": 1,
+      "text": "стой"
+    },
+    {
+      "tick": 68600,
+      "channel": "all",
+      "player_slot": 9,
+      "text": "xd"
+    }
+  ],
+  "chat_message_count": 8,
+  "wards_events_count": 115,
+  "radiant_team_info": {
+    "team_name": "123",
+    "team_tag": "",
+    "team_id": 10182410
+  },
+  "dire_team_info": {
+    "team_name": "Reptil(0)ed",
+    "team_tag": "RTD",
+    "team_id": 998016
+  },
+  "data_quality": {
+    "parse_error": null,
+    "events_source": "gem-0.14.0",
+    "terminal_stats_source": "replay_match_details",
+    "parser_version": "1.1.1"
+  },
+  "match_id": 9139240558,
+  "game_mode_id": 16,
+  "game_mode": "Captain's Draft",
+  "league_id": 0,
+  "winner": "dire",
+  "start_timestamp": 1797119532,
+  "start_time": "2026-12-12T23:52:12Z",
+  "start_time_source": "replay_match_details",
+  "duration_seconds": 2624,
+  "duration_minutes": 43.73,
+  "radiant_team": [
+    {
+      "nickname": "Davros",
+      "steam_id": "76561198262536558",
+      "hero": "Disruptor"
+    },
+    {
+      "nickname": "Donnie",
+      "steam_id": "76561198108151943",
+      "hero": "Sand King"
+    },
+    {
+      "nickname": "What, is he a genius?",
+      "steam_id": "76561199642307932",
+      "hero": "Templar Assassin"
+    },
+    {
+      "nickname": "13",
+      "steam_id": "76561198315265037",
+      "hero": "Dark Willow"
+    },
+    {
+      "nickname": "jMogwai",
+      "steam_id": "76561198025641132",
+      "hero": "Beastmaster"
+    }
+  ],
+  "dire_team": [
+    {
+      "nickname": "???&",
+      "steam_id": "76561198024572250",
+      "hero": "Enigma"
+    },
+    {
+      "nickname": "Osaki",
+      "steam_id": "76561198306408521",
+      "hero": "Vengeful Spirit"
+    },
+    {
+      "nickname": "Communication",
+      "steam_id": "76561199222816532",
+      "hero": "Pudge"
+    },
+    {
+      "nickname": "ренальда",
+      "steam_id": "76561198213414847",
+      "hero": "Sven"
+    },
+    {
+      "nickname": "nerd",
+      "steam_id": "76561198074554802",
+      "hero": "Tusk"
+    }
+  ],
+  "kda": {
+    "Davros": {
+      "kills": 2,
+      "deaths": 13,
+      "assists": 20,
+      "kda_ratio": 1.69
+    },
+    "Donnie": {
+      "kills": 4,
+      "deaths": 9,
+      "assists": 21,
+      "kda_ratio": 2.78
+    },
+    "What, is he a genius?": {
+      "kills": 13,
+      "deaths": 11,
+      "assists": 6,
+      "kda_ratio": 1.73
+    },
+    "13": {
+      "kills": 3,
+      "deaths": 13,
+      "assists": 15,
+      "kda_ratio": 1.38
+    },
+    "jMogwai": {
+      "kills": 16,
+      "deaths": 16,
+      "assists": 6,
+      "kda_ratio": 1.38
+    },
+    "???&": {
+      "kills": 12,
+      "deaths": 9,
+      "assists": 34,
+      "kda_ratio": 5.11
+    },
+    "Osaki": {
+      "kills": 2,
+      "deaths": 7,
+      "assists": 28,
+      "kda_ratio": 4.29
+    },
+    "Communication": {
+      "kills": 6,
+      "deaths": 4,
+      "assists": 38,
+      "kda_ratio": 11.0
+    },
+    "ренальда": {
+      "kills": 27,
+      "deaths": 5,
+      "assists": 2,
+      "kda_ratio": 5.8
+    },
+    "nerd": {
+      "kills": 14,
+      "deaths": 13,
+      "assists": 20,
+      "kda_ratio": 2.62
+    }
+  },
+  "net_worth": {
+    "Davros": 10085,
+    "Donnie": 16938,
+    "What, is he a genius?": 24944,
+    "13": 8381,
+    "jMogwai": 18946,
+    "???&": 20822,
+    "Osaki": 10810,
+    "Communication": 14070,
+    "ренальда": 34933,
+    "nerd": 17888
+  },
+  "last_hits": {
+    "Davros": 60,
+    "Donnie": 286,
+    "What, is he a genius?": 408,
+    "13": 35,
+    "jMogwai": 263,
+    "???&": 204,
+    "Osaki": 26,
+    "Communication": 53,
+    "ренальда": 530,
+    "nerd": 186
+  },
+  "denies": {
+    "Davros": 6,
+    "Donnie": 14,
+    "What, is he a genius?": 4,
+    "13": 0,
+    "jMogwai": 9,
+    "???&": 4,
+    "Osaki": 0,
+    "Communication": 0,
+    "ренальда": 6,
+    "nerd": 4
+  },
+  "gold_per_minute": {
+    "Davros": 271,
+    "Donnie": 481,
+    "What, is he a genius?": 676,
+    "13": 225,
+    "jMogwai": 568,
+    "???&": 510,
+    "Osaki": 289,
+    "Communication": 395,
+    "ренальда": 888,
+    "nerd": 512
+  },
+  "xp_per_minute": {
+    "Davros": 521,
+    "Donnie": 730,
+    "What, is he a genius?": 1306,
+    "13": 563,
+    "jMogwai": 926,
+    "???&": 867,
+    "Osaki": 754,
+    "Communication": 944,
+    "ренальда": 1331,
+    "nerd": 859
+  },
+  "hero_damage": {
+    "Davros": 18486,
+    "Donnie": 32382,
+    "What, is he a genius?": 42934,
+    "13": 17538,
+    "jMogwai": 28834,
+    "???&": 27831,
+    "Osaki": 10720,
+    "Communication": 17802,
+    "ренальда": 33563,
+    "nerd": 28522
+  },
+  "hero_healing": {
+    "Davros": 0,
+    "Donnie": 0,
+    "What, is he a genius?": 0,
+    "13": 0,
+    "jMogwai": 0,
+    "???&": 1600,
+    "Osaki": 0,
+    "Communication": 0,
+    "ренальда": 0,
+    "nerd": 0
+  },
+  "tower_damage": {
+    "Davros": 67,
+    "Donnie": 180,
+    "What, is he a genius?": 2021,
+    "13": 134,
+    "jMogwai": 944,
+    "???&": 4621,
+    "Osaki": 0,
+    "Communication": 1722,
+    "ренальда": 18202,
+    "nerd": 1866
+  },
+  "total_deaths": 100
+}

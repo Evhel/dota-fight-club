@@ -1,0 +1,651 @@
+{
+  "picks": [
+    {
+      "team": 3,
+      "hero": "Timbersaw",
+      "tick": 6060
+    },
+    {
+      "team": 2,
+      "hero": "Void Spirit",
+      "tick": 6182
+    },
+    {
+      "team": 2,
+      "hero": "Monkey King",
+      "tick": 6924
+    },
+    {
+      "team": 3,
+      "hero": "Marci",
+      "tick": 7922
+    },
+    {
+      "team": 3,
+      "hero": "Skywrath Mage",
+      "tick": 9358
+    },
+    {
+      "team": 2,
+      "hero": "Disruptor",
+      "tick": 10070
+    },
+    {
+      "team": 2,
+      "hero": "Jakiro",
+      "tick": 11086
+    },
+    {
+      "team": 3,
+      "hero": "Lion",
+      "tick": 12824
+    },
+    {
+      "team": 3,
+      "hero": "Bristleback",
+      "tick": 15468
+    },
+    {
+      "team": 2,
+      "hero": "Slark",
+      "tick": 17612
+    }
+  ],
+  "bans": [
+    {
+      "team": 2,
+      "hero": "Clinkz",
+      "tick": 1334
+    },
+    {
+      "team": 3,
+      "hero": "",
+      "tick": 1686
+    },
+    {
+      "team": 2,
+      "hero": "Dazzle",
+      "tick": 2634
+    },
+    {
+      "team": 3,
+      "hero": "Spirit Breaker",
+      "tick": 3272
+    },
+    {
+      "team": 2,
+      "hero": "Techies",
+      "tick": 4148
+    },
+    {
+      "team": 3,
+      "hero": "Mars",
+      "tick": 5152
+    }
+  ],
+  "draft_order": [
+    {
+      "team": 2,
+      "hero": "Clinkz",
+      "tick": 1334,
+      "order": 0,
+      "game_time_sec": 44.46666666666667
+    },
+    {
+      "team": 3,
+      "hero": "",
+      "tick": 1686,
+      "order": 1,
+      "game_time_sec": 56.2
+    },
+    {
+      "team": 2,
+      "hero": "Dazzle",
+      "tick": 2634,
+      "order": 2,
+      "game_time_sec": 87.8
+    },
+    {
+      "team": 3,
+      "hero": "Spirit Breaker",
+      "tick": 3272,
+      "order": 3,
+      "game_time_sec": 109.06666666666666
+    },
+    {
+      "team": 2,
+      "hero": "Techies",
+      "tick": 4148,
+      "order": 4,
+      "game_time_sec": 138.26666666666668
+    },
+    {
+      "team": 3,
+      "hero": "Mars",
+      "tick": 5152,
+      "order": 5,
+      "game_time_sec": 171.73333333333332
+    },
+    {
+      "team": 3,
+      "hero": "Timbersaw",
+      "tick": 6060,
+      "order": 6,
+      "game_time_sec": 202.0
+    },
+    {
+      "team": 2,
+      "hero": "Void Spirit",
+      "tick": 6182,
+      "order": 7,
+      "game_time_sec": 206.06666666666666
+    },
+    {
+      "team": 2,
+      "hero": "Monkey King",
+      "tick": 6924,
+      "order": 8,
+      "game_time_sec": 230.8
+    },
+    {
+      "team": 3,
+      "hero": "Marci",
+      "tick": 7922,
+      "order": 9,
+      "game_time_sec": 264.06666666666666
+    },
+    {
+      "team": 3,
+      "hero": "Skywrath Mage",
+      "tick": 9358,
+      "order": 10,
+      "game_time_sec": 311.93333333333334
+    },
+    {
+      "team": 2,
+      "hero": "Disruptor",
+      "tick": 10070,
+      "order": 11,
+      "game_time_sec": 335.6666666666667
+    },
+    {
+      "team": 2,
+      "hero": "Jakiro",
+      "tick": 11086,
+      "order": 12,
+      "game_time_sec": 369.53333333333336
+    },
+    {
+      "team": 3,
+      "hero": "Lion",
+      "tick": 12824,
+      "order": 13,
+      "game_time_sec": 427.46666666666664
+    },
+    {
+      "team": 3,
+      "hero": "Bristleback",
+      "tick": 15468,
+      "order": 14,
+      "game_time_sec": 515.6
+    },
+    {
+      "team": 2,
+      "hero": "Slark",
+      "tick": 17612,
+      "order": 15,
+      "game_time_sec": 587.0666666666667
+    }
+  ],
+  "has_draft": true,
+  "draft_duration_minutes": 9.04,
+  "wards_placed": {
+    "Palich": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "Rodger": {
+      "observer": 2,
+      "sentry": 0,
+      "total": 2
+    },
+    "Skeletroniks": {
+      "observer": 2,
+      "sentry": 6,
+      "total": 8
+    },
+    "Davros": {
+      "observer": 14,
+      "sentry": 23,
+      "total": 37
+    },
+    "What, is he a genius?": {
+      "observer": 2,
+      "sentry": 2,
+      "total": 4
+    },
+    "???&": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "jMogwai": {
+      "observer": 3,
+      "sentry": 0,
+      "total": 3
+    },
+    "Donnie": {
+      "observer": 0,
+      "sentry": 1,
+      "total": 1
+    },
+    "Osaki": {
+      "observer": 11,
+      "sentry": 20,
+      "total": 31
+    },
+    "13": {
+      "observer": 5,
+      "sentry": 8,
+      "total": 13
+    }
+  },
+  "wards_destroyed": {
+    "Palich": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "Rodger": {
+      "observer": 2,
+      "sentry": 1,
+      "total": 3
+    },
+    "Skeletroniks": {
+      "observer": 1,
+      "sentry": 2,
+      "total": 3
+    },
+    "Davros": {
+      "observer": 4,
+      "sentry": 6,
+      "total": 10
+    },
+    "What, is he a genius?": {
+      "observer": 1,
+      "sentry": 1,
+      "total": 2
+    },
+    "???&": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "jMogwai": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "Donnie": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "Osaki": {
+      "observer": 4,
+      "sentry": 3,
+      "total": 7
+    },
+    "13": {
+      "observer": 0,
+      "sentry": 2,
+      "total": 2
+    }
+  },
+  "high_fives": {
+    "Palich": 0,
+    "Rodger": 0,
+    "Skeletroniks": 0,
+    "Davros": 2,
+    "What, is he a genius?": 2,
+    "???&": 0,
+    "jMogwai": 0,
+    "Donnie": 1,
+    "Osaki": 0,
+    "13": 0
+  },
+  "stuns_dealt": {
+    "Palich": 0.0,
+    "Rodger": 0.0,
+    "Skeletroniks": 123.27,
+    "Davros": 0.0,
+    "What, is he a genius?": 107.33,
+    "???&": 0.0,
+    "jMogwai": 92.43,
+    "Donnie": 0.0,
+    "Osaki": 137.97,
+    "13": 0.0
+  },
+  "damage_taken": {
+    "Palich": 34203,
+    "Rodger": 18153,
+    "Skeletroniks": 16621,
+    "Davros": 18450,
+    "What, is he a genius?": 37219,
+    "???&": 41725,
+    "jMogwai": 29911,
+    "Donnie": 36609,
+    "Osaki": 20083,
+    "13": 19710
+  },
+  "chat_after_draft": [
+    {
+      "tick": 27416,
+      "channel": "all",
+      "player_slot": 0,
+      "text": "F{F{"
+    },
+    {
+      "tick": 28026,
+      "channel": "all",
+      "player_slot": 9,
+      "text": "("
+    },
+    {
+      "tick": 35120,
+      "channel": "all",
+      "player_slot": 7,
+      "text": "г"
+    },
+    {
+      "tick": 55858,
+      "channel": "all",
+      "player_slot": 3,
+      "text": "читов нет честно"
+    },
+    {
+      "tick": 76182,
+      "channel": "all",
+      "player_slot": 7,
+      "text": "гуля попросила"
+    },
+    {
+      "tick": 77972,
+      "channel": "all",
+      "player_slot": 1,
+      "text": "g?"
+    },
+    {
+      "tick": 78258,
+      "channel": "all",
+      "player_slot": 7,
+      "text": "пока не пришла"
+    },
+    {
+      "tick": 78302,
+      "channel": "all",
+      "player_slot": 8,
+      "text": "нет"
+    },
+    {
+      "tick": 83286,
+      "channel": "all",
+      "player_slot": 6,
+      "text": "g"
+    },
+    {
+      "tick": 83322,
+      "channel": "all",
+      "player_slot": 7,
+      "text": "г"
+    },
+    {
+      "tick": 83440,
+      "channel": "all",
+      "player_slot": 1,
+      "text": "g"
+    }
+  ],
+  "chat_message_count": 11,
+  "wards_events_count": 99,
+  "radiant_team_info": {
+    "team_name": "MAndarinchiki",
+    "team_tag": "MA",
+    "team_id": 1814152
+  },
+  "dire_team_info": {
+    "team_name": "UNION ESPORTS",
+    "team_tag": "[U]",
+    "team_id": 735133
+  },
+  "data_quality": {
+    "parse_error": null,
+    "events_source": "gem-0.14.0",
+    "terminal_stats_source": "replay_match_details",
+    "parser_version": "1.1.1"
+  },
+  "match_id": 9138902643,
+  "game_mode_id": 16,
+  "game_mode": "Captain's Draft",
+  "league_id": 0,
+  "winner": "radiant",
+  "start_timestamp": 1797108016,
+  "start_time": "2026-12-12T20:40:16Z",
+  "start_time_source": "replay_match_details",
+  "duration_seconds": 2570,
+  "duration_minutes": 42.83,
+  "radiant_team": [
+    {
+      "nickname": "Palich",
+      "steam_id": "76561198107147646",
+      "hero": "Slark"
+    },
+    {
+      "nickname": "Rodger",
+      "steam_id": "76561198119508100",
+      "hero": "Void Spirit"
+    },
+    {
+      "nickname": "Skeletroniks",
+      "steam_id": "76561198126256414",
+      "hero": "Jakiro"
+    },
+    {
+      "nickname": "Davros",
+      "steam_id": "76561198262536558",
+      "hero": "Disruptor"
+    },
+    {
+      "nickname": "What, is he a genius?",
+      "steam_id": "76561199642307932",
+      "hero": "Monkey King"
+    }
+  ],
+  "dire_team": [
+    {
+      "nickname": "???&",
+      "steam_id": "76561198024572250",
+      "hero": "Bristleback"
+    },
+    {
+      "nickname": "jMogwai",
+      "steam_id": "76561198025641132",
+      "hero": "Marci"
+    },
+    {
+      "nickname": "Donnie",
+      "steam_id": "76561198108151943",
+      "hero": "Timbersaw"
+    },
+    {
+      "nickname": "Osaki",
+      "steam_id": "76561198306408521",
+      "hero": "Lion"
+    },
+    {
+      "nickname": "13",
+      "steam_id": "76561198315265037",
+      "hero": "Skywrath Mage"
+    }
+  ],
+  "kda": {
+    "Palich": {
+      "kills": 11,
+      "deaths": 5,
+      "assists": 18,
+      "kda_ratio": 5.8
+    },
+    "Rodger": {
+      "kills": 6,
+      "deaths": 4,
+      "assists": 23,
+      "kda_ratio": 7.25
+    },
+    "Skeletroniks": {
+      "kills": 9,
+      "deaths": 5,
+      "assists": 25,
+      "kda_ratio": 6.8
+    },
+    "Davros": {
+      "kills": 8,
+      "deaths": 8,
+      "assists": 38,
+      "kda_ratio": 5.75
+    },
+    "What, is he a genius?": {
+      "kills": 36,
+      "deaths": 6,
+      "assists": 16,
+      "kda_ratio": 8.67
+    },
+    "???&": {
+      "kills": 4,
+      "deaths": 15,
+      "assists": 17,
+      "kda_ratio": 1.4
+    },
+    "jMogwai": {
+      "kills": 10,
+      "deaths": 7,
+      "assists": 13,
+      "kda_ratio": 3.29
+    },
+    "Donnie": {
+      "kills": 8,
+      "deaths": 11,
+      "assists": 9,
+      "kda_ratio": 1.55
+    },
+    "Osaki": {
+      "kills": 2,
+      "deaths": 16,
+      "assists": 5,
+      "kda_ratio": 0.44
+    },
+    "13": {
+      "kills": 4,
+      "deaths": 22,
+      "assists": 13,
+      "kda_ratio": 0.77
+    }
+  },
+  "net_worth": {
+    "Palich": 21759,
+    "Rodger": 21841,
+    "Skeletroniks": 17514,
+    "Davros": 12729,
+    "What, is he a genius?": 28580,
+    "???&": 17501,
+    "jMogwai": 18089,
+    "Donnie": 19005,
+    "Osaki": 5649,
+    "13": 5446
+  },
+  "last_hits": {
+    "Palich": 243,
+    "Rodger": 272,
+    "Skeletroniks": 150,
+    "Davros": 33,
+    "What, is he a genius?": 262,
+    "???&": 282,
+    "jMogwai": 201,
+    "Donnie": 263,
+    "Osaki": 20,
+    "13": 10
+  },
+  "denies": {
+    "Palich": 15,
+    "Rodger": 10,
+    "Skeletroniks": 4,
+    "Davros": 4,
+    "What, is he a genius?": 17,
+    "???&": 2,
+    "jMogwai": 22,
+    "Donnie": 7,
+    "Osaki": 0,
+    "13": 2
+  },
+  "gold_per_minute": {
+    "Palich": 545,
+    "Rodger": 543,
+    "Skeletroniks": 423,
+    "Davros": 352,
+    "What, is he a genius?": 737,
+    "???&": 517,
+    "jMogwai": 475,
+    "Donnie": 489,
+    "Osaki": 195,
+    "13": 209
+  },
+  "xp_per_minute": {
+    "Palich": 920,
+    "Rodger": 946,
+    "Skeletroniks": 936,
+    "Davros": 672,
+    "What, is he a genius?": 1123,
+    "???&": 887,
+    "jMogwai": 858,
+    "Donnie": 823,
+    "Osaki": 312,
+    "13": 311
+  },
+  "hero_damage": {
+    "Palich": 22841,
+    "Rodger": 18523,
+    "Skeletroniks": 34191,
+    "Davros": 19018,
+    "What, is he a genius?": 53465,
+    "???&": 43314,
+    "jMogwai": 31546,
+    "Donnie": 29722,
+    "Osaki": 6858,
+    "13": 13206
+  },
+  "hero_healing": {
+    "Palich": 0,
+    "Rodger": 0,
+    "Skeletroniks": 0,
+    "Davros": 1169,
+    "What, is he a genius?": 0,
+    "???&": 0,
+    "jMogwai": 143,
+    "Donnie": 0,
+    "Osaki": 0,
+    "13": 0
+  },
+  "tower_damage": {
+    "Palich": 11354,
+    "Rodger": 3586,
+    "Skeletroniks": 6116,
+    "Davros": 470,
+    "What, is he a genius?": 11194,
+    "???&": 1438,
+    "jMogwai": 0,
+    "Donnie": 279,
+    "Osaki": 0,
+    "13": 179
+  },
+  "total_deaths": 99
+}

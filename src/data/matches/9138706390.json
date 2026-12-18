@@ -1,0 +1,687 @@
+{
+  "picks": [
+    {
+      "team": 2,
+      "hero": "Abaddon",
+      "tick": 6738
+    },
+    {
+      "team": 3,
+      "hero": "Ancient Apparition",
+      "tick": 7666
+    },
+    {
+      "team": 3,
+      "hero": "Grimstroke",
+      "tick": 10608
+    },
+    {
+      "team": 2,
+      "hero": "Windranger",
+      "tick": 11550
+    },
+    {
+      "team": 2,
+      "hero": "Shadow Shaman",
+      "tick": 13036
+    },
+    {
+      "team": 3,
+      "hero": "Zeus",
+      "tick": 15604
+    },
+    {
+      "team": 3,
+      "hero": "Primal Beast",
+      "tick": 16666
+    },
+    {
+      "team": 2,
+      "hero": "Void Spirit",
+      "tick": 16950
+    },
+    {
+      "team": 2,
+      "hero": "Mars",
+      "tick": 24126
+    },
+    {
+      "team": 3,
+      "hero": "Phantom Lancer",
+      "tick": 25340
+    }
+  ],
+  "bans": [
+    {
+      "team": 2,
+      "hero": "Timbersaw",
+      "tick": 1144
+    },
+    {
+      "team": 3,
+      "hero": "Witch Doctor",
+      "tick": 1834
+    },
+    {
+      "team": 3,
+      "hero": "Clinkz",
+      "tick": 2454
+    },
+    {
+      "team": 2,
+      "hero": "Marci",
+      "tick": 3126
+    },
+    {
+      "team": 3,
+      "hero": "Doom",
+      "tick": 4266
+    },
+    {
+      "team": 3,
+      "hero": "Dazzle",
+      "tick": 4852
+    },
+    {
+      "team": 2,
+      "hero": "Spirit Breaker",
+      "tick": 5054
+    },
+    {
+      "team": 2,
+      "hero": "Earthshaker",
+      "tick": 8544
+    },
+    {
+      "team": 3,
+      "hero": "Pangolier",
+      "tick": 9842
+    },
+    {
+      "team": 3,
+      "hero": "Kez",
+      "tick": 10558
+    },
+    {
+      "team": 3,
+      "hero": "Slark",
+      "tick": 18382
+    },
+    {
+      "team": 2,
+      "hero": "Underlord",
+      "tick": 19882
+    },
+    {
+      "team": 3,
+      "hero": "Riki",
+      "tick": 20952
+    },
+    {
+      "team": 2,
+      "hero": "Anti-Mage",
+      "tick": 22794
+    }
+  ],
+  "draft_order": [
+    {
+      "team": 2,
+      "hero": "Timbersaw",
+      "tick": 1144,
+      "order": 0,
+      "game_time_sec": 38.13333333333333
+    },
+    {
+      "team": 3,
+      "hero": "Witch Doctor",
+      "tick": 1834,
+      "order": 1,
+      "game_time_sec": 61.13333333333333
+    },
+    {
+      "team": 3,
+      "hero": "Clinkz",
+      "tick": 2454,
+      "order": 2,
+      "game_time_sec": 81.8
+    },
+    {
+      "team": 2,
+      "hero": "Marci",
+      "tick": 3126,
+      "order": 3,
+      "game_time_sec": 104.2
+    },
+    {
+      "team": 3,
+      "hero": "Doom",
+      "tick": 4266,
+      "order": 4,
+      "game_time_sec": 142.2
+    },
+    {
+      "team": 3,
+      "hero": "Dazzle",
+      "tick": 4852,
+      "order": 5,
+      "game_time_sec": 161.73333333333332
+    },
+    {
+      "team": 2,
+      "hero": "Spirit Breaker",
+      "tick": 5054,
+      "order": 6,
+      "game_time_sec": 168.46666666666667
+    },
+    {
+      "team": 2,
+      "hero": "Abaddon",
+      "tick": 6738,
+      "order": 7,
+      "game_time_sec": 224.6
+    },
+    {
+      "team": 3,
+      "hero": "Ancient Apparition",
+      "tick": 7666,
+      "order": 8,
+      "game_time_sec": 255.53333333333333
+    },
+    {
+      "team": 2,
+      "hero": "Earthshaker",
+      "tick": 8544,
+      "order": 9,
+      "game_time_sec": 284.8
+    },
+    {
+      "team": 3,
+      "hero": "Pangolier",
+      "tick": 9842,
+      "order": 10,
+      "game_time_sec": 328.06666666666666
+    },
+    {
+      "team": 3,
+      "hero": "Kez",
+      "tick": 10558,
+      "order": 11,
+      "game_time_sec": 351.93333333333334
+    },
+    {
+      "team": 3,
+      "hero": "Grimstroke",
+      "tick": 10608,
+      "order": 12,
+      "game_time_sec": 353.6
+    },
+    {
+      "team": 2,
+      "hero": "Windranger",
+      "tick": 11550,
+      "order": 13,
+      "game_time_sec": 385.0
+    },
+    {
+      "team": 2,
+      "hero": "Shadow Shaman",
+      "tick": 13036,
+      "order": 14,
+      "game_time_sec": 434.53333333333336
+    },
+    {
+      "team": 3,
+      "hero": "Zeus",
+      "tick": 15604,
+      "order": 15,
+      "game_time_sec": 520.1333333333333
+    },
+    {
+      "team": 3,
+      "hero": "Primal Beast",
+      "tick": 16666,
+      "order": 16,
+      "game_time_sec": 555.5333333333333
+    },
+    {
+      "team": 2,
+      "hero": "Void Spirit",
+      "tick": 16950,
+      "order": 17,
+      "game_time_sec": 565.0
+    },
+    {
+      "team": 3,
+      "hero": "Slark",
+      "tick": 18382,
+      "order": 18,
+      "game_time_sec": 612.7333333333333
+    },
+    {
+      "team": 2,
+      "hero": "Underlord",
+      "tick": 19882,
+      "order": 19,
+      "game_time_sec": 662.7333333333333
+    },
+    {
+      "team": 3,
+      "hero": "Riki",
+      "tick": 20952,
+      "order": 20,
+      "game_time_sec": 698.4
+    },
+    {
+      "team": 2,
+      "hero": "Anti-Mage",
+      "tick": 22794,
+      "order": 21,
+      "game_time_sec": 759.8
+    },
+    {
+      "team": 2,
+      "hero": "Mars",
+      "tick": 24126,
+      "order": 22,
+      "game_time_sec": 804.2
+    },
+    {
+      "team": 3,
+      "hero": "Phantom Lancer",
+      "tick": 25340,
+      "order": 23,
+      "game_time_sec": 844.6666666666666
+    }
+  ],
+  "has_draft": true,
+  "draft_duration_minutes": 13.44,
+  "wards_placed": {
+    "???&": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "Osaki": {
+      "observer": 12,
+      "sentry": 22,
+      "total": 34
+    },
+    "Rodger": {
+      "observer": 2,
+      "sentry": 0,
+      "total": 2
+    },
+    "Davros": {
+      "observer": 8,
+      "sentry": 18,
+      "total": 26
+    },
+    "jMogwai": {
+      "observer": 0,
+      "sentry": 2,
+      "total": 2
+    },
+    "Donnie": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "What, is he a genius?": {
+      "observer": 4,
+      "sentry": 3,
+      "total": 7
+    },
+    "Palich": {
+      "observer": 1,
+      "sentry": 0,
+      "total": 1
+    },
+    "Skeletroniks": {
+      "observer": 5,
+      "sentry": 11,
+      "total": 16
+    },
+    "13": {
+      "observer": 11,
+      "sentry": 14,
+      "total": 25
+    }
+  },
+  "wards_destroyed": {
+    "???&": {
+      "observer": 1,
+      "sentry": 1,
+      "total": 2
+    },
+    "Osaki": {
+      "observer": 2,
+      "sentry": 4,
+      "total": 6
+    },
+    "Rodger": {
+      "observer": 0,
+      "sentry": 1,
+      "total": 1
+    },
+    "Davros": {
+      "observer": 3,
+      "sentry": 3,
+      "total": 6
+    },
+    "jMogwai": {
+      "observer": 0,
+      "sentry": 2,
+      "total": 2
+    },
+    "Donnie": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "What, is he a genius?": {
+      "observer": 2,
+      "sentry": 4,
+      "total": 6
+    },
+    "Palich": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "Skeletroniks": {
+      "observer": 3,
+      "sentry": 6,
+      "total": 9
+    },
+    "13": {
+      "observer": 1,
+      "sentry": 4,
+      "total": 5
+    }
+  },
+  "high_fives": {
+    "???&": 0,
+    "Osaki": 0,
+    "Rodger": 0,
+    "Davros": 0,
+    "jMogwai": 0,
+    "Donnie": 0,
+    "What, is he a genius?": 1,
+    "Palich": 0,
+    "Skeletroniks": 0,
+    "13": 0
+  },
+  "stuns_dealt": {
+    "???&": 162.05,
+    "Osaki": 169.49,
+    "Rodger": 0.0,
+    "Davros": 0.0,
+    "jMogwai": 106.54,
+    "Donnie": 234.21,
+    "What, is he a genius?": 76.47,
+    "Palich": 0.0,
+    "Skeletroniks": 106.39,
+    "13": 29.44
+  },
+  "damage_taken": {
+    "???&": 41309,
+    "Osaki": 19617,
+    "Rodger": 34650,
+    "Davros": 33488,
+    "jMogwai": 37922,
+    "Donnie": 44424,
+    "What, is he a genius?": 24244,
+    "Palich": 38149,
+    "Skeletroniks": 20915,
+    "13": 21479
+  },
+  "chat_after_draft": [
+    {
+      "tick": 30170,
+      "channel": "all",
+      "player_slot": 5,
+      "text": "г"
+    }
+  ],
+  "chat_message_count": 1,
+  "wards_events_count": 113,
+  "radiant_team_info": {
+    "team_name": "Reptil(0)ed",
+    "team_tag": "RTD",
+    "team_id": 998016
+  },
+  "dire_team_info": {
+    "team_name": "Всем салам ",
+    "team_tag": "SALAM",
+    "team_id": 10129669
+  },
+  "data_quality": {
+    "parse_error": null,
+    "events_source": "gem-0.14.0",
+    "terminal_stats_source": "replay_match_details",
+    "parser_version": "1.1.1"
+  },
+  "match_id": 9138706390,
+  "game_mode_id": 2,
+  "game_mode": "Captain's Mode",
+  "league_id": 0,
+  "winner": "radiant",
+  "start_timestamp": 1797103240,
+  "start_time": "2026-12-12T19:20:40Z",
+  "start_time_source": "replay_match_details",
+  "duration_seconds": 3123,
+  "duration_minutes": 52.05,
+  "radiant_team": [
+    {
+      "nickname": "???&",
+      "steam_id": "76561198024572250",
+      "hero": "Mars"
+    },
+    {
+      "nickname": "Osaki",
+      "steam_id": "76561198306408521",
+      "hero": "Shadow Shaman"
+    },
+    {
+      "nickname": "Rodger",
+      "steam_id": "76561198119508100",
+      "hero": "Void Spirit"
+    },
+    {
+      "nickname": "Davros",
+      "steam_id": "76561198262536558",
+      "hero": "Abaddon"
+    },
+    {
+      "nickname": "jMogwai",
+      "steam_id": "76561198025641132",
+      "hero": "Windranger"
+    }
+  ],
+  "dire_team": [
+    {
+      "nickname": "Donnie",
+      "steam_id": "76561198108151943",
+      "hero": "Primal Beast"
+    },
+    {
+      "nickname": "What, is he a genius?",
+      "steam_id": "76561199642307932",
+      "hero": "Zeus"
+    },
+    {
+      "nickname": "Palich",
+      "steam_id": "76561198107147646",
+      "hero": "Phantom Lancer"
+    },
+    {
+      "nickname": "Skeletroniks",
+      "steam_id": "76561198126256414",
+      "hero": "Ancient Apparition"
+    },
+    {
+      "nickname": "13",
+      "steam_id": "76561198315265037",
+      "hero": "Grimstroke"
+    }
+  ],
+  "kda": {
+    "???&": {
+      "kills": 9,
+      "deaths": 8,
+      "assists": 32,
+      "kda_ratio": 5.12
+    },
+    "Osaki": {
+      "kills": 2,
+      "deaths": 9,
+      "assists": 21,
+      "kda_ratio": 2.56
+    },
+    "Rodger": {
+      "kills": 13,
+      "deaths": 6,
+      "assists": 22,
+      "kda_ratio": 5.83
+    },
+    "Davros": {
+      "kills": 7,
+      "deaths": 11,
+      "assists": 25,
+      "kda_ratio": 2.91
+    },
+    "jMogwai": {
+      "kills": 24,
+      "deaths": 8,
+      "assists": 19,
+      "kda_ratio": 5.38
+    },
+    "Donnie": {
+      "kills": 9,
+      "deaths": 12,
+      "assists": 21,
+      "kda_ratio": 2.5
+    },
+    "What, is he a genius?": {
+      "kills": 11,
+      "deaths": 8,
+      "assists": 23,
+      "kda_ratio": 4.25
+    },
+    "Palich": {
+      "kills": 6,
+      "deaths": 8,
+      "assists": 10,
+      "kda_ratio": 2.0
+    },
+    "Skeletroniks": {
+      "kills": 10,
+      "deaths": 13,
+      "assists": 21,
+      "kda_ratio": 2.38
+    },
+    "13": {
+      "kills": 6,
+      "deaths": 16,
+      "assists": 20,
+      "kda_ratio": 1.62
+    }
+  },
+  "net_worth": {
+    "???&": 24361,
+    "Osaki": 12549,
+    "Rodger": 25751,
+    "Davros": 16593,
+    "jMogwai": 27974,
+    "Donnie": 18538,
+    "What, is he a genius?": 24714,
+    "Palich": 21893,
+    "Skeletroniks": 13281,
+    "13": 9661
+  },
+  "last_hits": {
+    "???&": 245,
+    "Osaki": 61,
+    "Rodger": 244,
+    "Davros": 63,
+    "jMogwai": 363,
+    "Donnie": 273,
+    "What, is he a genius?": 322,
+    "Palich": 345,
+    "Skeletroniks": 70,
+    "13": 36
+  },
+  "denies": {
+    "???&": 6,
+    "Osaki": 1,
+    "Rodger": 8,
+    "Davros": 11,
+    "jMogwai": 32,
+    "Donnie": 13,
+    "What, is he a genius?": 12,
+    "Palich": 8,
+    "Skeletroniks": 2,
+    "13": 0
+  },
+  "gold_per_minute": {
+    "???&": 506,
+    "Osaki": 297,
+    "Rodger": 532,
+    "Davros": 358,
+    "jMogwai": 680,
+    "Donnie": 462,
+    "What, is he a genius?": 572,
+    "Palich": 465,
+    "Skeletroniks": 310,
+    "13": 274
+  },
+  "xp_per_minute": {
+    "???&": 884,
+    "Osaki": 385,
+    "Rodger": 965,
+    "Davros": 677,
+    "jMogwai": 956,
+    "Donnie": 928,
+    "What, is he a genius?": 941,
+    "Palich": 675,
+    "Skeletroniks": 528,
+    "13": 465
+  },
+  "hero_damage": {
+    "???&": 32607,
+    "Osaki": 11157,
+    "Rodger": 32657,
+    "Davros": 13428,
+    "jMogwai": 59362,
+    "Donnie": 31582,
+    "What, is he a genius?": 79030,
+    "Palich": 20568,
+    "Skeletroniks": 25641,
+    "13": 11282
+  },
+  "hero_healing": {
+    "???&": 125,
+    "Osaki": 0,
+    "Rodger": 0,
+    "Davros": 18305,
+    "jMogwai": 0,
+    "Donnie": 0,
+    "What, is he a genius?": 0,
+    "Palich": 0,
+    "Skeletroniks": 0,
+    "13": 161
+  },
+  "tower_damage": {
+    "???&": 4212,
+    "Osaki": 6641,
+    "Rodger": 4748,
+    "Davros": 730,
+    "jMogwai": 14724,
+    "Donnie": 0,
+    "What, is he a genius?": 315,
+    "Palich": 3247,
+    "Skeletroniks": 0,
+    "13": 195
+  },
+  "total_deaths": 99
+}
