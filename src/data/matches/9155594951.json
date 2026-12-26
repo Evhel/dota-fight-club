@@ -1,0 +1,615 @@
+{
+  "picks": [
+    {
+      "team": 3,
+      "hero": "Ring Master",
+      "tick": 8600
+    },
+    {
+      "team": 2,
+      "hero": "Bex",
+      "tick": 8772
+    },
+    {
+      "team": 2,
+      "hero": "Lion",
+      "tick": 10874
+    },
+    {
+      "team": 3,
+      "hero": "Snapfire",
+      "tick": 12394
+    },
+    {
+      "team": 3,
+      "hero": "Mars",
+      "tick": 13022
+    },
+    {
+      "team": 2,
+      "hero": "Spectre",
+      "tick": 15104
+    },
+    {
+      "team": 2,
+      "hero": "Chaos Knight",
+      "tick": 15674
+    },
+    {
+      "team": 3,
+      "hero": "Death Prophet",
+      "tick": 16706
+    },
+    {
+      "team": 3,
+      "hero": "Medusa",
+      "tick": 19122
+    },
+    {
+      "team": 2,
+      "hero": "Batrider",
+      "tick": 19772
+    }
+  ],
+  "bans": [
+    {
+      "team": 2,
+      "hero": "Lich",
+      "tick": 1206
+    },
+    {
+      "team": 3,
+      "hero": "Earthshaker",
+      "tick": 2080
+    },
+    {
+      "team": 2,
+      "hero": "Clinkz",
+      "tick": 2970
+    },
+    {
+      "team": 3,
+      "hero": "Enigma",
+      "tick": 4412
+    },
+    {
+      "team": 2,
+      "hero": "Zeus",
+      "tick": 6866
+    },
+    {
+      "team": 3,
+      "hero": "Phoenix",
+      "tick": 7740
+    }
+  ],
+  "draft_order": [
+    {
+      "team": 2,
+      "hero": "Lich",
+      "tick": 1206,
+      "order": 0,
+      "game_time_sec": 40.2
+    },
+    {
+      "team": 3,
+      "hero": "Earthshaker",
+      "tick": 2080,
+      "order": 1,
+      "game_time_sec": 69.33333333333333
+    },
+    {
+      "team": 2,
+      "hero": "Clinkz",
+      "tick": 2970,
+      "order": 2,
+      "game_time_sec": 99.0
+    },
+    {
+      "team": 3,
+      "hero": "Enigma",
+      "tick": 4412,
+      "order": 3,
+      "game_time_sec": 147.06666666666666
+    },
+    {
+      "team": 2,
+      "hero": "Zeus",
+      "tick": 6866,
+      "order": 4,
+      "game_time_sec": 228.86666666666667
+    },
+    {
+      "team": 3,
+      "hero": "Phoenix",
+      "tick": 7740,
+      "order": 5,
+      "game_time_sec": 258.0
+    },
+    {
+      "team": 3,
+      "hero": "Ring Master",
+      "tick": 8600,
+      "order": 6,
+      "game_time_sec": 286.6666666666667
+    },
+    {
+      "team": 2,
+      "hero": "Bex",
+      "tick": 8772,
+      "order": 7,
+      "game_time_sec": 292.4
+    },
+    {
+      "team": 2,
+      "hero": "Lion",
+      "tick": 10874,
+      "order": 8,
+      "game_time_sec": 362.46666666666664
+    },
+    {
+      "team": 3,
+      "hero": "Snapfire",
+      "tick": 12394,
+      "order": 9,
+      "game_time_sec": 413.1333333333333
+    },
+    {
+      "team": 3,
+      "hero": "Mars",
+      "tick": 13022,
+      "order": 10,
+      "game_time_sec": 434.06666666666666
+    },
+    {
+      "team": 2,
+      "hero": "Spectre",
+      "tick": 15104,
+      "order": 11,
+      "game_time_sec": 503.46666666666664
+    },
+    {
+      "team": 2,
+      "hero": "Chaos Knight",
+      "tick": 15674,
+      "order": 12,
+      "game_time_sec": 522.4666666666667
+    },
+    {
+      "team": 3,
+      "hero": "Death Prophet",
+      "tick": 16706,
+      "order": 13,
+      "game_time_sec": 556.8666666666667
+    },
+    {
+      "team": 3,
+      "hero": "Medusa",
+      "tick": 19122,
+      "order": 14,
+      "game_time_sec": 637.4
+    },
+    {
+      "team": 2,
+      "hero": "Batrider",
+      "tick": 19772,
+      "order": 15,
+      "game_time_sec": 659.0666666666667
+    }
+  ],
+  "has_draft": true,
+  "draft_duration_minutes": 10.31,
+  "wards_placed": {
+    "???&": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "Skeletroniks": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "P0Druga": {
+      "observer": 4,
+      "sentry": 26,
+      "total": 30
+    },
+    "13": {
+      "observer": 3,
+      "sentry": 4,
+      "total": 7
+    },
+    "nerd": {
+      "observer": 11,
+      "sentry": 4,
+      "total": 15
+    },
+    "Palich": {
+      "observer": 2,
+      "sentry": 1,
+      "total": 3
+    },
+    "Donnie": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "Osaki": {
+      "observer": 12,
+      "sentry": 21,
+      "total": 33
+    },
+    "Профессор вкусных каш": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "Kando!JeJe": {
+      "observer": 8,
+      "sentry": 16,
+      "total": 24
+    }
+  },
+  "wards_destroyed": {
+    "???&": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "Skeletroniks": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "P0Druga": {
+      "observer": 4,
+      "sentry": 10,
+      "total": 14
+    },
+    "13": {
+      "observer": 0,
+      "sentry": 1,
+      "total": 1
+    },
+    "nerd": {
+      "observer": 0,
+      "sentry": 1,
+      "total": 1
+    },
+    "Palich": {
+      "observer": 2,
+      "sentry": 0,
+      "total": 2
+    },
+    "Donnie": {
+      "observer": 1,
+      "sentry": 0,
+      "total": 1
+    },
+    "Osaki": {
+      "observer": 1,
+      "sentry": 5,
+      "total": 6
+    },
+    "Профессор вкусных каш": {
+      "observer": 0,
+      "sentry": 1,
+      "total": 1
+    },
+    "Kando!JeJe": {
+      "observer": 3,
+      "sentry": 7,
+      "total": 10
+    }
+  },
+  "high_fives": {
+    "???&": 0,
+    "Skeletroniks": 0,
+    "P0Druga": 0,
+    "13": 0,
+    "nerd": 0,
+    "Palich": 0,
+    "Donnie": 3,
+    "Osaki": 0,
+    "Профессор вкусных каш": 0,
+    "Kando!JeJe": 1
+  },
+  "stuns_dealt": {
+    "???&": 8.9,
+    "Skeletroniks": 100.34,
+    "P0Druga": 226.67,
+    "13": 109.67,
+    "nerd": 121.07,
+    "Palich": 17.9,
+    "Donnie": 101.13,
+    "Osaki": 91.74,
+    "Профессор вкусных каш": 147.8,
+    "Kando!JeJe": 27.4
+  },
+  "damage_taken": {
+    "???&": 26905,
+    "Skeletroniks": 28729,
+    "P0Druga": 23482,
+    "13": 22831,
+    "nerd": 33599,
+    "Palich": 38704,
+    "Donnie": 33506,
+    "Osaki": 14886,
+    "Профессор вкусных каш": 5762,
+    "Kando!JeJe": 14590
+  },
+  "chat_after_draft": [
+    {
+      "tick": 33104,
+      "channel": "all",
+      "player_slot": 0,
+      "text": "курьер у даши"
+    },
+    {
+      "tick": 34088,
+      "channel": "all",
+      "player_slot": 1,
+      "text": "го"
+    },
+    {
+      "tick": 34092,
+      "channel": "all",
+      "player_slot": 4,
+      "text": "g"
+    },
+    {
+      "tick": 34214,
+      "channel": "all",
+      "player_slot": 5,
+      "text": "йда"
+    },
+    {
+      "tick": 42082,
+      "channel": "all",
+      "player_slot": 1,
+      "text": "кышь"
+    }
+  ],
+  "chat_message_count": 5,
+  "wards_events_count": 112,
+  "radiant_team_info": {
+    "team_name": "dlya trenirovok",
+    "team_tag": "DLT",
+    "team_id": 1387268
+  },
+  "dire_team_info": {
+    "team_name": "Всем салам ",
+    "team_tag": "SALAM",
+    "team_id": 10129669
+  },
+  "data_quality": {
+    "parse_error": null,
+    "events_source": "gem-0.14.0",
+    "terminal_stats_source": "replay_match_details",
+    "parser_version": "1.1.1"
+  },
+  "match_id": 9155594951,
+  "game_mode_id": 16,
+  "game_mode": "Captain's Draft",
+  "league_id": 0,
+  "winner": "dire",
+  "start_timestamp": 1797712959,
+  "start_time": "2026-12-19T20:42:39Z",
+  "start_time_source": "replay_match_details",
+  "duration_seconds": 2864,
+  "duration_minutes": 47.73,
+  "radiant_team": [
+    {
+      "nickname": "???&",
+      "steam_id": "76561198024572250",
+      "hero": "Spectre"
+    },
+    {
+      "nickname": "Skeletroniks",
+      "steam_id": "76561198126256414",
+      "hero": "Chaos Knight"
+    },
+    {
+      "nickname": "P0Druga",
+      "steam_id": "76561199783912739",
+      "hero": "Lion"
+    },
+    {
+      "nickname": "13",
+      "steam_id": "76561198315265037",
+      "hero": "Bex"
+    },
+    {
+      "nickname": "nerd",
+      "steam_id": "76561198074554802",
+      "hero": "Batrider"
+    }
+  ],
+  "dire_team": [
+    {
+      "nickname": "Palich",
+      "steam_id": "76561198107147646",
+      "hero": "Death Prophet"
+    },
+    {
+      "nickname": "Donnie",
+      "steam_id": "76561198108151943",
+      "hero": "Mars"
+    },
+    {
+      "nickname": "Osaki",
+      "steam_id": "76561198306408521",
+      "hero": "Ring Master"
+    },
+    {
+      "nickname": "Профессор вкусных каш",
+      "steam_id": "76561198069163159",
+      "hero": "Medusa"
+    },
+    {
+      "nickname": "Kando!JeJe",
+      "steam_id": "76561198040946408",
+      "hero": "Snapfire"
+    }
+  ],
+  "kda": {
+    "???&": {
+      "kills": 14,
+      "deaths": 4,
+      "assists": 12,
+      "kda_ratio": 6.5
+    },
+    "Skeletroniks": {
+      "kills": 6,
+      "deaths": 6,
+      "assists": 6,
+      "kda_ratio": 2.0
+    },
+    "P0Druga": {
+      "kills": 1,
+      "deaths": 17,
+      "assists": 11,
+      "kda_ratio": 0.71
+    },
+    "13": {
+      "kills": 1,
+      "deaths": 14,
+      "assists": 15,
+      "kda_ratio": 1.14
+    },
+    "nerd": {
+      "kills": 4,
+      "deaths": 14,
+      "assists": 15,
+      "kda_ratio": 1.36
+    },
+    "Palich": {
+      "kills": 22,
+      "deaths": 7,
+      "assists": 21,
+      "kda_ratio": 6.14
+    },
+    "Donnie": {
+      "kills": 8,
+      "deaths": 9,
+      "assists": 33,
+      "kda_ratio": 4.56
+    },
+    "Osaki": {
+      "kills": 1,
+      "deaths": 5,
+      "assists": 27,
+      "kda_ratio": 5.6
+    },
+    "Профессор вкусных каш": {
+      "kills": 15,
+      "deaths": 3,
+      "assists": 8,
+      "kda_ratio": 7.67
+    },
+    "Kando!JeJe": {
+      "kills": 8,
+      "deaths": 3,
+      "assists": 24,
+      "kda_ratio": 10.67
+    }
+  },
+  "net_worth": {
+    "???&": 28669,
+    "Skeletroniks": 17977,
+    "P0Druga": 7411,
+    "13": 9293,
+    "nerd": 12773,
+    "Palich": 26780,
+    "Donnie": 21713,
+    "Osaki": 9349,
+    "Профессор вкусных каш": 34735,
+    "Kando!JeJe": 15146
+  },
+  "last_hits": {
+    "???&": 424,
+    "Skeletroniks": 292,
+    "P0Druga": 23,
+    "13": 59,
+    "nerd": 159,
+    "Palich": 281,
+    "Donnie": 226,
+    "Osaki": 17,
+    "Профессор вкусных каш": 496,
+    "Kando!JeJe": 81
+  },
+  "denies": {
+    "???&": 9,
+    "Skeletroniks": 21,
+    "P0Druga": 0,
+    "13": 4,
+    "nerd": 9,
+    "Palich": 2,
+    "Donnie": 21,
+    "Osaki": 0,
+    "Профессор вкусных каш": 12,
+    "Kando!JeJe": 1
+  },
+  "gold_per_minute": {
+    "???&": 700,
+    "Skeletroniks": 442,
+    "P0Druga": 221,
+    "13": 253,
+    "nerd": 364,
+    "Palich": 617,
+    "Donnie": 497,
+    "Osaki": 253,
+    "Профессор вкусных каш": 748,
+    "Kando!JeJe": 348
+  },
+  "xp_per_minute": {
+    "???&": 1142,
+    "Skeletroniks": 755,
+    "P0Druga": 350,
+    "13": 473,
+    "nerd": 556,
+    "Palich": 995,
+    "Donnie": 986,
+    "Osaki": 614,
+    "Профессор вкусных каш": 1126,
+    "Kando!JeJe": 576
+  },
+  "hero_damage": {
+    "???&": 50776,
+    "Skeletroniks": 17889,
+    "P0Druga": 5575,
+    "13": 18468,
+    "nerd": 14740,
+    "Palich": 44526,
+    "Donnie": 25721,
+    "Osaki": 10626,
+    "Профессор вкусных каш": 38937,
+    "Kando!JeJe": 15736
+  },
+  "hero_healing": {
+    "???&": 0,
+    "Skeletroniks": 0,
+    "P0Druga": 125,
+    "13": 195,
+    "nerd": 212,
+    "Palich": 538,
+    "Donnie": 0,
+    "Osaki": 0,
+    "Профессор вкусных каш": 0,
+    "Kando!JeJe": 0
+  },
+  "tower_damage": {
+    "???&": 5328,
+    "Skeletroniks": 559,
+    "P0Druga": 102,
+    "13": 254,
+    "nerd": 505,
+    "Palich": 11032,
+    "Donnie": 2248,
+    "Osaki": 30,
+    "Профессор вкусных каш": 18461,
+    "Kando!JeJe": 2002
+  },
+  "total_deaths": 82
+}

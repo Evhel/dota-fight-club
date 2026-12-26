@@ -1,0 +1,753 @@
+{
+  "picks": [
+    {
+      "team": 3,
+      "hero": "Nyx Assassin",
+      "tick": 6306
+    },
+    {
+      "team": 2,
+      "hero": "Jakiro",
+      "tick": 6616
+    },
+    {
+      "team": 2,
+      "hero": "Rubick",
+      "tick": 6772
+    },
+    {
+      "team": 3,
+      "hero": "Undying",
+      "tick": 8264
+    },
+    {
+      "team": 3,
+      "hero": "Dark Seer",
+      "tick": 10880
+    },
+    {
+      "team": 2,
+      "hero": "Bristleback",
+      "tick": 12324
+    },
+    {
+      "team": 2,
+      "hero": "Gyrocopter",
+      "tick": 13300
+    },
+    {
+      "team": 3,
+      "hero": "Terrorblade",
+      "tick": 14332
+    },
+    {
+      "team": 3,
+      "hero": "Lina",
+      "tick": 15130
+    },
+    {
+      "team": 2,
+      "hero": "Storm Spirit",
+      "tick": 18794
+    }
+  ],
+  "bans": [
+    {
+      "team": 2,
+      "hero": "Slark",
+      "tick": 1446
+    },
+    {
+      "team": 3,
+      "hero": "Sand King",
+      "tick": 2784
+    },
+    {
+      "team": 2,
+      "hero": "Lycan",
+      "tick": 4354
+    },
+    {
+      "team": 3,
+      "hero": "Brewmaster",
+      "tick": 4488
+    },
+    {
+      "team": 2,
+      "hero": "Sniper",
+      "tick": 5710
+    },
+    {
+      "team": 3,
+      "hero": "Zeus",
+      "tick": 5798
+    }
+  ],
+  "draft_order": [
+    {
+      "team": 2,
+      "hero": "Slark",
+      "tick": 1446,
+      "order": 0,
+      "game_time_sec": 48.2
+    },
+    {
+      "team": 3,
+      "hero": "Sand King",
+      "tick": 2784,
+      "order": 1,
+      "game_time_sec": 92.8
+    },
+    {
+      "team": 2,
+      "hero": "Lycan",
+      "tick": 4354,
+      "order": 2,
+      "game_time_sec": 145.13333333333333
+    },
+    {
+      "team": 3,
+      "hero": "Brewmaster",
+      "tick": 4488,
+      "order": 3,
+      "game_time_sec": 149.6
+    },
+    {
+      "team": 2,
+      "hero": "Sniper",
+      "tick": 5710,
+      "order": 4,
+      "game_time_sec": 190.33333333333334
+    },
+    {
+      "team": 3,
+      "hero": "Zeus",
+      "tick": 5798,
+      "order": 5,
+      "game_time_sec": 193.26666666666668
+    },
+    {
+      "team": 3,
+      "hero": "Nyx Assassin",
+      "tick": 6306,
+      "order": 6,
+      "game_time_sec": 210.2
+    },
+    {
+      "team": 2,
+      "hero": "Jakiro",
+      "tick": 6616,
+      "order": 7,
+      "game_time_sec": 220.53333333333333
+    },
+    {
+      "team": 2,
+      "hero": "Rubick",
+      "tick": 6772,
+      "order": 8,
+      "game_time_sec": 225.73333333333332
+    },
+    {
+      "team": 3,
+      "hero": "Undying",
+      "tick": 8264,
+      "order": 9,
+      "game_time_sec": 275.46666666666664
+    },
+    {
+      "team": 3,
+      "hero": "Dark Seer",
+      "tick": 10880,
+      "order": 10,
+      "game_time_sec": 362.6666666666667
+    },
+    {
+      "team": 2,
+      "hero": "Bristleback",
+      "tick": 12324,
+      "order": 11,
+      "game_time_sec": 410.8
+    },
+    {
+      "team": 2,
+      "hero": "Gyrocopter",
+      "tick": 13300,
+      "order": 12,
+      "game_time_sec": 443.3333333333333
+    },
+    {
+      "team": 3,
+      "hero": "Terrorblade",
+      "tick": 14332,
+      "order": 13,
+      "game_time_sec": 477.73333333333335
+    },
+    {
+      "team": 3,
+      "hero": "Lina",
+      "tick": 15130,
+      "order": 14,
+      "game_time_sec": 504.3333333333333
+    },
+    {
+      "team": 2,
+      "hero": "Storm Spirit",
+      "tick": 18794,
+      "order": 15,
+      "game_time_sec": 626.4666666666667
+    }
+  ],
+  "has_draft": true,
+  "draft_duration_minutes": 9.64,
+  "wards_placed": {
+    "???&": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "Профессор вкусных каш": {
+      "observer": 1,
+      "sentry": 0,
+      "total": 1
+    },
+    "P0Druga": {
+      "observer": 4,
+      "sentry": 13,
+      "total": 17
+    },
+    "атомная война type shit": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "мелман": {
+      "observer": 17,
+      "sentry": 29,
+      "total": 46
+    },
+    "nerd": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "Graf_Duku": {
+      "observer": 5,
+      "sentry": 19,
+      "total": 24
+    },
+    "Donnie": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "secta mea mortis": {
+      "observer": 4,
+      "sentry": 4,
+      "total": 8
+    },
+    "Osaki": {
+      "observer": 11,
+      "sentry": 18,
+      "total": 29
+    }
+  },
+  "wards_destroyed": {
+    "???&": {
+      "observer": 0,
+      "sentry": 2,
+      "total": 2
+    },
+    "Профессор вкусных каш": {
+      "observer": 0,
+      "sentry": 2,
+      "total": 2
+    },
+    "P0Druga": {
+      "observer": 0,
+      "sentry": 3,
+      "total": 3
+    },
+    "атомная война type shit": {
+      "observer": 1,
+      "sentry": 0,
+      "total": 1
+    },
+    "мелман": {
+      "observer": 5,
+      "sentry": 7,
+      "total": 12
+    },
+    "nerd": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "Graf_Duku": {
+      "observer": 2,
+      "sentry": 7,
+      "total": 9
+    },
+    "Donnie": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "secta mea mortis": {
+      "observer": 1,
+      "sentry": 2,
+      "total": 3
+    },
+    "Osaki": {
+      "observer": 4,
+      "sentry": 4,
+      "total": 8
+    }
+  },
+  "high_fives": {
+    "???&": 0,
+    "Профессор вкусных каш": 0,
+    "P0Druga": 0,
+    "атомная война type shit": 0,
+    "мелман": 0,
+    "nerd": 0,
+    "Graf_Duku": 0,
+    "Donnie": 0,
+    "secta mea mortis": 0,
+    "Osaki": 0
+  },
+  "stuns_dealt": {
+    "???&": 67.87,
+    "Профессор вкусных каш": 61.63,
+    "P0Druga": 60.68,
+    "атомная война type shit": 0.0,
+    "мелман": 186.55,
+    "nerd": 0.0,
+    "Graf_Duku": 207.13,
+    "Donnie": 62.99,
+    "secta mea mortis": 136.65,
+    "Osaki": 0.0
+  },
+  "damage_taken": {
+    "???&": 33852,
+    "Профессор вкусных каш": 18764,
+    "P0Druga": 12649,
+    "атомная война type shit": 27140,
+    "мелман": 12453,
+    "nerd": 23517,
+    "Graf_Duku": 27387,
+    "Donnie": 27880,
+    "secta mea mortis": 22964,
+    "Osaki": 26680
+  },
+  "chat_after_draft": [
+    {
+      "tick": 20258,
+      "channel": "all",
+      "player_slot": 4,
+      "text": "ну шо вы, готовы?"
+    },
+    {
+      "tick": 20918,
+      "channel": "all",
+      "player_slot": 1,
+      "text": "илья чинит дс"
+    },
+    {
+      "tick": 20994,
+      "channel": "all",
+      "player_slot": 1,
+      "text": "у него траблы"
+    },
+    {
+      "tick": 21084,
+      "channel": "all",
+      "player_slot": 1,
+      "text": "пока пописаем"
+    },
+    {
+      "tick": 21404,
+      "channel": "all",
+      "player_slot": 3,
+      "text": "яйка ты че не на керри"
+    },
+    {
+      "tick": 21586,
+      "channel": "all",
+      "player_slot": 5,
+      "text": "мелман"
+    },
+    {
+      "tick": 21710,
+      "channel": "all",
+      "player_slot": 4,
+      "text": "ну шо вы, готовы?"
+    },
+    {
+      "tick": 21874,
+      "channel": "all",
+      "player_slot": 8,
+      "text": "прост"
+    },
+    {
+      "tick": 21966,
+      "channel": "all",
+      "player_slot": 4,
+      "text": ""
+    },
+    {
+      "tick": 22280,
+      "channel": "all",
+      "player_slot": 8,
+      "text": "мелман иди нахуй"
+    },
+    {
+      "tick": 22300,
+      "channel": "all",
+      "player_slot": 7,
+      "text": "к чему братик?"
+    },
+    {
+      "tick": 22536,
+      "channel": "all",
+      "player_slot": 3,
+      "text": "мелман сосо"
+    },
+    {
+      "tick": 22838,
+      "channel": "all",
+      "player_slot": 4,
+      "text": "ты все увидешь "
+    },
+    {
+      "tick": 23050,
+      "channel": "all",
+      "player_slot": 3,
+      "text": "аккуратно"
+    },
+    {
+      "tick": 23138,
+      "channel": "all",
+      "player_slot": 8,
+      "text": "минет в твоем исполнении"
+    },
+    {
+      "tick": 23244,
+      "channel": "all",
+      "player_slot": 3,
+      "text": "он в прайме"
+    },
+    {
+      "tick": 23416,
+      "channel": "all",
+      "player_slot": 1,
+      "text": "мы готовы"
+    },
+    {
+      "tick": 23524,
+      "channel": "all",
+      "player_slot": 1,
+      "text": "г?"
+    },
+    {
+      "tick": 23588,
+      "channel": "all",
+      "player_slot": 4,
+      "text": "я щас приду тебе свет офну"
+    },
+    {
+      "tick": 23764,
+      "channel": "all",
+      "player_slot": 5,
+      "text": "гоз"
+    },
+    {
+      "tick": 88902,
+      "channel": "all",
+      "player_slot": 7,
+      "text": "гера кола"
+    },
+    {
+      "tick": 89152,
+      "channel": "all",
+      "player_slot": 1,
+      "text": "дима пепси"
+    },
+    {
+      "tick": 89448,
+      "channel": "all",
+      "player_slot": 7,
+      "text": "мага моунтендью"
+    },
+    {
+      "tick": 89604,
+      "channel": "all",
+      "player_slot": 1,
+      "text": "илья швепс"
+    },
+    {
+      "tick": 96386,
+      "channel": "all",
+      "player_slot": 3,
+      "text": "бля гера как так"
+    },
+    {
+      "tick": 99704,
+      "channel": "all",
+      "player_slot": 7,
+      "text": "г"
+    },
+    {
+      "tick": 121266,
+      "channel": "all",
+      "player_slot": 5,
+      "text": "ебаный мелман"
+    },
+    {
+      "tick": 121696,
+      "channel": "all",
+      "player_slot": 3,
+      "text": "сосо амир"
+    }
+  ],
+  "chat_message_count": 28,
+  "wards_events_count": 125,
+  "radiant_team_info": {
+    "team_name": "dlya trenirovok",
+    "team_tag": "DLT",
+    "team_id": 1387268
+  },
+  "dire_team_info": {
+    "team_name": "Всем салам ",
+    "team_tag": "SALAM",
+    "team_id": 10129669
+  },
+  "data_quality": {
+    "parse_error": null,
+    "events_source": "gem-0.14.0",
+    "terminal_stats_source": "replay_match_details",
+    "parser_version": "1.1.1"
+  },
+  "match_id": 9168774661,
+  "game_mode_id": 16,
+  "game_mode": "Captain's Draft",
+  "league_id": 0,
+  "winner": "radiant",
+  "start_timestamp": 1798232611,
+  "start_time": "2026-12-25T21:03:31Z",
+  "start_time_source": "replay_match_details",
+  "duration_seconds": 2796,
+  "duration_minutes": 46.6,
+  "radiant_team": [
+    {
+      "nickname": "???&",
+      "steam_id": "76561198024572250",
+      "hero": "Gyrocopter"
+    },
+    {
+      "nickname": "Профессор вкусных каш",
+      "steam_id": "76561198069163159",
+      "hero": "Storm Spirit"
+    },
+    {
+      "nickname": "P0Druga",
+      "steam_id": "76561199783912739",
+      "hero": "Jakiro"
+    },
+    {
+      "nickname": "атомная война type shit",
+      "steam_id": "76561198874592955",
+      "hero": "Bristleback"
+    },
+    {
+      "nickname": "мелман",
+      "steam_id": "76561198974599395",
+      "hero": "Rubick"
+    }
+  ],
+  "dire_team": [
+    {
+      "nickname": "nerd",
+      "steam_id": "76561198074554802",
+      "hero": "Terrorblade"
+    },
+    {
+      "nickname": "Graf_Duku",
+      "steam_id": "76561198111123387",
+      "hero": "Nyx Assassin"
+    },
+    {
+      "nickname": "Donnie",
+      "steam_id": "76561198108151943",
+      "hero": "Dark Seer"
+    },
+    {
+      "nickname": "secta mea mortis",
+      "steam_id": "76561199105241321",
+      "hero": "Lina"
+    },
+    {
+      "nickname": "Osaki",
+      "steam_id": "76561198306408521",
+      "hero": "Undying"
+    }
+  ],
+  "kda": {
+    "???&": {
+      "kills": 17,
+      "deaths": 5,
+      "assists": 22,
+      "kda_ratio": 7.8
+    },
+    "Профессор вкусных каш": {
+      "kills": 9,
+      "deaths": 3,
+      "assists": 21,
+      "kda_ratio": 10.0
+    },
+    "P0Druga": {
+      "kills": 5,
+      "deaths": 5,
+      "assists": 22,
+      "kda_ratio": 5.4
+    },
+    "атомная война type shit": {
+      "kills": 11,
+      "deaths": 1,
+      "assists": 22,
+      "kda_ratio": 33.0
+    },
+    "мелман": {
+      "kills": 5,
+      "deaths": 6,
+      "assists": 30,
+      "kda_ratio": 5.83
+    },
+    "nerd": {
+      "kills": 6,
+      "deaths": 3,
+      "assists": 6,
+      "kda_ratio": 4.0
+    },
+    "Graf_Duku": {
+      "kills": 0,
+      "deaths": 17,
+      "assists": 14,
+      "kda_ratio": 0.82
+    },
+    "Donnie": {
+      "kills": 6,
+      "deaths": 10,
+      "assists": 8,
+      "kda_ratio": 1.4
+    },
+    "secta mea mortis": {
+      "kills": 8,
+      "deaths": 6,
+      "assists": 6,
+      "kda_ratio": 2.33
+    },
+    "Osaki": {
+      "kills": 0,
+      "deaths": 11,
+      "assists": 11,
+      "kda_ratio": 1.0
+    }
+  },
+  "net_worth": {
+    "???&": 33883,
+    "Профессор вкусных каш": 24994,
+    "P0Druga": 12920,
+    "атомная война type shit": 30373,
+    "мелман": 12362,
+    "nerd": 26804,
+    "Graf_Duku": 7881,
+    "Donnie": 20579,
+    "secta mea mortis": 24660,
+    "Osaki": 8160
+  },
+  "last_hits": {
+    "???&": 502,
+    "Профессор вкусных каш": 352,
+    "P0Druga": 62,
+    "атомная война type shit": 410,
+    "мелман": 53,
+    "nerd": 527,
+    "Graf_Duku": 37,
+    "Donnie": 338,
+    "secta mea mortis": 490,
+    "Osaki": 75
+  },
+  "denies": {
+    "???&": 7,
+    "Профессор вкусных каш": 1,
+    "P0Druga": 0,
+    "атомная война type shit": 9,
+    "мелман": 1,
+    "nerd": 10,
+    "Graf_Duku": 0,
+    "Donnie": 9,
+    "secta mea mortis": 7,
+    "Osaki": 0
+  },
+  "gold_per_minute": {
+    "???&": 785,
+    "Профессор вкусных каш": 582,
+    "P0Druga": 313,
+    "атомная война type shit": 673,
+    "мелман": 334,
+    "nerd": 637,
+    "Graf_Duku": 219,
+    "Donnie": 482,
+    "secta mea mortis": 621,
+    "Osaki": 239
+  },
+  "xp_per_minute": {
+    "???&": 959,
+    "Профессор вкусных каш": 902,
+    "P0Druga": 593,
+    "атомная война type shit": 1080,
+    "мелман": 728,
+    "nerd": 856,
+    "Graf_Duku": 418,
+    "Donnie": 703,
+    "secta mea mortis": 978,
+    "Osaki": 425
+  },
+  "hero_damage": {
+    "???&": 46321,
+    "Профессор вкусных каш": 28838,
+    "P0Druga": 10638,
+    "атомная война type shit": 26976,
+    "мелман": 15655,
+    "nerd": 35177,
+    "Graf_Duku": 17621,
+    "Donnie": 20159,
+    "secta mea mortis": 25598,
+    "Osaki": 6303
+  },
+  "hero_healing": {
+    "???&": 0,
+    "Профессор вкусных каш": 0,
+    "P0Druga": 10,
+    "атомная война type shit": 480,
+    "мелман": 0,
+    "nerd": 0,
+    "Graf_Duku": 186,
+    "Donnie": 8263,
+    "secta mea mortis": 212,
+    "Osaki": 1283
+  },
+  "tower_damage": {
+    "???&": 17287,
+    "Профессор вкусных каш": 3921,
+    "P0Druga": 2218,
+    "атомная война type shit": 12802,
+    "мелман": 473,
+    "nerd": 6559,
+    "Graf_Duku": 22,
+    "Donnie": 24,
+    "secta mea mortis": 1304,
+    "Osaki": 0
+  },
+  "total_deaths": 67
+}

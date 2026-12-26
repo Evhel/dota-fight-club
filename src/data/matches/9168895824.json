@@ -1,0 +1,723 @@
+{
+  "picks": [
+    {
+      "team": 2,
+      "hero": "Ancient Apparition",
+      "tick": 8092
+    },
+    {
+      "team": 3,
+      "hero": "Winter Wyvern",
+      "tick": 9250
+    },
+    {
+      "team": 3,
+      "hero": "Ogre Magi",
+      "tick": 13720
+    },
+    {
+      "team": 2,
+      "hero": "Grimstroke",
+      "tick": 13846
+    },
+    {
+      "team": 2,
+      "hero": "Pudge",
+      "tick": 13934
+    },
+    {
+      "team": 3,
+      "hero": "Tidehunter",
+      "tick": 15056
+    },
+    {
+      "team": 3,
+      "hero": "Spectre",
+      "tick": 15966
+    },
+    {
+      "team": 2,
+      "hero": "Slark",
+      "tick": 16478
+    },
+    {
+      "team": 2,
+      "hero": "Invoker",
+      "tick": 22736
+    },
+    {
+      "team": 3,
+      "hero": "Sand King",
+      "tick": 24828
+    }
+  ],
+  "bans": [
+    {
+      "team": 2,
+      "hero": "Timbersaw",
+      "tick": 4056
+    },
+    {
+      "team": 3,
+      "hero": "Doom",
+      "tick": 4092
+    },
+    {
+      "team": 3,
+      "hero": "Lich",
+      "tick": 4346
+    },
+    {
+      "team": 2,
+      "hero": "Witch Doctor",
+      "tick": 4682
+    },
+    {
+      "team": 3,
+      "hero": "Lina",
+      "tick": 5724
+    },
+    {
+      "team": 3,
+      "hero": "Spirit Breaker",
+      "tick": 6436
+    },
+    {
+      "team": 2,
+      "hero": "Clinkz",
+      "tick": 6872
+    },
+    {
+      "team": 2,
+      "hero": "Lifestealer",
+      "tick": 10862
+    },
+    {
+      "team": 3,
+      "hero": "Legion Commander",
+      "tick": 11996
+    },
+    {
+      "team": 3,
+      "hero": "Riki",
+      "tick": 12878
+    },
+    {
+      "team": 3,
+      "hero": "Storm Spirit",
+      "tick": 17198
+    },
+    {
+      "team": 2,
+      "hero": "Ember Spirit",
+      "tick": 19532
+    },
+    {
+      "team": 3,
+      "hero": "Phoenix",
+      "tick": 20746
+    },
+    {
+      "team": 2,
+      "hero": "Void Spirit",
+      "tick": 22310
+    }
+  ],
+  "draft_order": [
+    {
+      "team": 2,
+      "hero": "Timbersaw",
+      "tick": 4056,
+      "order": 0,
+      "game_time_sec": 135.2
+    },
+    {
+      "team": 3,
+      "hero": "Doom",
+      "tick": 4092,
+      "order": 1,
+      "game_time_sec": 136.4
+    },
+    {
+      "team": 3,
+      "hero": "Lich",
+      "tick": 4346,
+      "order": 2,
+      "game_time_sec": 144.86666666666667
+    },
+    {
+      "team": 2,
+      "hero": "Witch Doctor",
+      "tick": 4682,
+      "order": 3,
+      "game_time_sec": 156.06666666666666
+    },
+    {
+      "team": 3,
+      "hero": "Lina",
+      "tick": 5724,
+      "order": 4,
+      "game_time_sec": 190.8
+    },
+    {
+      "team": 3,
+      "hero": "Spirit Breaker",
+      "tick": 6436,
+      "order": 5,
+      "game_time_sec": 214.53333333333333
+    },
+    {
+      "team": 2,
+      "hero": "Clinkz",
+      "tick": 6872,
+      "order": 6,
+      "game_time_sec": 229.06666666666666
+    },
+    {
+      "team": 2,
+      "hero": "Ancient Apparition",
+      "tick": 8092,
+      "order": 7,
+      "game_time_sec": 269.73333333333335
+    },
+    {
+      "team": 3,
+      "hero": "Winter Wyvern",
+      "tick": 9250,
+      "order": 8,
+      "game_time_sec": 308.3333333333333
+    },
+    {
+      "team": 2,
+      "hero": "Lifestealer",
+      "tick": 10862,
+      "order": 9,
+      "game_time_sec": 362.06666666666666
+    },
+    {
+      "team": 3,
+      "hero": "Legion Commander",
+      "tick": 11996,
+      "order": 10,
+      "game_time_sec": 399.8666666666667
+    },
+    {
+      "team": 3,
+      "hero": "Riki",
+      "tick": 12878,
+      "order": 11,
+      "game_time_sec": 429.26666666666665
+    },
+    {
+      "team": 3,
+      "hero": "Ogre Magi",
+      "tick": 13720,
+      "order": 12,
+      "game_time_sec": 457.3333333333333
+    },
+    {
+      "team": 2,
+      "hero": "Grimstroke",
+      "tick": 13846,
+      "order": 13,
+      "game_time_sec": 461.53333333333336
+    },
+    {
+      "team": 2,
+      "hero": "Pudge",
+      "tick": 13934,
+      "order": 14,
+      "game_time_sec": 464.46666666666664
+    },
+    {
+      "team": 3,
+      "hero": "Tidehunter",
+      "tick": 15056,
+      "order": 15,
+      "game_time_sec": 501.8666666666667
+    },
+    {
+      "team": 3,
+      "hero": "Spectre",
+      "tick": 15966,
+      "order": 16,
+      "game_time_sec": 532.2
+    },
+    {
+      "team": 2,
+      "hero": "Slark",
+      "tick": 16478,
+      "order": 17,
+      "game_time_sec": 549.2666666666667
+    },
+    {
+      "team": 3,
+      "hero": "Storm Spirit",
+      "tick": 17198,
+      "order": 18,
+      "game_time_sec": 573.2666666666667
+    },
+    {
+      "team": 2,
+      "hero": "Ember Spirit",
+      "tick": 19532,
+      "order": 19,
+      "game_time_sec": 651.0666666666667
+    },
+    {
+      "team": 3,
+      "hero": "Phoenix",
+      "tick": 20746,
+      "order": 20,
+      "game_time_sec": 691.5333333333333
+    },
+    {
+      "team": 2,
+      "hero": "Void Spirit",
+      "tick": 22310,
+      "order": 21,
+      "game_time_sec": 743.6666666666666
+    },
+    {
+      "team": 2,
+      "hero": "Invoker",
+      "tick": 22736,
+      "order": 22,
+      "game_time_sec": 757.8666666666667
+    },
+    {
+      "team": 3,
+      "hero": "Sand King",
+      "tick": 24828,
+      "order": 23,
+      "game_time_sec": 827.6
+    }
+  ],
+  "has_draft": true,
+  "draft_duration_minutes": 11.54,
+  "wards_placed": {
+    "???&": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "13": {
+      "observer": 7,
+      "sentry": 9,
+      "total": 16
+    },
+    "secta mea mortis": {
+      "observer": 2,
+      "sentry": 1,
+      "total": 3
+    },
+    "P0Druga": {
+      "observer": 9,
+      "sentry": 39,
+      "total": 48
+    },
+    "nerd": {
+      "observer": 7,
+      "sentry": 0,
+      "total": 7
+    },
+    "Osaki": {
+      "observer": 17,
+      "sentry": 35,
+      "total": 52
+    },
+    "мелман": {
+      "observer": 10,
+      "sentry": 13,
+      "total": 23
+    },
+    "Профессор вкусных каш": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "Donnie": {
+      "observer": 1,
+      "sentry": 1,
+      "total": 2
+    },
+    "Kando!JeJe": {
+      "observer": 0,
+      "sentry": 5,
+      "total": 5
+    }
+  },
+  "wards_destroyed": {
+    "???&": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "13": {
+      "observer": 0,
+      "sentry": 1,
+      "total": 1
+    },
+    "secta mea mortis": {
+      "observer": 2,
+      "sentry": 1,
+      "total": 3
+    },
+    "P0Druga": {
+      "observer": 2,
+      "sentry": 12,
+      "total": 14
+    },
+    "nerd": {
+      "observer": 2,
+      "sentry": 2,
+      "total": 4
+    },
+    "Osaki": {
+      "observer": 3,
+      "sentry": 11,
+      "total": 14
+    },
+    "мелман": {
+      "observer": 1,
+      "sentry": 3,
+      "total": 4
+    },
+    "Профессор вкусных каш": {
+      "observer": 1,
+      "sentry": 2,
+      "total": 3
+    },
+    "Donnie": {
+      "observer": 0,
+      "sentry": 0,
+      "total": 0
+    },
+    "Kando!JeJe": {
+      "observer": 0,
+      "sentry": 1,
+      "total": 1
+    }
+  },
+  "high_fives": {
+    "???&": 0,
+    "13": 0,
+    "secta mea mortis": 1,
+    "P0Druga": 0,
+    "nerd": 2,
+    "Osaki": 0,
+    "мелман": 2,
+    "Профессор вкусных каш": 2,
+    "Donnie": 3,
+    "Kando!JeJe": 0
+  },
+  "stuns_dealt": {
+    "???&": 0.0,
+    "13": 66.02,
+    "secta mea mortis": 386.13,
+    "P0Druga": 96.46,
+    "nerd": 224.75,
+    "Osaki": 105.98,
+    "мелман": 410.71,
+    "Профессор вкусных каш": 43.87,
+    "Donnie": 244.89,
+    "Kando!JeJe": 88.9
+  },
+  "damage_taken": {
+    "???&": 71045,
+    "13": 36871,
+    "secta mea mortis": 53719,
+    "P0Druga": 21425,
+    "nerd": 71461,
+    "Osaki": 25841,
+    "мелман": 42898,
+    "Профессор вкусных каш": 35909,
+    "Donnie": 45493,
+    "Kando!JeJe": 36157
+  },
+  "chat_after_draft": [
+    {
+      "tick": 40716,
+      "channel": "all",
+      "player_slot": 4,
+      "text": "g"
+    },
+    {
+      "tick": 40772,
+      "channel": "all",
+      "player_slot": 2,
+      "text": "го"
+    },
+    {
+      "tick": 68618,
+      "channel": "all",
+      "player_slot": 3,
+      "text": "г?"
+    },
+    {
+      "tick": 88932,
+      "channel": "all",
+      "player_slot": 3,
+      "text": "я кешбек  для спектры"
+    },
+    {
+      "tick": 110062,
+      "channel": "all",
+      "player_slot": 7,
+      "text": "Напомню"
+    },
+    {
+      "tick": 110212,
+      "channel": "all",
+      "player_slot": 7,
+      "text": "чел на инвокере говорил чт оу него 3к"
+    },
+    {
+      "tick": 143010,
+      "channel": "all",
+      "player_slot": 8,
+      "text": "ГЕРА ЗАБРАЛ В СОЛО ДВУХ КОРОВ"
+    }
+  ],
+  "chat_message_count": 7,
+  "wards_events_count": 156,
+  "radiant_team_info": {
+    "team_name": "ауе татары",
+    "team_tag": "ауе татары",
+    "team_id": 8725285
+  },
+  "dire_team_info": {
+    "team_name": "Всем салам ",
+    "team_tag": "SALAM",
+    "team_id": 10129669
+  },
+  "data_quality": {
+    "parse_error": null,
+    "events_source": "gem-0.14.0",
+    "terminal_stats_source": "replay_match_details",
+    "parser_version": "1.1.1"
+  },
+  "match_id": 9168895824,
+  "game_mode_id": 2,
+  "game_mode": "Captain's Mode",
+  "league_id": 0,
+  "winner": "dire",
+  "start_timestamp": 1798237358,
+  "start_time": "2026-12-25T22:22:38Z",
+  "start_time_source": "replay_match_details",
+  "duration_seconds": 3872,
+  "duration_minutes": 64.53,
+  "radiant_team": [
+    {
+      "nickname": "???&",
+      "steam_id": "76561198024572250",
+      "hero": "Slark"
+    },
+    {
+      "nickname": "13",
+      "steam_id": "76561198315265037",
+      "hero": "Grimstroke"
+    },
+    {
+      "nickname": "secta mea mortis",
+      "steam_id": "76561199105241321",
+      "hero": "Invoker"
+    },
+    {
+      "nickname": "P0Druga",
+      "steam_id": "76561199783912739",
+      "hero": "Ancient Apparition"
+    },
+    {
+      "nickname": "nerd",
+      "steam_id": "76561198074554802",
+      "hero": "Pudge"
+    }
+  ],
+  "dire_team": [
+    {
+      "nickname": "Osaki",
+      "steam_id": "76561198306408521",
+      "hero": "Winter Wyvern"
+    },
+    {
+      "nickname": "мелман",
+      "steam_id": "76561198974599395",
+      "hero": "Ogre Magi"
+    },
+    {
+      "nickname": "Профессор вкусных каш",
+      "steam_id": "76561198069163159",
+      "hero": "Spectre"
+    },
+    {
+      "nickname": "Donnie",
+      "steam_id": "76561198108151943",
+      "hero": "Sand King"
+    },
+    {
+      "nickname": "Kando!JeJe",
+      "steam_id": "76561198040946408",
+      "hero": "Tidehunter"
+    }
+  ],
+  "kda": {
+    "???&": {
+      "kills": 12,
+      "deaths": 13,
+      "assists": 16,
+      "kda_ratio": 2.15
+    },
+    "13": {
+      "kills": 9,
+      "deaths": 22,
+      "assists": 18,
+      "kda_ratio": 1.23
+    },
+    "secta mea mortis": {
+      "kills": 14,
+      "deaths": 12,
+      "assists": 15,
+      "kda_ratio": 2.42
+    },
+    "P0Druga": {
+      "kills": 8,
+      "deaths": 13,
+      "assists": 18,
+      "kda_ratio": 2.0
+    },
+    "nerd": {
+      "kills": 10,
+      "deaths": 19,
+      "assists": 23,
+      "kda_ratio": 1.74
+    },
+    "Osaki": {
+      "kills": 6,
+      "deaths": 12,
+      "assists": 33,
+      "kda_ratio": 3.25
+    },
+    "мелман": {
+      "kills": 5,
+      "deaths": 12,
+      "assists": 34,
+      "kda_ratio": 3.25
+    },
+    "Профессор вкусных каш": {
+      "kills": 41,
+      "deaths": 8,
+      "assists": 25,
+      "kda_ratio": 8.25
+    },
+    "Donnie": {
+      "kills": 22,
+      "deaths": 11,
+      "assists": 34,
+      "kda_ratio": 5.09
+    },
+    "Kando!JeJe": {
+      "kills": 4,
+      "deaths": 10,
+      "assists": 37,
+      "kda_ratio": 4.1
+    }
+  },
+  "net_worth": {
+    "???&": 30146,
+    "13": 11483,
+    "secta mea mortis": 35067,
+    "P0Druga": 15455,
+    "nerd": 30038,
+    "Osaki": 15529,
+    "мелман": 29439,
+    "Профессор вкусных каш": 48342,
+    "Donnie": 37111,
+    "Kando!JeJe": 20853
+  },
+  "last_hits": {
+    "???&": 422,
+    "13": 44,
+    "secta mea mortis": 543,
+    "P0Druga": 73,
+    "nerd": 320,
+    "Osaki": 76,
+    "мелман": 222,
+    "Профессор вкусных каш": 604,
+    "Donnie": 446,
+    "Kando!JeJe": 176
+  },
+  "denies": {
+    "???&": 11,
+    "13": 0,
+    "secta mea mortis": 11,
+    "P0Druga": 3,
+    "nerd": 8,
+    "Osaki": 0,
+    "мелман": 11,
+    "Профессор вкусных каш": 9,
+    "Donnie": 9,
+    "Kando!JeJe": 1
+  },
+  "gold_per_minute": {
+    "???&": 535,
+    "13": 292,
+    "secta mea mortis": 704,
+    "P0Druga": 336,
+    "nerd": 566,
+    "Osaki": 320,
+    "мелман": 539,
+    "Профессор вкусных каш": 843,
+    "Donnie": 659,
+    "Kando!JeJe": 365
+  },
+  "xp_per_minute": {
+    "???&": 1034,
+    "13": 487,
+    "secta mea mortis": 1142,
+    "P0Druga": 506,
+    "nerd": 971,
+    "Osaki": 740,
+    "мелман": 788,
+    "Профессор вкусных каш": 1361,
+    "Donnie": 1133,
+    "Kando!JeJe": 877
+  },
+  "hero_damage": {
+    "???&": 40873,
+    "13": 15719,
+    "secta mea mortis": 62092,
+    "P0Druga": 20068,
+    "nerd": 49476,
+    "Osaki": 16168,
+    "мелман": 42614,
+    "Профессор вкусных каш": 112312,
+    "Donnie": 65914,
+    "Kando!JeJe": 17513
+  },
+  "hero_healing": {
+    "???&": 0,
+    "13": 125,
+    "secta mea mortis": 0,
+    "P0Druga": 125,
+    "nerd": 0,
+    "Osaki": 5060,
+    "мелман": 0,
+    "Профессор вкусных каш": 0,
+    "Donnie": 0,
+    "Kando!JeJe": 0
+  },
+  "tower_damage": {
+    "???&": 8602,
+    "13": 66,
+    "secta mea mortis": 11248,
+    "P0Druga": 146,
+    "nerd": 282,
+    "Osaki": 169,
+    "мелман": 2916,
+    "Профессор вкусных каш": 22993,
+    "Donnie": 1631,
+    "Kando!JeJe": 859
+  },
+  "total_deaths": 132
+}
